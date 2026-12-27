@@ -44,7 +44,7 @@ This is the figure from the report of 2024. On the right is the gain, its axis e
 | 1100 to 1300 Hz | 290 | 290.4 |
 | 900 to 1300 Hz | 94.5 million | 94.7 million |
 
-The left column is read from the figures. The remedy is to describe every band and to leave only narrow gaps:
+The middle column is read from the figures. The remedy is to describe every band and to leave only narrow gaps:
 
 ![Gain of the filter of 2024 and of the same order with all bands described](docs/assets/lab8.png)
 
