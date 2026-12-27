@@ -469,6 +469,7 @@ def amplifying_filters() -> Numbers:
         out[f"{name}_at_hz"] = f[gain.argmax()] * HALF_RATE
         if gain.max() > 1e6:
             out[f"{name}_gain_million"] = gain.max() / 1e6
+            out[f"{name}_highest_beside_the_gap"] = gain[(f <= band[0]) | (f >= band[1])].max()
         else:
             out[f"{name}_gain"] = gain.max()
     h, _ = equiripple_with_all_bands()
