@@ -94,7 +94,7 @@ flowchart LR
     E --> F[filmy i wykresy]
 ```
 
-Polecenie `dsplab results` wykonuje wszystkie doświadczenia w około 10 sekund, zapisuje `results.json` i obie tabele. Transformaty, okna i filtry są napisane na podstawie wzorów, z numpy korzystają tylko przy działaniach na tablicach. Testy porównują je ze wzorami i z biblioteką scipy, a wyniki z 16 wartościami odczytanymi ze sprawozdań.
+Polecenie `dsplab results` wykonuje wszystkie doświadczenia w kilka sekund i zapisuje `results.json` i obie tabele. Transformaty, okna i filtry są napisane na podstawie wzorów, z numpy korzystają tylko przy działaniach na tablicach. Testy porównują je ze wzorami i z biblioteką scipy, a wyniki z 16 wartościami odczytanymi ze sprawozdań.
 
 ![Transformata 8 próbek: 12 mnożeń po kolei, a z definicji 64](docs/assets/butterfly.webp)
 

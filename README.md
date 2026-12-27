@@ -94,7 +94,7 @@ flowchart LR
     E --> F[films and charts]
 ```
 
-`dsplab results` runs all experiments in about 10 seconds and writes `results.json` and both tables. The transforms, windows and filters are written from their formulas and need only numpy for the arithmetic. The tests compare them with closed formulas and with scipy, and the results with 16 values read from the reports.
+`dsplab results` runs all experiments in a few seconds and writes `results.json` and both tables. The transforms, windows and filters are written from their formulas and need only numpy for the arithmetic. The tests compare them with closed formulas and with scipy, and the results with 16 values read from the reports.
 
 ![A transform of 8 samples: 12 multiplications one after another, 64 from the definition](docs/assets/butterfly.webp)
 
