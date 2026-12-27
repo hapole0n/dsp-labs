@@ -52,7 +52,7 @@ With `[0 0.3 0.36 0.44 0.5 1]` and `[0 0 1 1 0 0]` the largest gain is 1.00 and 
 
 ## Lab by lab
 
-[docs/claims.md](docs/claims.md) has all 39 statements with their numbers. `dsplab claims` prints them.
+[docs/claims.md](docs/claims.md) has all 39 statements with their numbers. `dsplab claims` prints them. The films of this page are in the [release](https://github.com/hapole0n/dsp-labs/releases/tag/v1.0.0) as mp4.
 
 **Lab 3, basic signals.** The energy of the pulse was right, 10.67. Its power was not: the mean went from -15 to 15 s, while the pulse lasts from 10 to 22 s. Over 30 s that hold the whole pulse the power is 0.36 and not 0.14.
 

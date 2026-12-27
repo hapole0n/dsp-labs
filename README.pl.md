@@ -52,7 +52,7 @@ Dla `[0 0.3 0.36 0.44 0.5 1]` i `[0 0 1 1 0 0]` największe wzmocnienie wynosi 1
 
 ## Laboratorium po laboratorium
 
-W pliku [docs/claims.pl.md](docs/claims.pl.md) jest wszystkie 39 stwierdzeń z liczbami. Wypisuje je też polecenie `dsplab claims --pl`.
+W pliku [docs/claims.pl.md](docs/claims.pl.md) jest wszystkie 39 stwierdzeń z liczbami. Wypisuje je też polecenie `dsplab claims --pl`. Filmy z tej strony są w [wydaniu](https://github.com/hapole0n/dsp-labs/releases/tag/v1.0.0) jako mp4.
 
 **Laboratorium 3, podstawowe sygnały.** Energia impulsu była policzona dobrze, 10,67. Moc już nie: średnią wzięto od -15 do 15 s, a impuls trwa od 10 do 22 s. W 30 s, w których mieści się cały impuls, moc wynosi 0,36, a nie 0,14.
 
