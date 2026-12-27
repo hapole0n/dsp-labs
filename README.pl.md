@@ -78,6 +78,10 @@ Splot był opisany dobrze: z prostokątów o długości 21 i 369 próbek wychodz
 
 ![Widmo tonu 0,2 Hz z jedną linią i tonu 0,203 Hz z przeciekiem, bez okna Hanna i z nim](docs/assets/lab7b.png)
 
+Harmoniczne fali prostokątnej miały być większe dla wypełnienia 20% niż dla 70%. Pierwsza i największa ma 0,374 wobec 0,515, a dla 20% większe są tylko trzecia i siódma.
+
+![Harmoniczne fali prostokątnej o wypełnieniu 20% i 70% oraz sygnału trójkątnego i piłokształtnego](docs/assets/lab7a.png)
+
 Sprawozdanie dobrze opisywało, że fala prostokątna po usunięciu harmonicznych się zaokrągla. Film pokazuje drogę odwrotną i dodaje je po kolei. Fala ma przerosty, a dokładanie harmonicznych ich nie usuwa: najwyższy punkt zostaje na 1,18.
 
 ![Obracające się okręgi składają się na falę prostokątną: 1, 2, 4, 8 i 16 harmonicznych](docs/assets/harmonics.webp)
@@ -105,7 +109,6 @@ Szybka transformata potrzebuje dla 8 próbek 12 mnożeń zespolonych, a definicj
 | Gdzie | Błąd | Teraz |
 |---|---|---|
 | sprawozdanie, lab 8 | granice filtrów dokładnie na składowych: ton 900 Hz wychodzi o połowę mniejszy | granica pomiędzy nimi, 1000 Hz: wzmocnienie 1,00 dla 900 Hz i 0,001 dla 1100 Hz |
-| sprawozdanie, lab 7 | "dla wypełnienia 20% amplitudy harmonicznych są większe" | pierwsza harmoniczna ma 0,374 dla 20% i 0,515 dla 70% |
 | sprawozdanie, lab 8 | "ilość próbek 5000" pod każdym wykresem | 5000 Hz to częstotliwość próbkowania, filtry mają od 37 do 201 współczynników |
 | to repozytorium | projekt najbardziej skrajnego filtru mylił się w pasmach o ponad 2700. MATLAB w 2024 roku miał ten sam kłopot, do około 68 dB obok przerwy | trzy dodatkowe rundy usuwają błędy zaokrągleń, obok przerwy wzmocnienie wynosi najwyżej 1,12 |
 | to repozytorium | wymiana punktów skrajnych kończyła się błędem, bo pomijała maksimum na brzegu pasma | po jednym punkcie z każdego odcinka o tym samym znaku |

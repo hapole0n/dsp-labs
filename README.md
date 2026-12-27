@@ -78,6 +78,10 @@ Convolution was right: two rectangles of 21 and 369 samples give a trapezoid of 
 
 ![Spectrum of 0.2 Hz with one line, and of 0.203 Hz with leakage, with and without a Hann window](docs/assets/lab7b.png)
 
+The harmonics of a square wave were said to be larger with a duty cycle of 20% than with 70%. The first and largest one is 0.374 against 0.515, only the third and the seventh are larger with 20%.
+
+![Harmonics of a square wave with a duty cycle of 20% and 70%, and of a triangle and a sawtooth](docs/assets/lab7a.png)
+
 The report was right that a square wave gets rounder when its harmonics are removed. The film goes the other way and adds them. The wave overshoots, and more harmonics do not help: the highest point stays at 1.18.
 
 ![Turning circles add up to a square wave: 1, 2, 4, 8 and 16 harmonics](docs/assets/harmonics.webp)
@@ -105,7 +109,6 @@ The fast transform needs 12 complex multiplications for 8 samples, the definitio
 | Where | Mistake | Now |
 |---|---|---|
 | report, lab 8 | cut-off frequencies exactly on the components: the tone of 900 Hz comes out half as large | cut at 1000 Hz between them: gain 1.00 at 900 Hz, 0.001 at 1100 Hz |
-| report, lab 7 | "larger harmonics with a duty cycle of 20%" | first harmonic 0.374 with 20%, 0.515 with 70% |
 | report, lab 8 | "number of samples 5000" under every figure | 5000 Hz is the sampling frequency, the filters have 37 to 201 coefficients |
 | this repository | the equiripple design was wrong by more than 2700 inside the bands of the most extreme filter. MATLAB in 2024 had the same trouble, up to about 68 dB beside the gap | three more rounds remove the rounding errors, beside the gap the gain is at most 1.12 |
 | this repository | the exchange of the extreme points stopped with an error, a peak at the edge of a band was overlooked | one point from every stretch with the same sign |

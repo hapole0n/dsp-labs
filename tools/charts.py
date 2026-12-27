@@ -153,7 +153,7 @@ def lab7b(path: Path) -> None:
     s = spectrum(np.sin(2 * np.pi * 0.203 * t) * w) / w.mean()
     ax.semilogy(f, s[:101], ".-", color=GREEN, lw=1, ms=5, label="0.203 Hz with a Hann window")
     ax.set(xlabel="frequency, Hz", ylabel="|X| / N", ylim=(1e-18, 8), xlim=(0, 1))
-    ax.legend(fontsize=9, loc="center right")
+    ax.legend(fontsize=9, loc="center right", bbox_to_anchor=(1, 0.38))
     okno(
         fig,
         path,
