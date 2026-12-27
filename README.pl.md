@@ -18,6 +18,8 @@ Wiosną 2024 roku oddałem siedem sprawozdań z laboratorium cyfrowego przetwarz
 
 Film z kołem ma 10 klatek na sekundę, więc próbki pobiera on sam: na każdej klatce koło jest tam, gdzie jest naprawdę. Kołpak to cebularz, placek z cebulą z Lublina. Nic się na nim nie powtarza. Koło z pięcioma równymi szprychami wyglądałoby tak samo już po jednej piątej obrotu i kierunek zgubiłby się dużo wcześniej.
 
+Własne liczby można sprawdzić na stronie [docs/index.html](docs/index.html): po sklonowaniu repozytorium wystarczy otworzyć ją w przeglądarce, bez żadnej instalacji. Są na niej dwa suwaki, koło, próbki i widmo.
+
 ## Dłuższe okno
 
 ![Okno rośnie z 50 do 200 próbek. Dwa tony, które były w widmie jednym pikiem, rozdzielają się na dwa](docs/assets/window.webp)
@@ -130,7 +132,7 @@ src/dsplab/   signals, fourier, convolution, smoothing, sampling, windows, fir
               experiments.py i claims.json: stwierdzenia i to, co dla nich policzono
 tests/        wzory, scipy, odczyty z 2024 roku, polecenia
 coursework/   99 wykresów z MATLAB-a ze sprawozdań
-docs/         wszystkie stwierdzenia po polsku i po angielsku, obrazy
+docs/         wszystkie stwierdzenia po polsku i po angielsku, obrazy, strona z suwakami
 tools/        filmy i wykresy, rysowane zestawem z tools/style
 ```
 

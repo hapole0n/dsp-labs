@@ -18,6 +18,8 @@ In spring 2024 I handed in seven lab reports on digital signal processing. Now e
 
 The film of the wheel has 10 pictures a second, so the film itself takes the samples: in each picture the wheel is where it really is. The hub cap is a cebularz, an onion flatbread from Lublin. Nothing on it repeats. With five equal spokes the wheel would look the same after a fifth of a turn, and the direction would be lost much earlier.
 
+For your own numbers open [docs/index.html](docs/index.html) from a clone of the repository in a browser: two sliders, the wheel, the samples and the spectrum, without any installation.
+
 ## A longer window
 
 ![The window grows from 50 to 200 samples. Two tones that were one peak in the spectrum become two](docs/assets/window.webp)
@@ -130,7 +132,7 @@ src/dsplab/   signals, fourier, convolution, smoothing, sampling, windows, fir
               experiments.py and claims.json: the statements and what was computed for them
 tests/        closed formulas, scipy, the readings from 2024, the commands
 coursework/   99 MATLAB figures from the reports
-docs/         all statements in English and Polish, pictures
+docs/         all statements in English and Polish, pictures, the page with the sliders
 tools/        films and charts, drawn with the kit in tools/style
 ```
 
