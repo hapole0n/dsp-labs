@@ -119,7 +119,7 @@ Szybka transformata potrzebuje dla 8 próbek 12 mnożeń zespolonych, a definicj
 ```bash
 git clone https://github.com/hapole0n/dsp-labs
 cd dsp-labs
-python3 -m venv .venv && . .venv/bin/activate
+python3 -m venv .venv && . .venv/bin/activate   # Windows: py -m venv .venv, then .venv\Scripts\activate
 pip install -e ".[dev]"
 dsplab claims 7b --pl     # jedno laboratorium, bez numeru wszystkie 39 stwierdzeń
 dsplab alias 9 10         # 9 Hz przy 10 próbkach na sekundę

@@ -119,7 +119,7 @@ The fast transform needs 12 complex multiplications for 8 samples, the definitio
 ```bash
 git clone https://github.com/hapole0n/dsp-labs
 cd dsp-labs
-python3 -m venv .venv && . .venv/bin/activate
+python3 -m venv .venv && . .venv/bin/activate   # Windows: py -m venv .venv, then .venv\Scripts\activate
 pip install -e ".[dev]"
 dsplab claims 7b          # one lab, without a number all 39 statements
 dsplab alias 9 10         # 9 Hz with 10 samples per second
