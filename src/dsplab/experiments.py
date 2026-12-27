@@ -462,17 +462,19 @@ def equiripple_with_all_bands() -> tuple[Array, float]:
 
 def amplifying_filters() -> Numbers:
     f = np.arange(200) / 200  # the points of freqz(b, 1, 200, fp) in the report
-    out: dict = {}
+    out = {}
     for band in ((0.36, 0.44), (0.44, 0.52), (0.36, 0.52)):
         gain = np.abs(windows.response(equiripple(band)[0], f))
-        name = f"{round(band[0] * HALF_RATE)}_{round(band[1] * HALF_RATE)}"
-        # the third one is so extreme that rounding errors reach its third digit
-        out[f"band_{name}_gain"] = tidy(gain.max(), 2 if gain.max() > 1e6 else 3)
-        out[f"band_{name}_at_hz"] = float(f[gain.argmax()] * HALF_RATE)
+        name = f"band_{round(band[0] * HALF_RATE)}_{round(band[1] * HALF_RATE)}"
+        out[f"{name}_at_hz"] = f[gain.argmax()] * HALF_RATE
+        if gain.max() > 1e6:
+            out[f"{name}_gain_million"] = gain.max() / 1e6
+        else:
+            out[f"{name}_gain"] = gain.max()
     h, _ = equiripple_with_all_bands()
     fine = np.linspace(0, 1, 5001)
     gain = np.abs(windows.response(h, fine))
-    out["all_bands_gain"] = round(float(gain.max()), 4)
+    out["all_bands_gain"] = gain.max()
     out["all_bands_stop_db"] = round(20 * float(np.log10(gain[(fine < 0.3) | (fine > 0.5)].max())))
     return _tidied(out)
 

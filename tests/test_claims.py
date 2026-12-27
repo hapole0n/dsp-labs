@@ -23,7 +23,7 @@ def test_results_file_is_what_the_code_gives(fresh):
         assert stored.keys() == fresh[number].keys()
         for name, value in stored.items():
             # the fourth digit may differ on another machine, a 0 has to stay a 0
-            limit = (0.03 if value > 1e6 else 2e-3) * abs(value)
+            limit = 2e-3 * abs(value)
             assert abs(fresh[number][name] - value) <= limit, f"{number} {name}"
 
 
@@ -63,7 +63,7 @@ READINGS = [
     ("7b.4", "rectangular_50_side_lobe_db", -13.3, 0.11),
     ("8.3", "band_900_1100_gain", 317, 3),
     ("8.3", "band_1100_1300_gain", 290, 3),
-    ("8.3", "band_900_1300_gain", 9.45e7, 2e6),
+    ("8.3", "band_900_1300_gain_million", 94.5, 0.5),
 ]
 
 

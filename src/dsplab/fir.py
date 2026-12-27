@@ -97,10 +97,13 @@ def remez(order: int, edges: Array, gains: Array, density: int = 16, rounds: int
         if largest - abs(delta) < 1e-6 * abs(delta) or np.array_equal(chosen, pick):
             break
         pick = chosen
-    angles = np.arange(2 * half + 1) * 2 / (2 * half + 1)
-    amplitude = _interpolate(np.cos(np.pi * angles), nodes, level, w)
+    angles = np.arange(order + 1) * 2 / (order + 1)
     k = np.arange(order + 1) - half
-    h = np.cos(np.pi * np.outer(k, angles)) @ amplitude / (2 * half + 1)
+    to_time = np.cos(np.pi * np.outer(k, angles)) / (order + 1)
+    at_nodes = np.cos(np.outer(np.arccos(nodes), k))
+    h = np.zeros(order + 1)
+    for _ in range(4):  # the first round gives the filter, the others remove its rounding errors
+        h += to_time @ _interpolate(np.cos(np.pi * angles), nodes, level - at_nodes @ h, w)
     return h, float(largest)
 
 

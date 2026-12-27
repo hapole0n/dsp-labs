@@ -90,6 +90,15 @@ def test_equiripple_filter_is_the_best_one(order, edges, gains):
     assert changes + 1 >= order // 2 + 2
 
 
+def test_extreme_filter_is_still_exact_inside_its_bands():
+    """The gain between the bands is 95 million here. Without the refinement the bands are wrong by more than 1000."""
+    edges, gains = [0, 0.36, 0.52, 1], [0, 1, 1, 0]
+    h, largest = fir.remez(200, edges, gains, density=64)
+    assert abs(largest - 0.00238) < 0.00001
+    assert max(np.abs(e).max() for e in ripples(h, edges, gains)) < 0.02
+    assert abs(response(h, 0.44))[0] > 9e7
+
+
 def test_equiripple_agrees_with_scipy():
     h, _ = fir.remez(60, [0, 0.36, 0.44, 1], [1, 1, 0, 0])
     reference = signal.remez(61, [0, 0.36, 0.44, 1], [1, 0], fs=2, grid_density=16)
