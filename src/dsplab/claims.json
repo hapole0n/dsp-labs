@@ -311,8 +311,8 @@
   "experiment": "window_length",
   "said": "Zwiększenie długości okna funkcji okna zmniejsza przeciek widma, ale także poszerza główny listek widma",
   "said_en": "A longer window reduces leakage, but it widens the main lobe",
-  "found_en": "The other way round. With 50, 100 and 200 samples the main lobe of the rectangular window is {rectangular_50_width:.4f}, {rectangular_100_width:.4f} and {rectangular_200_width:.4f} wide (1 is half of the sampling frequency), and the highest side lobe stays at {rectangular_200_side_lobe_db:.1f} dB. The figures of the lab show 0.0352, 0.0176 and 0.0088.",
-  "found_pl": "Jest odwrotnie. Dla 50, 100 i 200 próbek główny listek okna prostokątnego ma szerokość {rectangular_50_width:.4f}, {rectangular_100_width:.4f} i {rectangular_200_width:.4f} (1 to połowa częstotliwości próbkowania), a najwyższy listek boczny zostaje na {rectangular_200_side_lobe_db:.1f} dB. Wykresy z laboratorium pokazują 0.0352, 0.0176 i 0.0088."
+  "found_en": "The other way round. With 50, 100 and 200 samples the main lobe of the rectangular window is {rectangular_50_width:.4f}, {rectangular_100_width:.4f} and {rectangular_200_width:.4f} wide (1 is half of the sampling frequency), and the highest side lobe hardly changes, {rectangular_50_side_lobe_db:.2f} dB and {rectangular_200_side_lobe_db:.2f} dB. The figures of the lab show 0.0352, 0.0176 and 0.0088.",
+  "found_pl": "Jest odwrotnie. Dla 50, 100 i 200 próbek główny listek okna prostokątnego ma szerokość {rectangular_50_width:.4f}, {rectangular_100_width:.4f} i {rectangular_200_width:.4f} (1 to połowa częstotliwości próbkowania), a najwyższy listek boczny prawie się nie zmienia, {rectangular_50_side_lobe_db:.2f} dB i {rectangular_200_side_lobe_db:.2f} dB. Wykresy z laboratorium pokazują 0.0352, 0.0176 i 0.0088."
  },
  {
   "id": "8.1",

@@ -177,8 +177,8 @@ def gauge(
         printed = v % step == 0
         c.line([spot(v, 0.9), spot(v, 0.74 if printed else 0.8)], INK, 0.9 if printed else 0.5)
         if printed:
-            c.text(*spot(v, 0.58), f"{v}", r * 0.2, INK, "mm")
+            c.text(*spot(v, 0.57), f"{v}", r * 0.2, INK, "mm")
     c.text(x, y - r * 0.27, label, r * 0.19, (96, 100, 112), "mm")
     c.line([spot(value, -0.16), spot(value, 0.82)], color, 1.8)
     c.disc(x, y, r * 0.085, INK)
-    c.text(x, y + r * 0.58, number, r * 0.44, color, "mm", bold=True)
+    c.text(x, y + r * 0.66, number, r * 0.38, color, "mm", bold=True)

@@ -420,7 +420,7 @@ def window_length() -> Numbers:
         for name in ("rectangular", "hann"):
             s = windows.shape(windows.window(name, n))
             out[f"{name}_{n}_width"] = s["width_3db"]
-            out[f"{name}_{n}_side_lobe_db"] = round(s["side_lobe_db"], 1)
+            out[f"{name}_{n}_side_lobe_db"] = round(s["side_lobe_db"], 2)
     return _tidied(out)
 
 

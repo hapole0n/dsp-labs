@@ -24,7 +24,7 @@ For your own numbers open [docs/index.html](docs/index.html) from a clone of the
 
 ![The window grows from 50 to 200 samples. Two tones that were one peak in the spectrum become two](docs/assets/window.webp)
 
-Two tones lie close together. With 50 samples they make one peak in the spectrum, with 200 samples there are two, because the main lobe of the window has become four times narrower. The highest side lobe stays at -13.3 dB for every length. To lower it one has to change the shape of the window: a Hann window has -31.5 dB, and its main lobe is about 1.6 times wider.
+Two tones lie close together. With 50 samples they make one peak in the spectrum, with 200 samples there are two, because the main lobe of the window has become four times narrower. The highest side lobe hardly changes, -13.25 dB with 50 samples and -13.26 dB with 200. To lower it one has to change the shape of the window: a Hann window has -31.5 dB, and its main lobe is about 1.6 times wider.
 
 ## A filter that amplifies 95 million times
 
@@ -131,6 +131,7 @@ pytest
 src/dsplab/   signals, fourier, convolution, smoothing, sampling, windows, fir
               experiments.py and claims.json: the statements and what was computed for them
 tests/        closed formulas, scipy, the readings from 2024, the commands
+notebooks/    the main experiments with plots
 coursework/   99 MATLAB figures from the reports
 docs/         all statements in English and Polish, pictures, the page with the sliders
 tools/        films and charts, drawn with the kit in tools/style

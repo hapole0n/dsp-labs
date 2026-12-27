@@ -251,17 +251,17 @@
   },
   "7b.4": {
    "rectangular_50_width": 0.03544,
-   "rectangular_50_side_lobe_db": -13.2,
+   "rectangular_50_side_lobe_db": -13.25,
    "hann_50_width": 0.0588,
-   "hann_50_side_lobe_db": -31.5,
+   "hann_50_side_lobe_db": -31.47,
    "rectangular_100_width": 0.01772,
-   "rectangular_100_side_lobe_db": -13.3,
+   "rectangular_100_side_lobe_db": -13.26,
    "hann_100_width": 0.0291,
-   "hann_100_side_lobe_db": -31.5,
+   "hann_100_side_lobe_db": -31.47,
    "rectangular_200_width": 0.008859,
-   "rectangular_200_side_lobe_db": -13.3,
+   "rectangular_200_side_lobe_db": -13.26,
    "hann_200_width": 0.01448,
-   "hann_200_side_lobe_db": -31.5
+   "hann_200_side_lobe_db": -31.47
   },
   "8.1": {
    "order_36_transition_hz": 253.2,

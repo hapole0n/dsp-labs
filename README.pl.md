@@ -24,7 +24,7 @@ Własne liczby można sprawdzić na stronie [docs/index.html](docs/index.html): 
 
 ![Okno rośnie z 50 do 200 próbek. Dwa tony, które były w widmie jednym pikiem, rozdzielają się na dwa](docs/assets/window.webp)
 
-Dwa tony leżą blisko siebie. Z 50 próbek powstaje w widmie jeden pik, z 200 próbek dwa, bo główny listek okna zrobił się cztery razy węższy. Najwyższy listek boczny ma przy każdej długości -13,3 dB. Żeby go obniżyć, trzeba zmienić kształt okna: okno Hanna ma -31,5 dB, a jego główny listek jest około 1,6 raza szerszy.
+Dwa tony leżą blisko siebie. Z 50 próbek powstaje w widmie jeden pik, z 200 próbek dwa, bo główny listek okna zrobił się cztery razy węższy. Najwyższy listek boczny prawie się nie zmienia: ma -13,25 dB dla 50 próbek i -13,26 dB dla 200. Żeby go obniżyć, trzeba zmienić kształt okna: okno Hanna ma -31,5 dB, a jego główny listek jest około 1,6 raza szerszy.
 
 ## Filtr, który wzmacnia 95 milionów razy
 
@@ -131,6 +131,7 @@ pytest
 src/dsplab/   signals, fourier, convolution, smoothing, sampling, windows, fir
               experiments.py i claims.json: stwierdzenia i to, co dla nich policzono
 tests/        wzory, scipy, odczyty z 2024 roku, polecenia
+notebooks/    najważniejsze doświadczenia z wykresami
 coursework/   99 wykresów z MATLAB-a ze sprawozdań
 docs/         wszystkie stwierdzenia po polsku i po angielsku, obrazy, strona z suwakami
 tools/        filmy i wykresy, rysowane zestawem z tools/style

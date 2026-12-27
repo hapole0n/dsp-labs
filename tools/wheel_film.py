@@ -45,7 +45,7 @@ def wheel_window(picture: Image.Image, turns: float, f: float, w: float, h: floa
     dark = {GREEN: (20, 140, 70), RED: (206, 34, 34), GOLD: (176, 112, 0)}[color]
     gauge(c, x, g + 3, g, f, (0, 12, 5), INK, "real turns/s", f"{f:.1f}")
     gauge(c, x, 3 * g + 6, g, seen, (-5, 5, 5), dark, "looks like", f"{abs(seen):.1f}")
-    c.text(x, h - 10, word, 15, dark, "mm", bold=True)
+    c.text(x, h - 11, word, 17, dark, "mm", bold=True)
     return c.done()
 
 

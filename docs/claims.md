@@ -79,7 +79,7 @@ Report sent on 03.06.2024.
 | 7b.1 | Fewer samples with the same number of periods ... the spectrum gets wider and the peaks less clear | **partly** | Wider on the axis, yes: the lines are 0.01 and 0.02 Hz apart. The peaks stay as clear: 0.637 high with 1000 samples and 0.637 with 500, the lines beside them are 0. |
 | 7b.2 | Leakage is easier to see when the frequency is not a whole multiple of the sampling frequency | **wrong** | None of the four tones is a multiple of 10 Hz. What counts is the distance of the lines, 10 Hz / 1000 samples = 0.01 Hz: 0.2 and 0.3 Hz fit and the other lines are 0, with 0.203 Hz 50 other lines are higher than 1% of the peak, with 0.303 Hz 60. |
 | 7b.3 | With two sines of similar frequency leakage makes it hard to tell them apart | **right** | True, but 0.8 and 0.403 Hz of the lab are 40 lines apart. A harder case: a tone 100 times weaker and 8.5 lines away is lost in the leakage (0.026 around it, 0.016 on its line), with a Hann window it stands out (0.001 and 0.005). |
-| 7b.4 | A longer window reduces leakage, but it widens the main lobe | **wrong** | The other way round. With 50, 100 and 200 samples the main lobe of the rectangular window is 0.0354, 0.0177 and 0.0089 wide (1 is half of the sampling frequency), and the highest side lobe stays at -13.3 dB. The figures of the lab show 0.0352, 0.0176 and 0.0088. |
+| 7b.4 | A longer window reduces leakage, but it widens the main lobe | **wrong** | The other way round. With 50, 100 and 200 samples the main lobe of the rectangular window is 0.0354, 0.0177 and 0.0089 wide (1 is half of the sampling frequency), and the highest side lobe hardly changes, -13.25 dB and -13.26 dB. The figures of the lab show 0.0352, 0.0176 and 0.0088. |
 
 ## Lab 8: FIR filters
 
