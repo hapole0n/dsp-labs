@@ -464,20 +464,20 @@ def amplifying_filters() -> Numbers:
     f = np.arange(200) / 200  # the points of freqz(b, 1, 200, fp) in the report
     out = {}
     for band in ((0.36, 0.44), (0.44, 0.52), (0.36, 0.52)):
-        gain = np.abs(windows.response(equiripple(band)[0], f))
+        h, error = equiripple(band)
+        gain = np.abs(windows.response(h, f))
         name = f"band_{round(band[0] * HALF_RATE)}_{round(band[1] * HALF_RATE)}"
         out[f"{name}_at_hz"] = f[gain.argmax()] * HALF_RATE
-        if gain.max() > 1e6:
-            out[f"{name}_gain_million"] = gain.max() / 1e6
-            out[f"{name}_highest_beside_the_gap"] = gain[(f <= band[0]) | (f >= band[1])].max()
-        else:
-            out[f"{name}_gain"] = gain.max()
+        out[f"{name}_error_in_the_bands"] = error
+        out[f"{name}_highest_beside_the_gap"] = gain[(f <= band[0]) | (f >= band[1])].max()
+        out[f"{name}_gain"] = gain.max()
     h, _ = equiripple_with_all_bands()
     fine = np.linspace(0, 1, 5001)
     gain = np.abs(windows.response(h, fine))
     out["all_bands_gain"] = gain.max()
     out["all_bands_stop_db"] = round(20 * float(np.log10(gain[(fine < 0.3) | (fine > 0.5)].max())))
-    return _tidied(out)
+    million = tidy(out.pop("band_900_1300_gain") / 1e6, 5)
+    return _tidied(out) | {"band_900_1300_gain_million": million}
 
 
 def picking_out() -> Numbers:

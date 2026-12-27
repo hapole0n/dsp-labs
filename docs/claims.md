@@ -25,13 +25,13 @@ Report sent on 07.04.2024.
 |---|---|---|---|
 | 4.1 | the typical triangular shape of the autocorrelation of white noise ... the values are independent in time | **wrong** | The triangle comes from the constant 10: without any noise the curve is the same within 0.04%. White noise gives one spike, everything beside it stays below 16% of the peak. |
 | 4.2 | The values gather around 10, the distribution is close to normal | **right** | Mean 10.00, deviation 0.052, 70% of the samples within one deviation (a normal distribution has 68%). |
-| 4.3 | triangular signal ... high correlation at small shifts | **right** | 0.998 of the peak at a shift of 1, 0.944 at 5, 0.235 at 25. |
+| 4.3 | high correlation of the triangular signal with itself at small shifts | **right** | 0.998 of the peak at a shift of 1, 0.944 at 5, 0.235 at 25. |
 | 4.4 | the signal is a triangle, so the values in the middle of the range are the most frequent | **wrong** | A straight line passes every height equally often: each value occurs exactly 2 times, and the middle half of the range holds 26 of 50 samples. |
 | 4.5 | The fast fall of the autocorrelation shows that the samples of the Gaussian signal are independent | **wrong** | This signal is a pulse from a formula, nothing in it is random. Neighbours are almost equal (0.999 of the peak at a shift of 1), half of the peak is reached only at a shift of 26.6 samples. |
 | 4.6 | The histogram of the Gaussian pulse is symmetric about the middle value | **wrong** | The pulse is close to 0 most of the time: 222 of 301 samples lie in the lowest of 20 bins, 11 in the highest. |
-| 4.7 | Autocorrelation of Gaussian noise ... independent samples ... fast fall | **right** | Of the first 100 shifts 98 stay within 0.063 of the peak, for independent samples about 95 are expected. |
+| 4.7 | this noise is described well by a stationary process with independent samples | **right** | Of the first 100 shifts 98 stay within 0.063 of the peak, for independent samples about 95 are expected. |
 | 4.8 | a constant component brings no correlation in time between the samples | **wrong** | It does: uniform noise from 0 to 10 has 0.74 of the peak at a shift of 1, after the mean is removed -0.03. The program of the lab removed the mean first, so its figure could not show it. |
-| 4.9 | Convolution of two rectangles ... sum of the lengths minus one ... a trapezoid | **right** | 21 and 369 samples give 389, 349 of them on the flat top at 21. |
+| 4.9 | The convolution of two rectangles has the length of both together minus one. Its shape is a trapezoid | **right** | 21 and 369 samples give 389, 349 of them on the flat top at 21. |
 | 4.10 | The convolution of two exponentials is an exponential too | **partly** | It looks like it with 10^n, which outgrows everything: the ratio of neighbours is 10.000. Two falling ones, 0.9^n and 0.76^n, first rise from 1 to 2.42 at n = 5. |
 | 4.11 | a change of the relative position of the inputs changes the form of the result | **wrong** | Only its place. One input moved by 7 samples moves the result by 7, the values differ by 0. |
 
@@ -41,11 +41,11 @@ Report sent on 21.05.2024.
 
 | | The report of 2024 | Verdict | The experiment |
 |---|---|---|---|
-| 5.1 | A larger n ... smooths better ... loses details | **right** | Gaussian kernel, n = 5, 20, 40: 60, 27 and 19% of the noise stay, and 99, 86 and 63% of the height of a narrow peak. |
+| 5.1 | A larger n ... smooths the signal better, but may distort it | **right** | Gaussian kernel, n = 5, 20, 40: 60, 27 and 19% of the noise stay, and 99, 86 and 63% of the height of a narrow peak. |
 | 5.2 | A higher degree of the polynomial smooths better | **wrong** | It smooths less. With 67 points degree 2 leaves 18% of the noise and degree 5 23%. Degrees 2 and 3 are the same filter, the difference is 0. |
 | 5.3 | A larger smoothing factor smooths better | **wrong** | It smooths less. In y[n] = a x[n] + (1 - a) y[n-1] the factor 0.01 leaves 7% of the noise, 0.1 leaves 23% and 0.3 leaves 42%. |
 | 5.4 | The rectangular filter ... may bring a delay | **partly** | Used once, a mean of 40 samples is late by 19.5. The program of the lab filtered there and back (filtfilt), and then the delay is 0. |
-| 5.5 | [median filter] Length of the impulse response = 50 | **wrong** | A median has no impulse response: a pulse of height 1000 comes out as 0. The filter is not linear, the median of a sum differs from the sum of the medians by up to 254. |
+| 5.5 | [median filter] Length of the impulse response of the filter = 50 | **wrong** | A median has no impulse response: a pulse of height 1000 comes out as 0. The filter is not linear, the median of a sum differs from the sum of the medians by up to 254. |
 
 ## Lab 6: Sampling
 
@@ -57,7 +57,7 @@ Report sent on 12.05.2024.
 | 6.2 | Task 2 showed that a higher sampling frequency removes aliasing | **right** | True, but all five runs of task 2 used 10 samples per second. A tone of 9 Hz is seen at 1 Hz with 10, at 6 Hz with 15 and at 9 Hz with 20, and only then sinc interpolation gives it back (error 0.00, with 15 samples 1.91). |
 | 6.3 | a phase shift does not move the replicas of the spectrum, but it changes their amplitude | **partly** | For 1 Hz the line is 0.50 high at every phase. The amplitude changes only at whole multiples of half the sampling frequency, as in task 3 with 10 Hz: 0.87, 0.81, 0.71, 0.50 and 0.00 for 30, 36, 45, 60 and 90 degrees. Four of the five figures of the lab show 1.00, the phase was added only to the drawn curve. |
 | 6.4 | Task 4 showed that modulation of the signal influences the spectrum after sampling | **wrong** | Nothing was modulated: a tone of 1 Hz and its alias of 9 Hz were added. In the samples both are the same tone, so their phase decides about the sum: lines of 0.71 and 0.97 for 90 and 30 degrees, as in the figures of the lab. At 180 degrees two full tones leave samples of 0. |
-| 6.5 | sampling below twice the highest frequency leads to aliasing, and the signal cannot be restored | **right** | At 10 samples per second the samples of 1 Hz and 9 Hz differ by 0, nothing can tell them apart. Exactly twice is not enough either: a sine of 5 Hz gives samples of 0, a cosine of 1. |
+| 6.5 | Sampling below twice the highest frequency leads to aliasing, and the signal cannot be restored | **right** | At 10 samples per second the samples of 1 Hz and 9 Hz differ by 0, nothing can tell them apart. Exactly twice is not enough either: a sine of 5 Hz gives samples of 0, a cosine of 1. |
 
 ## Lab 7a: DFT, part 1
 
