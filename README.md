@@ -10,13 +10,13 @@ English | [Polski](README.pl.md)
 
 In spring 2024 I handed in seven lab reports on digital signal processing. Now each of their statements that a number can decide has an experiment: 39 statements, 13 right, 8 partly right, 18 wrong. Everything here is a simulation, nothing was measured on hardware.
 
-| What my report of 2024 said | What the experiment shows |
+| What my reports of 2024 said, translated | What the experiment shows |
 |---|---|
 | "As the frequencies grow, the spectrum begins to overlap itself" | There was only one tone. Above half of the sampling frequency it comes back as a slower one. In the film above 9 turns a second look like 1 turn backwards, 10 stand still, 11 look like 1. |
 | "A longer window ... widens the main lobe" | It gets narrower: 0.0354 with 50 samples, 0.0177 with 100, 0.0089 with 200. The figures of the report show it too: 0.0352, 0.0176, 0.0088. |
 | "The right filter picks out the components with the wanted frequencies" | The three filters of the last task amplify, one of them 95 million times. The report has the figure and does not mention it. |
 
-The film of the wheel has 10 pictures a second, so the film itself takes the samples: in each picture the wheel is where it really is. The hub cap is a cebularz, an onion flatbread from Lublin. Nothing on it repeats. With five equal spokes the wheel would look the same after a fifth of a turn, and the direction would be lost much earlier.
+The film of the wheel has 10 pictures a second, so the film itself takes the samples. In each picture the wheel is where it really is. The hub cap is a cebularz, an onion flatbread from Lublin. Nothing on it repeats. With five equal spokes the wheel would look the same after a fifth of a turn, and the direction would be lost much earlier.
 
 For your own numbers open [docs/index.html](docs/index.html) from a clone of the repository in a browser: two sliders, the wheel, the samples and the spectrum, without any installation.
 
@@ -78,7 +78,7 @@ Convolution was right: two rectangles of 21 and 369 samples give a trapezoid of 
 
 ![Spectrum of 0.2 Hz with one line, and of 0.203 Hz with leakage, with and without a Hann window](docs/assets/lab7b.png)
 
-That removed harmonics round a square wave off was right. The film adds them one after another. The wave overshoots, and more harmonics do not help: the highest point stays at 1.18.
+The report was right that a square wave gets rounder when its harmonics are removed. The film goes the other way and adds them. The wave overshoots, and more harmonics do not help: the highest point stays at 1.18.
 
 ![Turning circles add up to a square wave: 1, 2, 4, 8 and 16 harmonics](docs/assets/harmonics.webp)
 

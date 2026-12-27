@@ -10,13 +10,13 @@
 
 Wiosną 2024 roku oddałem siedem sprawozdań z laboratorium cyfrowego przetwarzania sygnałów. Teraz każde ich stwierdzenie, o którym może rozstrzygnąć liczba, ma swoje doświadczenie: stwierdzeń jest 39, z tego 13 dobrych, 8 częściowo dobrych i 18 złych. Wszystko tutaj to symulacja, niczego nie mierzono na sprzęcie.
 
-| Co napisałem w sprawozdaniu w 2024 roku | Co pokazuje doświadczenie |
+| Co napisałem w sprawozdaniach w 2024 roku | Co pokazuje doświadczenie |
 |---|---|
 | "wraz ze wzrostem częstotliwości składowych sygnału ... widmo po próbkowaniu zaczyna nakładać się na siebie" | Był tylko jeden ton. Powyżej połowy częstotliwości próbkowania wraca jako wolniejszy. Na filmie u góry 9 obrotów na sekundę wygląda jak 1 obrót wstecz, przy 10 koło stoi, a 11 wygląda jak 1. |
 | "Zwiększenie długości okna ... poszerza główny listek widma" | Listek się zwęża: 0,0354 dla 50 próbek, 0,0177 dla 100, 0,0089 dla 200. Widać to też na wykresach w sprawozdaniu: 0,0352, 0,0176, 0,0088. |
 | "Odpowiedni filtr pozwala wyodrębnić składowe o pożądanych częstotliwościach" | Trzy filtry z ostatniego zadania wzmacniają, jeden z nich 95 milionów razy. W sprawozdaniu jest ten wykres i ani słowa o nim. |
 
-Film z kołem ma 10 klatek na sekundę, więc próbki pobiera on sam: na każdej klatce koło jest tam, gdzie jest naprawdę. Kołpak to cebularz, placek z cebulą z Lublina. Nic się na nim nie powtarza. Koło z pięcioma równymi szprychami wyglądałoby tak samo już po jednej piątej obrotu i kierunek zgubiłby się dużo wcześniej.
+Film z kołem ma 10 klatek na sekundę, więc sam pobiera próbki. Na każdej klatce koło jest tam, gdzie jest naprawdę. Kołpak to cebularz, placek z cebulą z Lublina. Nic się na nim nie powtarza. Koło z pięcioma równymi szprychami wyglądałoby tak samo już po jednej piątej obrotu i kierunek zgubiłby się dużo wcześniej.
 
 Własne liczby można sprawdzić na stronie [docs/index.html](docs/index.html): po sklonowaniu repozytorium wystarczy otworzyć ją w przeglądarce, bez żadnej instalacji. Są na niej dwa suwaki, koło, próbki i widmo.
 
@@ -78,7 +78,7 @@ Splot był opisany dobrze: z prostokątów o długości 21 i 369 próbek wychodz
 
 ![Widmo tonu 0,2 Hz z jedną linią i tonu 0,203 Hz z przeciekiem, bez okna Hanna i z nim](docs/assets/lab7b.png)
 
-Dobrze było opisane to, że usuwanie harmonicznych zaokrągla falę prostokątną. Film dodaje je po kolei. Fala ma przerosty i dokładanie harmonicznych ich nie usuwa: najwyższy punkt zostaje na 1,18.
+Sprawozdanie dobrze opisywało, że fala prostokątna po usunięciu harmonicznych się zaokrągla. Film pokazuje drogę odwrotną i dodaje je po kolei. Fala ma przerosty, a dokładanie harmonicznych ich nie usuwa: najwyższy punkt zostaje na 1,18.
 
 ![Obracające się okręgi składają się na falę prostokątną: 1, 2, 4, 8 i 16 harmonicznych](docs/assets/harmonics.webp)
 
