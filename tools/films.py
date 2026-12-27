@@ -77,12 +77,9 @@ def window(results: dict) -> Film:
             b.line([(px, y - 4), (px, y + 4)], BLUE, 1.6)
         b.text(8, 5, "two tones", 10, GOLD)
         b.text(62, 5, "one tone and the width of its main lobe", 10, BLUE)
-        between = both[(grid > tones[0]) & (grid < tones[1])].min()
-        depth = between / min(both[np.abs(grid - f).argmin()] for f in tones)
-        word, color = (
-            ("two peaks", GREEN) if depth < 0.7 else ("hard to tell", GOLD) if depth < 0.99 else ("one peak", RED)
-        )
-        b.text(right.w - 10, 5, word, 12, color, "ra", bold=True)
+        dip = both[(grid > tones[0]) & (grid < tones[1])].min()
+        clear = dip < 0.7 * min(both[np.abs(grid - f).argmin()] for f in tones)
+        b.text(right.w - 10, 5, "two peaks" if clear else "one peak", 12, GREEN if clear else RED, "ra", bold=True)
         frames.append(put(s, [(left, a.done()), (right, b.done())]))
     return frames, MS
 
