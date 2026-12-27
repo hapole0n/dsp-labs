@@ -78,7 +78,7 @@
   "said": "wysoką korelację sygnału [trójkątnego] z samym sobą w niewielkich przesunięciach",
   "said_en": "high correlation of the triangular signal with itself at small shifts",
   "found_en": "{at_shift_1:.3f} of the peak at a shift of 1, {at_shift_5:.3f} at 5, {at_shift_25:.3f} at 25.",
-  "found_pl": "{at_shift_1:.3f} maksimum dla przesunięcia 1, {at_shift_5:.3f} dla 5, {at_shift_25:.3f} dla 25."
+  "found_pl": "{at_shift_1:.3f} maksimum dla przesunięcia 1; {at_shift_5:.3f} dla 5; {at_shift_25:.3f} dla 25."
  },
  {
   "id": "4.4",
@@ -86,8 +86,8 @@
   "experiment": "histogram_of_triangle",
   "said": "sygnał ma kształt trójkątny, najczęściej pojawiają się wartości w środku zakresu, a mniej na końcach",
   "said_en": "the signal is a triangle, so the values in the middle of the range are the most frequent",
-  "found_en": "A straight line passes every height equally often: each value occurs exactly {most} times, and the middle half of the range holds {in_the_middle_half} of {samples} samples.",
-  "found_pl": "Prosta przechodzi przez każdą wysokość tak samo często: każda wartość występuje dokładnie {most} razy, a w środkowej połowie zakresu leży {in_the_middle_half} z {samples} próbek."
+  "found_en": "The signal rises and falls evenly, so each value occurs exactly {most} times, and the middle half of the range holds {in_the_middle_half} of {samples} samples.",
+  "found_pl": "Sygnał rośnie i maleje równomiernie, więc każda wartość występuje dokładnie {most} razy, a w środkowej połowie zakresu leży {in_the_middle_half} z {samples} próbek."
  },
  {
   "id": "4.5",
@@ -123,7 +123,7 @@
   "said": "składowa stała nie wprowadza korelacji czasowej między próbkami sygnału",
   "said_en": "a constant component brings no correlation in time between the samples",
   "found_en": "It does: uniform noise from 0 to 10 has {with_mean_at_shift_1:.2f} of the peak at a shift of 1, after the mean is removed {without_mean_at_shift_1:.2f}. The program of the lab removed the mean first, so its figure could not show it.",
-  "found_pl": "Wprowadza: szum jednorodny od 0 do 10 ma dla przesunięcia 1 {with_mean_at_shift_1:.2f} maksimum, a po odjęciu średniej {without_mean_at_shift_1:.2f}. Program z laboratorium najpierw odjął średnią, więc jego wykres nie mógł tego pokazać."
+  "found_pl": "Wprowadza: szum jednorodny od 0 do 10 osiąga przy przesunięciu o jedną próbkę {with_mean_at_shift_1:.2f} maksimum, a po odjęciu średniej {without_mean_at_shift_1:.2f}. Program z laboratorium najpierw odjął średnią, więc jego wykres nie mógł tego pokazać."
  },
  {
   "id": "4.9",
@@ -168,7 +168,7 @@
   "said": "Zwiększenie ... stopnia wielomianu prowadzi do lepszego wygładzenia",
   "said_en": "A higher degree of the polynomial smooths better",
   "found_en": "It smooths less. With 67 points degree 2 leaves {degree_2_noise_percent:.0f}% of the noise and degree 5 {degree_5_noise_percent:.0f}%. Degrees 2 and 3 are the same filter, the difference is {difference_between_2_and_3:g}.",
-  "found_pl": "Wygładza słabiej. Przy 67 punktach stopień 2 zostawia {degree_2_noise_percent:.0f}% szumu, a stopień 5 {degree_5_noise_percent:.0f}%. Stopnie 2 i 3 to ten sam filtr, różnica wynosi {difference_between_2_and_3:g}."
+  "found_pl": "Wygładza słabiej. Przy 67 punktach stopień 2 zostawia {degree_2_noise_percent:.0f}% szumu, a stopień 5 już {degree_5_noise_percent:.0f}%. Stopnie 2 i 3 to ten sam filtr, różnica wynosi {difference_between_2_and_3:g}."
  },
  {
   "id": "5.3",
@@ -177,7 +177,7 @@
   "said": "Zwiększenie ... współczynnika wygładzania skutkuje lepszym wygładzeniem",
   "said_en": "A larger smoothing factor smooths better",
   "found_en": "It smooths less. In y[n] = a x[n] + (1 - a) y[n-1] the factor 0.01 leaves {a_0.01_noise_percent:.0f}% of the noise, 0.1 leaves {a_0.1_noise_percent:.0f}% and 0.3 leaves {a_0.3_noise_percent:.0f}%.",
-  "found_pl": "Wygładza słabiej. We wzorze y[n] = a x[n] + (1 - a) y[n-1] współczynnik 0.01 zostawia {a_0.01_noise_percent:.0f}% szumu, 0.1 zostawia {a_0.1_noise_percent:.0f}%, a 0.3 {a_0.3_noise_percent:.0f}%."
+  "found_pl": "Wygładza słabiej. We wzorze y[n] = a x[n] + (1 - a) y[n-1] współczynnik 0.01 zostawia {a_0.01_noise_percent:.0f}% szumu, 0.1 zostawia {a_0.1_noise_percent:.0f}%, a 0.3 aż {a_0.3_noise_percent:.0f}%."
  },
  {
   "id": "5.4",
@@ -204,7 +204,7 @@
   "said": "wraz ze wzrostem częstotliwości składowych sygnału (f1 i f2), widmo po próbkowaniu zaczyna nakładać się na siebie",
   "said_en": "as the frequencies grow, the spectrum after sampling begins to overlap itself",
   "found_en": "Each run had one tone: its line and the mirror image only come closer, meet at 5 Hz and pass each other. Above 5 Hz the samples show a slower tone. At 10 samples per second 9 Hz looks like 1 Hz turning backwards ({seen_9:g}), 10 Hz stands still ({seen_10:g}), 11 Hz looks like {seen_11:g} Hz.",
-  "found_pl": "W każdej próbie był jeden ton: jego linia i lustrzane odbicie zbliżają się tylko do siebie, spotykają się na 5 Hz i mijają. Powyżej 5 Hz próbki pokazują wolniejszy ton. Przy 10 próbkach na sekundę 9 Hz wygląda jak 1 Hz obracający się wstecz ({seen_9:g}), 10 Hz stoi ({seen_10:g}), a 11 Hz wygląda jak {seen_11:g} Hz."
+  "found_pl": "W każdej próbie był jeden ton: jego linia i lustrzane odbicie tylko zbliżają się do siebie, spotykają się na 5 Hz i mijają. Powyżej 5 Hz próbki pokazują wolniejszy ton. Przy 10 próbkach na sekundę 9 Hz wygląda jak 1 Hz obracający się wstecz ({seen_9:g}), 10 Hz stoi ({seen_10:g}), a 11 Hz wygląda jak {seen_11:g} Hz."
  },
  {
   "id": "6.2",
@@ -222,7 +222,7 @@
   "said": "przesunięcie fazowe nie wpływa na częstotliwości, na których pojawiają się repliki widma, ale zmienia ich amplitudę",
   "said_en": "a phase shift does not move the replicas of the spectrum, but it changes their amplitude",
   "found_en": "For 1 Hz the line is {at_1_hz_lowest:.2f} high at every phase. The amplitude changes only at whole multiples of half the sampling frequency, as in task 3 with 10 Hz: {at_10_hz_phase_30:.2f}, {at_10_hz_phase_36:.2f}, {at_10_hz_phase_45:.2f}, {at_10_hz_phase_60:.2f} and {at_10_hz_phase_90:.2f} for 30, 36, 45, 60 and 90 degrees. Four of the five figures of the lab show 1.00, the phase was added only to the drawn curve.",
-  "found_pl": "Dla 1 Hz linia ma wysokość {at_1_hz_lowest:.2f} przy każdej fazie. Amplituda zmienia się tylko dla wielokrotności połowy częstotliwości próbkowania, jak w zadaniu 3 dla 10 Hz: {at_10_hz_phase_30:.2f}, {at_10_hz_phase_36:.2f}, {at_10_hz_phase_45:.2f}, {at_10_hz_phase_60:.2f} i {at_10_hz_phase_90:.2f} dla 30, 36, 45, 60 i 90 stopni. Cztery z pięciu wykresów z laboratorium pokazują 1.00, bo fazę dodano tylko do rysowanej krzywej."
+  "found_pl": "Dla 1 Hz linia ma wysokość {at_1_hz_lowest:.2f} przy każdej fazie. Amplituda zmienia się tylko dla wielokrotności połowy częstotliwości próbkowania, jak w zadaniu 3 dla 10 Hz: {at_10_hz_phase_30:.2f}; {at_10_hz_phase_36:.2f}; {at_10_hz_phase_45:.2f}; {at_10_hz_phase_60:.2f} i {at_10_hz_phase_90:.2f} dla 30, 36, 45, 60 i 90 stopni. Cztery z pięciu wykresów z laboratorium pokazują 1.00, bo fazę dodano tylko do rysowanej krzywej."
  },
  {
   "id": "6.4",
@@ -248,8 +248,8 @@
   "experiment": "periods_of_a_square_wave",
   "said": "Dla sygnału o jednym okresie widmo jest ciągłe, a dla sygnału o 10 okresach widoczne są wyraźne piki",
   "said_en": "For one period the spectrum is continuous, for 10 periods there are clear peaks",
-  "found_en": "Both spectra have {lines} lines, {distance_hz:g} Hz apart. {periods_1_not_zero} of them are not zero with one period and {periods_10_not_zero} with ten, so they only stand closer together. The first harmonic is {periods_1_first_harmonic:.3f} in both.",
-  "found_pl": "Oba widma mają {lines} linii co {distance_hz:g} Hz. Niezerowych jest {periods_1_not_zero} dla jednego okresu i {periods_10_not_zero} dla dziesięciu, więc po prostu stoją gęściej. Pierwsza harmoniczna ma w obu {periods_1_first_harmonic:.3f}."
+  "found_en": "Both spectra have {lines} lines, {distance_hz:g} Hz apart. {periods_1_not_zero} of them are not zero with one period and {periods_10_not_zero} with ten, so with one period the lines only stand closer together. The first harmonic is {periods_1_first_harmonic:.3f} in both.",
+  "found_pl": "Oba widma mają {lines} linii co {distance_hz:g} Hz. Niezerowych jest {periods_1_not_zero} dla jednego okresu i {periods_10_not_zero} dla dziesięciu, więc przy jednym okresie linie po prostu stoją gęściej. Pierwsza harmoniczna ma w obu {periods_1_first_harmonic:.3f}."
  },
  {
   "id": "7a.2",
@@ -266,8 +266,8 @@
   "experiment": "triangle_and_sawtooth",
   "said": "Dla sygnału o wypełnieniu 0,5 (symetryczny) amplitudy harmonicznych są mniejsze niż dla ... (piłokształtny)",
   "said_en": "The harmonics of the symmetric triangle are smaller than those of the sawtooth",
-  "found_en": "From the second on: {triangle_2:g} and {sawtooth_2:.3f}, {triangle_3:.3f} and {sawtooth_3:.3f}. The first one is larger, {triangle_1:.3f} against {sawtooth_1:.3f}, and the power is the same, {triangle_power:.2f}.",
-  "found_pl": "Od drugiej tak: {triangle_2:g} i {sawtooth_2:.3f}, {triangle_3:.3f} i {sawtooth_3:.3f}. Pierwsza jest większa, {triangle_1:.3f} wobec {sawtooth_1:.3f}, a moc jest taka sama, {triangle_power:.2f}."
+  "found_en": "From the second harmonic on: {triangle_2:g} and {sawtooth_2:.3f}, {triangle_3:.3f} and {sawtooth_3:.3f}. The first one is larger, {triangle_1:.3f} against {sawtooth_1:.3f}, and the power is the same, {triangle_power:.2f}.",
+  "found_pl": "Od drugiej harmonicznej tak: {triangle_2:g} i {sawtooth_2:.3f}; {triangle_3:.3f} i {sawtooth_3:.3f}. Pierwsza jest większa, {triangle_1:.3f} wobec {sawtooth_1:.3f}, a moc jest taka sama, {triangle_power:.2f}."
  },
  {
   "id": "7a.4",
@@ -312,7 +312,7 @@
   "said": "Zwiększenie długości okna funkcji okna zmniejsza przeciek widma, ale także poszerza główny listek widma",
   "said_en": "A longer window reduces leakage, but it widens the main lobe",
   "found_en": "The other way round. With 50, 100 and 200 samples the main lobe of the rectangular window is {rectangular_50_width:.4f}, {rectangular_100_width:.4f} and {rectangular_200_width:.4f} wide (1 is half of the sampling frequency), and the highest side lobe hardly changes, {rectangular_50_side_lobe_db:.2f} dB and {rectangular_200_side_lobe_db:.2f} dB. The figures of the lab show 0.0352, 0.0176 and 0.0088.",
-  "found_pl": "Jest odwrotnie. Dla 50, 100 i 200 próbek główny listek okna prostokątnego ma szerokość {rectangular_50_width:.4f}, {rectangular_100_width:.4f} i {rectangular_200_width:.4f} (1 to połowa częstotliwości próbkowania), a najwyższy listek boczny prawie się nie zmienia, {rectangular_50_side_lobe_db:.2f} dB i {rectangular_200_side_lobe_db:.2f} dB. Wykresy z laboratorium pokazują 0.0352, 0.0176 i 0.0088."
+  "found_pl": "Jest odwrotnie. Dla 50, 100 i 200 próbek główny listek okna prostokątnego ma szerokość {rectangular_50_width:.4f}; {rectangular_100_width:.4f} i {rectangular_200_width:.4f} (1 to połowa częstotliwości próbkowania), a najwyższy listek boczny prawie się nie zmienia, {rectangular_50_side_lobe_db:.2f} dB i {rectangular_200_side_lobe_db:.2f} dB. Wykresy z laboratorium pokazują 0.0352; 0.0176 i 0.0088."
  },
  {
   "id": "8.1",

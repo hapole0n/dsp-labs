@@ -2,7 +2,7 @@
 
 [Polski](claims.pl.md), back to the [README](../README.md)
 
-39 statements that a number can decide: 13 right, 8 partly right, 18 wrong. The words of the reports are translated, the original is in the Polish version. General sentences without anything to check are left out. This file is written by `dsplab results`.
+39 statements that a number can decide: 13 right, 8 partly right, 18 wrong. The words of the reports are translated, the original is in the Polish version. General sentences without anything to check are left out. A difference of 0 means below 1e-12. This file is written by `dsplab results`.
 
 ## Lab 3: Basic signals
 
@@ -26,7 +26,7 @@ Report sent on 07.04.2024.
 | 4.1 | the typical triangular shape of the autocorrelation of white noise ... the values are independent in time | **wrong** | The triangle comes from the constant 10: without any noise the curve is the same within 0.04%. White noise gives one spike, everything beside it stays below 16% of the peak. |
 | 4.2 | The values gather around 10, the distribution is close to normal | **right** | Mean 10.00, deviation 0.052, 70% of the samples within one deviation (a normal distribution has 68%). |
 | 4.3 | high correlation of the triangular signal with itself at small shifts | **right** | 0.998 of the peak at a shift of 1, 0.944 at 5, 0.235 at 25. |
-| 4.4 | the signal is a triangle, so the values in the middle of the range are the most frequent | **wrong** | A straight line passes every height equally often: each value occurs exactly 2 times, and the middle half of the range holds 26 of 50 samples. |
+| 4.4 | the signal is a triangle, so the values in the middle of the range are the most frequent | **wrong** | The signal rises and falls evenly, so each value occurs exactly 2 times, and the middle half of the range holds 26 of 50 samples. |
 | 4.5 | The fast fall of the autocorrelation shows that the samples of the Gaussian signal are independent | **wrong** | This signal is a pulse from a formula, nothing in it is random. Neighbours are almost equal (0.999 of the peak at a shift of 1), half of the peak is reached only at a shift of 26.6 samples. |
 | 4.6 | The histogram of the Gaussian pulse is symmetric about the middle value | **wrong** | The pulse is close to 0 most of the time: 222 of 301 samples lie in the lowest of 20 bins, 11 in the highest. |
 | 4.7 | this noise is described well by a stationary process with independent samples | **right** | Of the first 100 shifts 98 stay within 0.063 of the peak, for independent samples about 95 are expected. |
@@ -65,9 +65,9 @@ Report sent on 21.05.2024.
 
 | | The report of 2024 | Verdict | The experiment |
 |---|---|---|---|
-| 7a.1 | For one period the spectrum is continuous, for 10 periods there are clear peaks | **partly** | Both spectra have 500 lines, 0.02 Hz apart. 250 of them are not zero with one period and 25 with ten, so they only stand closer together. The first harmonic is 0.637 in both. |
+| 7a.1 | For one period the spectrum is continuous, for 10 periods there are clear peaks | **partly** | Both spectra have 500 lines, 0.02 Hz apart. 250 of them are not zero with one period and 25 with ten, so with one period the lines only stand closer together. The first harmonic is 0.637 in both. |
 | 7a.2 | The harmonics are larger with a duty cycle of 20% than with 70% | **wrong** | The first harmonic is 0.374 with 20% and 0.515 with 70%, the power of all harmonics 0.64 and 0.84. Of the first ten only 2 are larger with 20%. |
-| 7a.3 | The harmonics of the symmetric triangle are smaller than those of the sawtooth | **partly** | From the second on: 0 and 0.159, 0.045 and 0.106. The first one is larger, 0.405 against 0.318, and the power is the same, 0.33. |
+| 7a.3 | The harmonics of the symmetric triangle are smaller than those of the sawtooth | **partly** | From the second harmonic on: 0 and 0.159, 0.045 and 0.106. The first one is larger, 0.405 against 0.318, and the power is the same, 0.33. |
 | 7a.4 | The more harmonics are removed, the more the signal loses its shape | **right** | With only the first harmonic a sine of height 1.27 is left. On the way there the square wave of height 1 overshoots: 1.19 with the harmonics up to 13, 1.20 with the first and the third. |
 
 ## Lab 7b: DFT, part 2

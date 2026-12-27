@@ -62,8 +62,7 @@ def _fill(template: str, numbers: dict) -> str:
 
 
 def polish(text: str) -> str:
-    """Decimal comma, and a space between thousands."""
-    text = re.sub(r"(?<=\d),(?=\d{3})", " ", text)
+    """Decimal comma."""
     return re.sub(r"(?<=\d)\.(?=\d)", ",", text)
 
 
@@ -94,7 +93,8 @@ def table(results: dict[str, dict], language: str = "en") -> str:
             "",
             f"{len(CLAIMS)} statements that a number can decide: {n['right']} right, {n['partly']} partly right, "
             f"{n['wrong']} wrong. The words of the reports are translated, the original is in the Polish version. "
-            "General sentences without anything to check are left out. This file is written by `dsplab results`.",
+            "General sentences without anything to check are left out. A difference of 0 means below 1e-12. "
+            "This file is written by `dsplab results`.",
         ]
         columns = "| | The report of 2024 | Verdict | The experiment |"
     else:
@@ -105,7 +105,8 @@ def table(results: dict[str, dict], language: str = "en") -> str:
             "",
             f"Stwierdzeń, o których może rozstrzygnąć liczba, jest {len(CLAIMS)}: {n['right']} dobrych, "
             f"{n['partly']} częściowo dobrych, {n['wrong']} złych. Słowa ze sprawozdań są cytowane. "
-            "Zdania ogólne, w których nie ma czego sprawdzić, pominięto. Ten plik zapisuje polecenie `dsplab results`.",
+            "Zdania ogólne, w których nie ma czego sprawdzić, pominięto. Różnica 0 oznacza wartość poniżej 1e-12. "
+            "Ten plik zapisuje polecenie `dsplab results`.",
         ]
         columns = "| | Sprawozdanie z 2024 roku | Ocena | Doświadczenie |"
     lines = head

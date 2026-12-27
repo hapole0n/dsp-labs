@@ -13,7 +13,7 @@ Wiosną 2024 roku oddałem siedem sprawozdań z laboratorium cyfrowego przetwarz
 | Co napisałem w sprawozdaniach w 2024 roku | Co pokazuje doświadczenie |
 |---|---|
 | "wraz ze wzrostem częstotliwości składowych sygnału ... widmo po próbkowaniu zaczyna nakładać się na siebie" | Był tylko jeden ton. Powyżej połowy częstotliwości próbkowania wraca jako wolniejszy. Na filmie u góry 9 obrotów na sekundę wygląda jak 1 obrót wstecz, przy 10 koło stoi, a 11 wygląda jak 1. |
-| "Zwiększenie długości okna ... poszerza główny listek widma" | Listek się zwęża: 0,0354 dla 50 próbek, 0,0177 dla 100, 0,0089 dla 200. Widać to też na wykresach w sprawozdaniu: 0,0352, 0,0176, 0,0088. |
+| "Zwiększenie długości okna ... poszerza główny listek widma" | Listek się zwęża: 0,0354 dla 50 próbek, 0,0177 dla 100, 0,0089 dla 200. Widać to też na wykresach w sprawozdaniu: 0,0352; 0,0176; 0,0088. |
 | "Odpowiedni filtr pozwala wyodrębnić składowe o pożądanych częstotliwościach" | Trzy filtry z ostatniego zadania wzmacniają, jeden z nich 95 milionów razy. W sprawozdaniu jest ten wykres i ani słowa o nim. |
 
 Film z kołem ma 10 klatek na sekundę, więc sam pobiera próbki. Na każdej klatce koło jest tam, gdzie jest naprawdę. Kołpak to cebularz, placek z cebulą z Lublina. Nic się na nim nie powtarza. Koło z pięcioma równymi szprychami wyglądałoby tak samo już po jednej piątej obrotu i kierunek zgubiłby się dużo wcześniej.
