@@ -30,6 +30,13 @@ def test_every_decimal_number_is_a_result(name):
         assert number in GIVEN or any(f"{v:.{digits}f}" == number for v in VALUES), number
 
 
+@pytest.mark.parametrize("name", ["README.md", "README.pl.md", "docs/claims.md", "docs/claims.pl.md"])
+def test_links_inside_the_repository(name):
+    page = ROOT / name
+    for link in re.findall(r"\]\((?!http)([^)#]+)", page.read_text(encoding="utf-8")):
+        assert (page.parent / link).exists(), link
+
+
 def test_both_languages_have_the_same_numbers():
     english, polish = (sorted(re.findall(r"\d+(?:\.\d+)?", prose(n))) for n in ("README.md", "README.pl.md"))
     assert english == polish
