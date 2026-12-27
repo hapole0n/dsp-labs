@@ -24,7 +24,7 @@ Własne liczby można sprawdzić na stronie [docs/index.html](docs/index.html): 
 
 ![Okno rośnie z 50 do 200 próbek. Dwa tony, które były w widmie jednym pikiem, rozdzielają się na dwa](docs/assets/window.webp)
 
-Dwa tony leżą blisko siebie. Z 50 próbek powstaje w widmie jeden pik, z 200 próbek dwa, bo główny listek okna zrobił się cztery razy węższy. Najwyższy listek boczny prawie się nie zmienia: ma -13,25 dB dla 50 próbek i -13,26 dB dla 200. Żeby go obniżyć, trzeba zmienić kształt okna: okno Hanna ma -31,5 dB, a jego główny listek jest około 1,6 raza szerszy.
+Dwa tony leżą blisko siebie. Z 50 próbek powstaje w widmie jeden pik, z 200 próbek dwa, bo główny listek okna zrobił się cztery razy węższy. (Film liczy dwa, gdy zagłębienie między nimi przekracza 30%.) Najwyższy listek boczny prawie się nie zmienia: ma -13,25 dB dla 50 próbek i -13,26 dB dla 200. Żeby go obniżyć, trzeba zmienić kształt okna: okno Hanna ma -31,5 dB, a jego główny listek jest około 1,6 raza szerszy.
 
 ## Filtr, który wzmacnia 95 milionów razy
 

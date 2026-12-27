@@ -24,7 +24,7 @@ For your own numbers open [docs/index.html](docs/index.html) from a clone of the
 
 ![The window grows from 50 to 200 samples. Two tones that were one peak in the spectrum become two](docs/assets/window.webp)
 
-Two tones lie close together. With 50 samples they make one peak in the spectrum, with 200 samples there are two, because the main lobe of the window has become four times narrower. The highest side lobe hardly changes, -13.25 dB with 50 samples and -13.26 dB with 200. To lower it one has to change the shape of the window: a Hann window has -31.5 dB, and its main lobe is about 1.6 times wider.
+Two tones lie close together. With 50 samples they make one peak in the spectrum, with 200 samples there are two, because the main lobe of the window has become four times narrower. (The film counts two when the dip between them is deeper than 30%.) The highest side lobe hardly changes, -13.25 dB with 50 samples and -13.26 dB with 200. To lower it one has to change the shape of the window: a Hann window has -31.5 dB, and its main lobe is about 1.6 times wider.
 
 ## A filter that amplifies 95 million times
 

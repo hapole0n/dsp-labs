@@ -30,7 +30,10 @@ def put(s: Ostry, parts: list[tuple[Box, Image.Image]]) -> np.ndarray:
 
 
 def window(results: dict) -> Film:
-    """Two tones close together under a rectangular window of 30 to 200 samples."""
+    """Two tones close together under a rectangular window of 50 to 200 samples.
+
+    They count as two peaks when the dip between them is deeper than 30%.
+    """
     tones, longest = (0.200, 0.225), 200
     n = np.arange(longest)
     x = sum(np.cos(np.pi * f * (n - 0.5 * longest)) for f in tones) / 2
