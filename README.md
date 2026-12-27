@@ -32,7 +32,7 @@ Two tones lie close together. With 50 samples they make one peak in the spectrum
 
 The last task of lab 8 was a bandpass from the Parks-McClellan method, `firpm(200, [0 0.36 0.44 1], [0 1 1 0])` in MATLAB. The first list has frequencies, where 1 is half of the sampling frequency, the second one the gains. The method reads them in pairs. So the call asks for a gain that rises from 0 to 1 between 0 and 900 Hz, and for one that falls from 1 to 0 between 1100 and 2500 Hz. About the part from 900 to 1100 Hz, the only part that the filter was meant to let through, it says nothing.
 
-The method makes the largest error inside the two bands as small as possible. It reaches 0.0024 and pays for it in the gap, where the gain goes up to 317. When the gap is 900 to 1300 Hz wide, it goes up to 95 million.
+The method makes the largest error inside the two bands as small as possible. It reaches 0.0024. In the gap the gain goes up to 317, because nothing in the call forbids it. When the gap is from 900 to 1300 Hz, the gain goes up to 95 million.
 
 This is the figure from the report of 2024. On the right is the gain, its axis ends at 100 million:
 

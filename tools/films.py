@@ -107,7 +107,7 @@ def filters() -> Film:
     )
     hz = np.concatenate([hz, np.full(12, 1200), glide(1200, 2100, 26)])
     frames, phase = [], 0.0
-    for i, now in enumerate(hz):
+    for now in hz:
         s = Ostry(840, 284)
         left = s.window(8, 8, 214, 268, "generator", "scope", active=False, status=["simulation", "in: 1 V"])
         note = [
@@ -146,7 +146,6 @@ def filters() -> Film:
             name = f"out, {band[0] * half:.0f} to {band[1] * half:.0f} Hz"
             meter(b, 6 + j * (right.w - 8) / 3, 5, (right.w - 8) / 3 - 5, name, g[k], color)
         frames.append(put(s, [(left, a.done()), (right, b.done())]))
-        del i
     return frames, MS
 
 
@@ -197,7 +196,6 @@ def harmonics() -> Film:
     """Turning circles add up to a square wave. Each of them is one line of the spectrum."""
     stages, per = [1, 2, 4, 8, 16], 26
     frames = []
-    trace: list[float] = []
     fine = np.linspace(0, 0.5, 4001)
     for step in range(per * len(stages) + 14):
         stage = min(step // per, len(stages) - 1)
@@ -229,7 +227,6 @@ def harmonics() -> Film:
         for level in (-1, 0, 1):
             ly = bx.at(0, level)[1]
             b.line([(0, ly), (right.w, ly)], GRID, 0.5)
-        trace.append(turn)
         back = np.linspace(0, min(turn, 3), 900)
         times = turn - back
         ends = np.minimum((times * per).astype(int) // per, len(stages) - 1)

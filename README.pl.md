@@ -32,7 +32,7 @@ Dwa tony leżą blisko siebie. Z 50 próbek powstaje w widmie jeden pik, z 200 p
 
 W ostatnim zadaniu laboratorium 8 filtr pasmowoprzepustowy powstawał metodą Parksa-McClellana, w MATLAB-ie `firpm(200, [0 0.36 0.44 1], [0 1 1 0])`. Na pierwszej liście są częstotliwości, gdzie 1 to połowa częstotliwości próbkowania, a na drugiej wzmocnienia. Metoda czyta je parami. To wywołanie zamawia więc wzmocnienie, które od 0 do 900 Hz rośnie od 0 do 1, a od 1100 do 2500 Hz spada od 1 do 0. O odcinku od 900 do 1100 Hz, jedynym, który filtr miał przepuścić, nie mówi nic.
 
-Metoda zmniejsza największy błąd w obu pasmach tak bardzo, jak się da. Dochodzi do 0,0024 kosztem przerwy między pasmami, w której wzmocnienie rośnie do 317. Gdy przerwa ma od 900 do 1300 Hz, wzmocnienie rośnie do 95 milionów.
+Metoda zmniejsza największy błąd w obu pasmach tak bardzo, jak się da. Dochodzi do 0,0024. W przerwie między pasmami wzmocnienie rośnie do 317, bo nic w wywołaniu tego nie zabrania. Gdy przerwa jest od 900 do 1300 Hz, wzmocnienie rośnie do 95 milionów.
 
 Tak wygląda wykres ze sprawozdania z 2024 roku. Po prawej jest wzmocnienie, a oś kończy się na 100 milionach:
 
