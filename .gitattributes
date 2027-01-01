@@ -4,3 +4,4 @@ coursework/** -text
 *.gif binary
 *.webp binary
 *.mp4 binary
+*.ipynb linguist-documentation
