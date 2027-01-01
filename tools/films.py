@@ -100,7 +100,7 @@ def meter(c: Canvas, x: float, y: float, w: float, name: str, volts: float, colo
 
 
 def filters() -> Film:
-    """A tone of 1 V runs through the frequencies, the three filters of the last task of lab 8 answer."""
+    """A tone of 1 V runs through the frequencies, the last three filters of the report of lab 8 answer."""
     bands = [(0.36, 0.44), (0.44, 0.52), (0.36, 0.52)]
     colors, half = [GOLD, BLUE, RED], experiments.HALF_RATE
     f = np.linspace(0, 1, 1251)
@@ -113,11 +113,8 @@ def filters() -> Film:
     for now in hz:
         s = Ostry(840, 284)
         left = s.window(8, 8, 214, 268, "generator", "scope", active=False, status=["simulation", "in: 1 V"])
-        note = [
-            "firpm(200, [0 low high 1], [0 1 1 0])",
-            "asked for: at most 1 V, and nothing at all for the shaded part",
-        ]
-        right = s.window(230, 8, 602, 268, "lab 8, last task: three filters", "chart", status=note)
+        note = ["firpm(200, [0 low high 1], [0 1 1 0])", "the call says nothing about the part from low to high"]
+        right = s.window(230, 8, 602, 268, "report of lab 8: the last three filters", "chart", status=note)
 
         a = Canvas(left.w, left.h, SCOPE)
         ax = Axes(a, 8, 60, left.w - 16, left.h - 76, (0, 1), (-1.15, 1.15))
