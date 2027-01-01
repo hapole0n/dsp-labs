@@ -201,6 +201,7 @@ def shifted_inputs() -> Numbers:
 
 
 def longer_kernels() -> Numbers:
+    """The program of the report filtered there and back, so both numbers belong to the kernel used twice."""
     out: dict = {}
     x = signals.pulses()
     for n in (5, 20, 40):
@@ -211,7 +212,7 @@ def longer_kernels() -> Numbers:
         ):
             h = make(n)
             y = smoothing.there_and_back(lambda s, h=h: smoothing.filter_causal(h, s), x)
-            out[f"{name}_{n}_noise_percent"] = 100 * smoothing.noise_gain(h)
+            out[f"{name}_{n}_noise_percent"] = 100 * smoothing.noise_gain(np.convolve(h, h[::-1]))
             out[f"{name}_{n}_peak_percent"] = 100 * y.max() / x.max()
     return _tidied(out)
 

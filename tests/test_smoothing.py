@@ -53,6 +53,14 @@ def test_noise_gain_is_what_noise_shows():
     assert abs(s.exponential(x, 0.3).std() - s.exponential_noise_gain(0.3)) < 0.005
 
 
+def test_noise_after_filtering_there_and_back():
+    """The kernel counts twice: what stays is the noise gain of the kernel convolved with its mirror image."""
+    h = s.gaussian(20)
+    x = np.random.default_rng(5).normal(size=200_000)
+    y = s.there_and_back(lambda v: s.filter_causal(h, v), x)
+    assert abs(y[100:-100].std() - s.noise_gain(np.convolve(h, h[::-1]))) < 0.005
+
+
 def test_centred_filter_does_not_move_a_peak_and_a_causal_one_does():
     x = np.exp(-0.5 * ((np.arange(200) - 90) / 6) ** 2)
     h = s.triangular(21)

@@ -43,7 +43,7 @@ Sprawozdanie wysłane 21.05.2024.
 
 | | Sprawozdanie z 2024 roku | Ocena | Doświadczenie |
 |---|---|---|---|
-| 5.1 | Zwiększenie wartości wskaźnika n ... prowadzi do lepszego wygładzenia sygnału, ale może powodować jego zniekształcenia | **dobrze** | Filtr Gaussa, n = 5, 20, 40: zostaje 60, 27 i 19% szumu oraz 99, 86 i 63% wysokości wąskiego piku. |
+| 5.1 | Zwiększenie wartości wskaźnika n ... prowadzi do lepszego wygładzenia sygnału, ale może powodować jego zniekształcenia | **dobrze** | Filtr Gaussa, n = 5, 20, 40, filtrowanie tam i z powrotem: zostaje 50, 23 i 16% szumu oraz 99, 86 i 63% wysokości wąskiego piku. |
 | 5.2 | Zwiększenie ... stopnia wielomianu prowadzi do lepszego wygładzenia | **źle** | Wygładza słabiej. Przy 67 punktach stopień 2 zostawia 18% szumu, a stopień 5 już 23%. Stopnie 2 i 3 to ten sam filtr, różnica wynosi 0. |
 | 5.3 | Zwiększenie ... współczynnika wygładzania skutkuje lepszym wygładzeniem | **źle** | Wygładza słabiej. We wzorze y[n] = a x[n] + (1 - a) y[n-1] współczynnik 0,01 zostawia 7% szumu, 0,1 zostawia 23%, a 0,3 aż 42%. |
 | 5.4 | Filtr prostokątny ... może wprowadzać opóźnienia | **częściowo** | Użyta raz, średnia z 40 próbek spóźnia się o 19,5. Program z laboratorium filtrował tam i z powrotem (filtfilt), a wtedy opóźnienie wynosi 0. |
@@ -81,7 +81,7 @@ Sprawozdanie wysłane 03.06.2024.
 | 7b.1 | Zmniejszenie liczby próbek przy stałej liczbie okresów ... widmo staje się szersze, a piki mniej wyraźne | **częściowo** | Szersze na osi tak: odstęp linii to 0,01 i 0,02 Hz. Piki są tak samo wyraźne: mają 0,637 dla 1000 próbek i 0,637 dla 500, a linie obok nich 0. |
 | 7b.2 | Przeciek widma jest bardziej zauważalny, gdy częstotliwość sygnału nie jest całkowitą wielokrotnością częstotliwości próbkowania | **źle** | Żaden z czterech tonów nie jest wielokrotnością 10 Hz. Liczy się odstęp linii, 10 Hz / 1000 próbek = 0,01 Hz: 0,2 i 0,3 Hz pasują i pozostałe linie mają 0, a dla 0,203 Hz ponad 1% piku ma 50 innych linii, dla 0,303 Hz 60. |
 | 7b.3 | Sygnał składający się z dwóch sinusoid o zbliżonych częstotliwościach może wykazywać przeciek ... utrudniając ich rozróżnienie | **dobrze** | Prawda, ale 0,8 i 0,403 Hz z laboratorium dzieli 40 linii. Trudniejszy przypadek: ton 100 razy słabszy i odległy o 8,5 linii ginie w przecieku (0,026 obok, 0,016 na jego linii), a z oknem Hanna go widać (0,001 i 0,005). |
-| 7b.4 | Zwiększenie długości okna funkcji okna zmniejsza przeciek widma, ale także poszerza główny listek widma | **źle** | Jest odwrotnie. Dla 50, 100 i 200 próbek główny listek okna prostokątnego ma szerokość 0,0354; 0,0177 i 0,0089 (1 to połowa częstotliwości próbkowania), a najwyższy listek boczny prawie się nie zmienia, -13,25 dB i -13,26 dB. Wykresy z laboratorium pokazują 0,0352; 0,0176 i 0,0088. |
+| 7b.4 | Zwiększenie długości okna funkcji okna zmniejsza przeciek widma, ale także poszerza główny listek widma | **źle** | Główny listek się zwęża. Dla 50, 100 i 200 próbek okna prostokątnego ma szerokość 0,0354; 0,0177 i 0,0089 (1 to połowa częstotliwości próbkowania), a najwyższy listek boczny prawie się nie zmienia, -13,25 dB i -13,26 dB. Tak samo jest na wykresach ze sprawozdania: szerokości to 0,0352; 0,0176 i 0,0088, a współczynnik przecieku to 9,25; 9,26 i 9,26%. |
 
 ## Lab 8: Filtry FIR
 
