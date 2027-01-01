@@ -44,7 +44,7 @@ Tak wygląda wykres ze sprawozdania z 2024 roku. Po prawej jest wzmocnienie, a o
 | od 1100 do 1300 Hz | 290 | 290,4 |
 | od 900 do 1300 Hz | 94,5 miliona | 94,75 miliona |
 
-Środkowa kolumna jest odczytana z wykresów. Wystarczy opisać wszystkie pasma i zostawić między nimi tylko wąskie przerwy:
+Środkowa kolumna jest odczytana z wykresów, prawa jest policzona dla tych samych 200 częstotliwości. Wystarczy opisać wszystkie pasma i zostawić między nimi tylko wąskie przerwy:
 
 ![Wzmocnienie filtru z 2024 roku i filtru tego samego rzędu, w którym opisano wszystkie pasma](docs/assets/lab8.png)
 
@@ -110,7 +110,7 @@ Szybka transformata potrzebuje dla 8 próbek 12 mnożeń zespolonych, a definicj
 |---|---|---|
 | sprawozdanie, lab 8 | granice filtrów dokładnie na składowych: ton 900 Hz wychodzi o połowę mniejszy | granica pomiędzy nimi, 1000 Hz: wzmocnienie 1,00 dla 900 Hz i 0,001 dla 1100 Hz |
 | sprawozdanie, lab 8 | "ilość próbek 5000" pod każdym wykresem | 5000 Hz to częstotliwość próbkowania, filtry mają od 37 do 201 współczynników |
-| to repozytorium | projekt najbardziej skrajnego filtru mylił się w pasmach o ponad 2700. Trzy dodatkowe rundy zmniejszają błąd w pasmach do mniej niż 0,5, ale największe wzmocnienie nadal zależało od procesora. MATLAB w 2024 roku miał ten sam kłopot, do około 68 dB obok przerwy | inna postać wzoru interpolacyjnego, która nie gubi cyfr w przerwie: błąd w pasmach jest najwyżej o 5% większy od projektowanego 0,0024, a wzmocnienie jest takie samo z procedurami OpenBLAS dla pięciu rodzajów procesorów |
+| to repozytorium | projekt najbardziej skrajnego filtru mylił się w pasmach o ponad 2700. Trzy rundy poprawek zmniejszyły błąd w pasmach do mniej niż 0,5, ale największe wzmocnienie nadal zależało od procesora. MATLAB w 2024 roku miał ten sam kłopot, do około 68 dB obok przerwy | inna postać wzoru interpolacyjnego, która nie gubi cyfr w przerwie: błąd w pasmach jest najwyżej o 5% większy od projektowanego 0,0024, a wzmocnienie jest takie samo z procedurami OpenBLAS dla pięciu rodzajów procesorów |
 | to repozytorium | wymiana punktów skrajnych kończyła się błędem, bo pomijała maksimum na brzegu pasma | po jednym punkcie z każdego odcinka o tym samym znaku |
 | to repozytorium | okno prostokątne miało rzekomo najszersze pasmo przejścia, bo liczyły się też jego zafalowania | szerokość mierzona od wzmocnienia 0,9 do 0,1 |
 

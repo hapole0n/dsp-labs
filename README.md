@@ -44,7 +44,7 @@ This is the figure from the report of 2024. On the right is the gain, its axis e
 | 1100 to 1300 Hz | 290 | 290.4 |
 | 900 to 1300 Hz | 94.5 million | 94.75 million |
 
-The middle column is read from the figures. The remedy is to describe every band and to leave only narrow gaps:
+The middle column is read from the figures, the right one is computed at the same 200 frequencies. The remedy is to describe every band and to leave only narrow gaps:
 
 ![Gain of the filter of 2024 and of the same order with all bands described](docs/assets/lab8.png)
 
@@ -110,7 +110,7 @@ The fast transform needs 12 complex multiplications for 8 samples, the definitio
 |---|---|---|
 | report, lab 8 | cut-off frequencies exactly on the components: the tone of 900 Hz comes out half as large | cut at 1000 Hz between them: gain 1.00 at 900 Hz, 0.001 at 1100 Hz |
 | report, lab 8 | "number of samples 5000" under every figure | 5000 Hz is the sampling frequency, the filters have 37 to 201 coefficients |
-| this repository | the equiripple design was wrong by more than 2700 inside the bands of the most extreme filter. Three more rounds bring the error inside the bands down to less than 0.5, but the largest gain still depended on the processor. MATLAB in 2024 had the same trouble, up to about 68 dB beside the gap | another form of the interpolation formula, which keeps its digits in the gap: the error inside the bands is at most 5% above the designed 0.0024, and the gain is the same with the OpenBLAS routines for five kinds of processor |
+| this repository | the equiripple design was wrong by more than 2700 inside the bands of the most extreme filter. Three rounds of correction brought the error inside the bands down to less than 0.5, but the largest gain still depended on the processor. MATLAB in 2024 had the same trouble, up to about 68 dB beside the gap | another form of the interpolation formula, which keeps its digits in the gap: the error inside the bands is at most 5% above the designed 0.0024, and the gain is the same with the OpenBLAS routines for five kinds of processor |
 | this repository | the exchange of the extreme points stopped with an error, a peak at the edge of a band was overlooked | one point from every stretch with the same sign |
 | this repository | the rectangular window seemed to have the widest transition, its ripples were counted in | measured from a gain of 0.9 to 0.1 |
 

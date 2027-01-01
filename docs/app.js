@@ -78,7 +78,7 @@ if (typeof document !== "undefined") {
     const [c, w, h] = fit(canvas);
     c.fillStyle = "#f7f6f0";
     c.fillRect(0, 0, w, h);
-    const R = Math.min(w, h) / 2 - 6;
+    const R = Math.max(0, Math.min(w, h) / 2 - 6);
     c.save();
     c.translate(w / 2, h / 2);
     c.rotate(6.2832 * turn);
