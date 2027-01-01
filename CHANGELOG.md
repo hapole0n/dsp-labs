@@ -1,6 +1,6 @@
 # Changelog
 
-## 1.0.0 (2026-12-27)
+## 1.0.0 (2027-01-01)
 
 - 99 MATLAB figures from six of the seven lab reports of 2024 in `coursework/`, each with the day on which its report was sent.
 - Package `dsplab`: test signals, Fourier transform (definition, radix 2, any length), convolution and autocorrelation, smoothing filters, sampling and reconstruction, windows, FIR filters from windows and the equiripple design.

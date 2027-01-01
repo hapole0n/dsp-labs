@@ -1,8 +1,7 @@
 """The experiments for the 39 statements in claims.json, with the numbers that the reports used.
 
-Each function returns plain numbers, the texts are in claims.py. Everything is computed, nothing was
-measured on hardware.
-The random signals have a fixed seed.
+Each function returns plain numbers, the texts are in claims.json too. Everything is computed, nothing was measured on
+hardware. The random signals have a fixed seed.
 """
 
 from __future__ import annotations

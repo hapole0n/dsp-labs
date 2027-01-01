@@ -30,7 +30,7 @@ Dwa tony leżą blisko siebie. Z 50 próbek powstaje w widmie jeden pik, z 200 p
 
 ![Ton 1 V przechodzi przez kolejne częstotliwości. Trzy mierniki pokazują, co wychodzi z trzech filtrów: 317 V, 290 V i 94,75 miliona woltów](docs/assets/filter.webp)
 
-Ostatnie filtry w moim sprawozdaniu z laboratorium 8 pochodzą z metody Parksa-McClellana. Pierwszy z nich, w MATLAB-ie `firpm(200, [0 0.36 0.44 1], [0 1 1 0])`, miał być filtrem pasmowoprzepustowym. Na pierwszej liście są częstotliwości, gdzie 1 to połowa częstotliwości próbkowania, a na drugiej wzmocnienia. Metoda czyta je parami. To wywołanie zamawia więc wzmocnienie, które od 0 do 900 Hz rośnie od 0 do 1, a od 1100 do 2500 Hz spada od 1 do 0. O odcinku od 900 do 1100 Hz, jedynym, który filtr miał przepuścić, nie mówi nic.
+Ostatnie filtry w moim sprawozdaniu z laboratorium 8 powstały metodą Parksa-McClellana. Pierwszy z nich, w MATLAB-ie `firpm(200, [0 0.36 0.44 1], [0 1 1 0])`, miał być filtrem pasmowoprzepustowym. Na pierwszej liście są częstotliwości, gdzie 1 to połowa częstotliwości próbkowania, a na drugiej wzmocnienia. Metoda czyta je parami. To wywołanie zamawia więc wzmocnienie, które od 0 do 900 Hz rośnie od 0 do 1, a od 1100 do 2500 Hz spada od 1 do 0. O odcinku od 900 do 1100 Hz, jedynym, który filtr miał przepuścić, nie mówi nic.
 
 Metoda zmniejsza największy błąd w obu pasmach tak bardzo, jak się da. Dochodzi do 0,0024. W przerwie między pasmami wzmocnienie rośnie do 317, bo nic w wywołaniu tego nie zabrania. Gdy przerwa jest od 900 do 1300 Hz, wzmocnienie rośnie do 95 milionów.
 
@@ -78,7 +78,7 @@ Splot dwóch prostokątów był opisany dobrze: z 21 i 369 próbek wychodzi trap
 
 ![Widmo tonu 0,2 Hz z jedną linią i tonu 0,203 Hz z przeciekiem, bez okna Hanna i z nim](docs/assets/lab7b.png)
 
-Harmoniczne fali prostokątnej miały być większe dla wypełnienia 20% niż dla 70%. Pierwsza i największa ma 0,374 wobec 0,515, a z pierwszych dziesięciu dla 20% większe są tylko trzecia i siódma.
+Harmoniczne fali prostokątnej miały być większe dla wypełnienia 20% niż dla 70%. Pierwsza i największa ma 0,374 wobec 0,515, a wśród pierwszych dziesięciu tylko trzecia i siódma są większe dla 20%.
 
 ![Harmoniczne fali prostokątnej o wypełnieniu 20% i 70% oraz sygnału trójkątnego i piłokształtnego](docs/assets/lab7a.png)
 
