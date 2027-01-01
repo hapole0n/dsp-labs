@@ -12,7 +12,7 @@ Wiosną 2024 roku oddałem siedem sprawozdań z laboratorium cyfrowego przetwarz
 
 | Co napisałem w sprawozdaniach w 2024 roku | Co pokazuje doświadczenie |
 |---|---|
-| "wraz ze wzrostem częstotliwości składowych sygnału ... widmo po próbkowaniu zaczyna nakładać się na siebie" | Był tylko jeden ton. Powyżej połowy częstotliwości próbkowania wraca jako wolniejszy. Na filmie u góry 9 obrotów na sekundę wygląda jak 1 obrót wstecz, przy 10 koło stoi, a 11 wygląda jak 1. |
+| "wraz ze wzrostem częstotliwości składowych sygnału ... widmo po próbkowaniu zaczyna nakładać się na siebie" | W każdej próbie był tylko jeden ton. Powyżej połowy częstotliwości próbkowania wraca jako wolniejszy. Na filmie u góry 9 obrotów na sekundę wygląda jak 1 obrót wstecz, przy 10 koło stoi, a 11 wygląda jak 1. |
 | "Zwiększenie długości okna ... poszerza główny listek widma" | Listek się zwęża: 0,0354 dla 50 próbek, 0,0177 dla 100, 0,0089 dla 200. Widać to też na wykresach w sprawozdaniu: 0,0352; 0,0176; 0,0088. |
 | "Odpowiedni filtr pozwala wyodrębnić składowe o pożądanych częstotliwościach" | Trzy filtry z ostatniego zadania wzmacniają, jeden z nich 95 milionów razy. W sprawozdaniu jest ten wykres i ani słowa o nim. |
 
@@ -52,7 +52,7 @@ Dla `[0 0.3 0.36 0.44 0.5 1]` i `[0 0 1 1 0 0]` największe wzmocnienie wynosi 1
 
 ## Laboratorium po laboratorium
 
-W pliku [docs/claims.pl.md](docs/claims.pl.md) jest wszystkie 39 stwierdzeń z liczbami. Wypisuje je też polecenie `dsplab claims --pl`. Filmy z tej strony są w [wydaniu](https://github.com/hapole0n/dsp-labs/releases/tag/v1.0.0) jako mp4.
+W pliku [docs/claims.pl.md](docs/claims.pl.md) jest wszystkich 39 stwierdzeń z liczbami. Wypisuje je też polecenie `dsplab claims --pl`. Filmy z tej strony są w [wydaniu](https://github.com/hapole0n/dsp-labs/releases/tag/v1.0.0) jako mp4.
 
 **Laboratorium 3, podstawowe sygnały.** Energia impulsu była policzona dobrze, 10,67. Moc już nie: średnią wzięto od -15 do 15 s, a impuls trwa od 10 do 22 s. W 30 s, w których mieści się cały impuls, moc wynosi 0,36, a nie 0,14.
 
@@ -62,7 +62,7 @@ W pliku [docs/claims.pl.md](docs/claims.pl.md) jest wszystkie 39 stwierdzeń z l
 
 ![Autokorelacja stałej, szumu białego i szumu jednorodnego ze średnią i bez niej](docs/assets/lab4.png)
 
-Splot był opisany dobrze: z prostokątów o długości 21 i 369 próbek wychodzi trapez o długości 389. Film pokazuje zadanie z 0,9^n i sześcioma jedynkami.
+Splot dwóch prostokątów był opisany dobrze: z 21 i 369 próbek wychodzi trapez o długości 389. Film pokazuje zadanie z 0,9^n i sześcioma jedynkami.
 
 ![Okno o długości sześciu próbek przesuwa się po malejącym sygnale wykładniczym, a suma iloczynów rysuje wynik](docs/assets/convolution.webp)
 
@@ -78,7 +78,7 @@ Splot był opisany dobrze: z prostokątów o długości 21 i 369 próbek wychodz
 
 ![Widmo tonu 0,2 Hz z jedną linią i tonu 0,203 Hz z przeciekiem, bez okna Hanna i z nim](docs/assets/lab7b.png)
 
-Harmoniczne fali prostokątnej miały być większe dla wypełnienia 20% niż dla 70%. Pierwsza i największa ma 0,374 wobec 0,515, a dla 20% większe są tylko trzecia i siódma.
+Harmoniczne fali prostokątnej miały być większe dla wypełnienia 20% niż dla 70%. Pierwsza i największa ma 0,374 wobec 0,515, a z pierwszych dziesięciu dla 20% większe są tylko trzecia i siódma.
 
 ![Harmoniczne fali prostokątnej o wypełnieniu 20% i 70% oraz sygnału trójkątnego i piłokształtnego](docs/assets/lab7a.png)
 
@@ -119,7 +119,7 @@ Szybka transformata potrzebuje dla 8 próbek 12 mnożeń zespolonych, a definicj
 ```bash
 git clone https://github.com/hapole0n/dsp-labs
 cd dsp-labs
-python3 -m venv .venv && . .venv/bin/activate   # Windows: py -m venv .venv, then .venv\Scripts\activate
+python3 -m venv .venv && . .venv/bin/activate   # Windows: py -m venv .venv, potem .venv\Scripts\activate
 pip install -e ".[dev]"
 dsplab claims 7b --pl     # jedno laboratorium, bez numeru wszystkie 39 stwierdzeń
 dsplab alias 9 10         # 9 Hz przy 10 próbkach na sekundę

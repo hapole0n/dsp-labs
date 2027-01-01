@@ -95,6 +95,9 @@ def table(results: dict[str, dict], language: str = "en") -> str:
             "The words of the reports are translated, the original is in the Polish version. General sentences and "
             "some remarks on single figures are left out. A difference of 0 means below 1e-12. "
             "This file is written by `dsplab results`.",
+            "",
+            "**right**: the sentence is true, sometimes with a remark. **partly**: half of it is true, or it is true "
+            "only under a condition that it does not name. **wrong**: the numbers say something else.",
         ]
         columns = "| | The report of 2024 | Verdict | The experiment |"
     else:
@@ -106,6 +109,9 @@ def table(results: dict[str, dict], language: str = "en") -> str:
             f"Każde ma swoje doświadczenie: {n['right']} było dobrych, {n['partly']} częściowo dobrych, a {n['wrong']} "
             "złych. Słowa ze sprawozdań są cytowane. Pominięto zdania ogólne i część uwag do pojedynczych wykresów. "
             "Różnica 0 oznacza wartość poniżej 1e-12. Ten plik zapisuje polecenie `dsplab results`.",
+            "",
+            "**dobrze**: zdanie jest prawdziwe, czasem z uwagą. **częściowo**: prawdziwa jest połowa zdania albo całe, "
+            "ale tylko pod warunkiem, którego w nim nie ma. **źle**: liczby mówią co innego.",
         ]
         columns = "| | Sprawozdanie z 2024 roku | Ocena | Doświadczenie |"
     lines = head

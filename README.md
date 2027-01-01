@@ -12,7 +12,7 @@ In spring 2024 I handed in seven lab reports on digital signal processing. Now 3
 
 | What my reports of 2024 said, translated | What the experiment shows |
 |---|---|
-| "As the frequencies grow, the spectrum begins to overlap itself" | There was only one tone. Above half of the sampling frequency it comes back as a slower one. In the film above 9 turns a second look like 1 turn backwards, 10 stand still, 11 look like 1. |
+| "As the frequencies grow, the spectrum begins to overlap itself" | Each run had only one tone. Above half of the sampling frequency it comes back as a slower one. In the film above 9 turns a second look like 1 turn backwards, 10 stand still, 11 look like 1. |
 | "A longer window ... widens the main lobe" | It gets narrower: 0.0354 with 50 samples, 0.0177 with 100, 0.0089 with 200. The figures of the report show it too: 0.0352, 0.0176, 0.0088. |
 | "The right filter picks out the components with the wanted frequencies" | The three filters of the last task amplify, one of them 95 million times. The report has the figure and does not mention it. |
 
@@ -62,7 +62,7 @@ With `[0 0.3 0.36 0.44 0.5 1]` and `[0 0 1 1 0 0]` the largest gain is 1.00 and 
 
 ![Autocorrelation of a constant, of white noise and of uniform noise with and without its mean](docs/assets/lab4.png)
 
-Convolution was right: two rectangles of 21 and 369 samples give a trapezoid of 389. The film shows the task with 0.9^n and six ones.
+The convolution of two rectangles was right: 21 and 369 samples give a trapezoid of 389. The film shows the task with 0.9^n and six ones.
 
 ![A window of six samples slides over a falling exponential, the sum of the products draws the result](docs/assets/convolution.webp)
 
@@ -78,7 +78,7 @@ Convolution was right: two rectangles of 21 and 369 samples give a trapezoid of 
 
 ![Spectrum of 0.2 Hz with one line, and of 0.203 Hz with leakage, with and without a Hann window](docs/assets/lab7b.png)
 
-The harmonics of a square wave were said to be larger with a duty cycle of 20% than with 70%. The first and largest one is 0.374 against 0.515, only the third and the seventh are larger with 20%.
+The harmonics of a square wave were said to be larger with a duty cycle of 20% than with 70%. The first and largest one is 0.374 against 0.515, and of the first ten only the third and the seventh are larger with 20%.
 
 ![Harmonics of a square wave with a duty cycle of 20% and 70%, and of a triangle and a sawtooth](docs/assets/lab7a.png)
 

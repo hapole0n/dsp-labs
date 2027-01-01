@@ -4,6 +4,8 @@
 
 Każde ma swoje doświadczenie: 12 było dobrych, 11 częściowo dobrych, a 16 złych. Słowa ze sprawozdań są cytowane. Pominięto zdania ogólne i część uwag do pojedynczych wykresów. Różnica 0 oznacza wartość poniżej 1e-12. Ten plik zapisuje polecenie `dsplab results`.
 
+**dobrze**: zdanie jest prawdziwe, czasem z uwagą. **częściowo**: prawdziwa jest połowa zdania albo całe, ale tylko pod warunkiem, którego w nim nie ma. **źle**: liczby mówią co innego.
+
 ## Lab 3: Podstawowe sygnały
 
 Sprawozdanie wysłane 25.03.2024.

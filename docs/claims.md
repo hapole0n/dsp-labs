@@ -4,6 +4,8 @@
 
 Each of them has an experiment: 12 were right, 11 partly right, 16 wrong. The words of the reports are translated, the original is in the Polish version. General sentences and some remarks on single figures are left out. A difference of 0 means below 1e-12. This file is written by `dsplab results`.
 
+**right**: the sentence is true, sometimes with a remark. **partly**: half of it is true, or it is true only under a condition that it does not name. **wrong**: the numbers say something else.
+
 ## Lab 3: Basic signals
 
 Report sent on 25.03.2024.
