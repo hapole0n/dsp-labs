@@ -2,7 +2,7 @@
 
 [English](claims.md), powrót do [README](../README.pl.md)
 
-Stwierdzeń, o których może rozstrzygnąć liczba, jest 39: 13 dobrych, 8 częściowo dobrych, 18 złych. Słowa ze sprawozdań są cytowane. Zdania ogólne, w których nie ma czego sprawdzić, pominięto. Różnica 0 oznacza wartość poniżej 1e-12. Ten plik zapisuje polecenie `dsplab results`.
+Stwierdzeń, o których może rozstrzygnąć liczba, jest 39: 12 dobrych, 11 częściowo dobrych, 16 złych. Słowa ze sprawozdań są cytowane. Zdania ogólne, w których nie ma czego sprawdzić, pominięto. Różnica 0 oznacza wartość poniżej 1e-12. Ten plik zapisuje polecenie `dsplab results`.
 
 ## Lab 3: Podstawowe sygnały
 
@@ -12,7 +12,7 @@ Sprawozdanie wysłane 25.03.2024.
 |---|---|---|---|
 | 3.1 | Przesunięcie sygnałów w czasie nie zmienia ich kształtu | **dobrze** | Wzór z t - 10 i te same próbki przesunięte o 10 s są zgodne, różnica wynosi 0. |
 | 3.2 | k2(t) = -(t-2) \* heaviside(t-2) ... również rośnie | **źle** | Przez znak minus maleje: dla t = 5 drugi składnik ma wartość -3, a trzeci -1. Suma ma nachylenia 1, 0 i -1. |
-| 3.3 | wykresy funkcji [puls i puls2] zostały przesunięte o 10 punktów w prawo | **źle** | Pierwszy tak. W rectpuls(t, 10) liczba 10 to szerokość: drugi impuls się poszerzył i został na środku, od -5 do 5. |
+| 3.3 | wykresy funkcji [puls i puls2] zostały przesunięte o 10 punktów w prawo | **częściowo** | Pierwszy tak. W rectpuls(t, 10) liczba 10 to szerokość: drugi impuls się poszerzył i został na środku, od -5 do 5. |
 | 3.4 | pochodna zawiera impulsy w punktach, gdzie sygnał k ma skoki | **źle** | Ten sygnał nie ma skoków, między próbkami co 1 ms zmienia się najwyżej o 0,001. Jego pochodna wynosi 1 od 10 do 11 s i -1 od 21 do 22 s. |
 | 3.5 | Energia sygnału k: 10.67 | **dobrze** | Suma po wszystkich próbkach daje 10,67. |
 | 3.6 | Moc sygnału k: 0.14 | **źle** | Średnią policzono od -15 do 15 s, a sygnał trwa od 10 do 22 s: pominięto 59% energii. W 30 s, w których mieści się cały sygnał, średnia moc wynosi 0,36. |
@@ -30,7 +30,7 @@ Sprawozdanie wysłane 07.04.2024.
 | 4.5 | Wnioskowanie o niezależności próbek w sygnale gaussowskim jest możliwe dzięki obserwacji szybkiego spadku ... | **źle** | Ten sygnał to impuls ze wzoru, nic w nim nie jest losowe. Sąsiednie próbki są prawie równe (0,999 maksimum dla przesunięcia 1), a połowa maksimum wypada dopiero przy przesunięciu 26,6 próbki. |
 | 4.6 | Histogram [impulsu Gaussa] jest symetryczny wokół wartości środkowej | **źle** | Impuls przez większość czasu jest bliski zera: 222 z 301 próbek leży w najniższym z 20 przedziałów, a 11 w najwyższym. |
 | 4.7 | szum ten jest dobrze modelowany jako proces stacjonarny z niezależnymi próbkami | **dobrze** | Z pierwszych 100 przesunięć 98 mieści się w granicy 0,063 maksimum, dla próbek niezależnych oczekuje się około 95. |
-| 4.8 | składowa stała nie wprowadza korelacji czasowej między próbkami sygnału | **źle** | Wprowadza: szum jednorodny od 0 do 10 osiąga przy przesunięciu o jedną próbkę 0,74 maksimum, a po odjęciu średniej -0,03. Program z laboratorium najpierw odjął średnią, więc jego wykres nie mógł tego pokazać. |
+| 4.8 | składowa stała nie wprowadza korelacji czasowej między próbkami sygnału | **częściowo** | Połowa się zgadza. Próbki pozostają niezależne: po odjęciu średniej wartość dla przesunięcia 1 wynosi -0,03. W autokorelacji liczonej bez odejmowania średniej stałą jednak widać: 0,74 maksimum. Program ze sprawozdania najpierw odjął średnią, więc jego wykres nie mógł tego pokazać. |
 | 4.9 | Splot dwóch sygnałów prostokątnych różnej długości generuje sygnał o długości będącej sumą długości obu sygnałów minus jeden. Wynik splotu ma kształt trapezowy | **dobrze** | 21 i 369 próbek daje 389, z tego 349 na płaskim szczycie o wysokości 21. |
 | 4.10 | Splot dwóch sygnałów wykładniczych ... kształt sygnału wynikowego jest również wykładniczy | **częściowo** | Tak to wygląda dla 10^n, które przerasta wszystko: iloraz sąsiednich wartości to 10,000. Dla dwóch malejących, 0,9^n i 0,76^n, wynik najpierw rośnie od 1 do 2,42 przy n = 5. |
 | 4.11 | zmiana relatywnego położenia sygnałów wejściowych wpływa na formę sygnału wynikowego | **źle** | Tylko na jego położenie. Jedno wejście przesunięte o 7 próbek przesuwa wynik o 7, wartości różnią się o 0. |
@@ -54,7 +54,7 @@ Sprawozdanie wysłane 12.05.2024.
 | | Sprawozdanie z 2024 roku | Ocena | Doświadczenie |
 |---|---|---|---|
 | 6.1 | wraz ze wzrostem częstotliwości składowych sygnału (f1 i f2), widmo po próbkowaniu zaczyna nakładać się na siebie | **częściowo** | W każdej próbie był jeden ton: jego linia i lustrzane odbicie tylko zbliżają się do siebie, spotykają się na 5 Hz i mijają. Powyżej 5 Hz próbki pokazują wolniejszy ton. Przy 10 próbkach na sekundę 9 Hz wygląda jak 1 Hz obracający się wstecz (-1), 10 Hz stoi (0), a 11 Hz wygląda jak 1 Hz. |
-| 6.2 | Zadanie 2 pokazało, że aliasing można zniwelować poprzez zwiększenie częstotliwości próbkowania | **dobrze** | Prawda, ale wszystkie pięć prób w zadaniu 2 miało 10 próbek na sekundę. Ton 9 Hz widać na 1 Hz przy 10, na 6 Hz przy 15 i na 9 Hz przy 20, i dopiero wtedy interpolacja sinc go odtwarza (błąd 0,00, przy 15 próbkach 1,91). |
+| 6.2 | Zadanie 2 pokazało, że aliasing można zniwelować poprzez zwiększenie częstotliwości próbkowania | **częściowo** | Zasada jest prawdziwa, ale zadanie 2 jej nie pokazało: wszystkie pięć prób miało 10 próbek na sekundę. Ton 9 Hz widać na 1 Hz przy 10, na 6 Hz przy 15 i na 9 Hz przy 20, i dopiero wtedy interpolacja sinc go odtwarza (błąd 0,00, przy 15 próbkach 1,91). |
 | 6.3 | przesunięcie fazowe nie wpływa na częstotliwości, na których pojawiają się repliki widma, ale zmienia ich amplitudę | **częściowo** | Dla 1 Hz linia ma wysokość 0,50 przy każdej fazie. Amplituda zmienia się tylko dla wielokrotności połowy częstotliwości próbkowania, jak w zadaniu 3 dla 10 Hz: 0,87; 0,81; 0,71; 0,50 i 0,00 dla 30, 36, 45, 60 i 90 stopni. Cztery z pięciu wykresów z laboratorium pokazują 1,00, bo fazę dodano tylko do rysowanej krzywej. |
 | 6.4 | Zadanie 4 pokazało, że modulacja sygnału wpływa na widmo po próbkowaniu | **źle** | Niczego nie modulowano: dodano ton 1 Hz i jego alias 9 Hz. W próbkach to ten sam ton, więc o sumie decyduje faza: linie 0,71 i 0,97 dla 90 i 30 stopni, jak na wykresach z laboratorium. Przy 180 stopniach z dwóch pełnych tonów zostają próbki równe 0. |
 | 6.5 | Próbkowanie sygnałów z częstotliwością niższą niż dwukrotność najwyższej częstotliwości składowej prowadzi do aliasingu, który uniemożliwia odtworzenie oryginalnego sygnału | **dobrze** | Przy 10 próbkach na sekundę próbki 1 Hz i 9 Hz różnią się o 0, nie da się ich odróżnić. Dokładnie dwa razy więcej też nie wystarcza: sinus 5 Hz daje próbki równe 0, a cosinus 1. |

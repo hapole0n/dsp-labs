@@ -1,9 +1,9 @@
 {
  "version": "1.0.0",
  "count": {
-  "right": 13,
-  "partly": 8,
-  "wrong": 18
+  "right": 12,
+  "partly": 11,
+  "wrong": 16
  },
  "claims": {
   "3.1": {

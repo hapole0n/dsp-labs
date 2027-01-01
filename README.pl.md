@@ -8,7 +8,7 @@
 [![Licencja: MIT](https://img.shields.io/badge/licencja-MIT-000080)](LICENSE)
 ![Python 3.11+](https://img.shields.io/badge/Python-3.11%2B-008080)
 
-Wiosną 2024 roku oddałem siedem sprawozdań z laboratorium cyfrowego przetwarzania sygnałów. Teraz każde ich stwierdzenie, o którym może rozstrzygnąć liczba, ma swoje doświadczenie: stwierdzeń jest 39, z tego 13 dobrych, 8 częściowo dobrych i 18 złych. Wszystko tutaj to symulacja, niczego nie mierzono na sprzęcie.
+Wiosną 2024 roku oddałem siedem sprawozdań z laboratorium cyfrowego przetwarzania sygnałów. Teraz każde ich stwierdzenie, o którym może rozstrzygnąć liczba, ma swoje doświadczenie: stwierdzeń jest 39, z tego 12 dobrych, 11 częściowo dobrych i 16 złych. Wszystko tutaj to symulacja, niczego nie mierzono na sprzęcie.
 
 | Co napisałem w sprawozdaniach w 2024 roku | Co pokazuje doświadczenie |
 |---|---|

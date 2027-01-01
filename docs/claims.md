@@ -2,7 +2,7 @@
 
 [Polski](claims.pl.md), back to the [README](../README.md)
 
-39 statements that a number can decide: 13 right, 8 partly right, 18 wrong. The words of the reports are translated, the original is in the Polish version. General sentences without anything to check are left out. A difference of 0 means below 1e-12. This file is written by `dsplab results`.
+39 statements that a number can decide: 12 right, 11 partly right, 16 wrong. The words of the reports are translated, the original is in the Polish version. General sentences without anything to check are left out. A difference of 0 means below 1e-12. This file is written by `dsplab results`.
 
 ## Lab 3: Basic signals
 
@@ -12,7 +12,7 @@ Report sent on 25.03.2024.
 |---|---|---|---|
 | 3.1 | A shift in time does not change the shape of a signal | **right** | The formula with t - 10 and the same samples moved by 10 s agree, the difference is 0. |
 | 3.2 | k2(t) = -(t-2) \* heaviside(t-2) ... also rises | **wrong** | The minus sign makes it fall: at t = 5 the second part is -3 and the third -1. The slopes of the sum are 1, 0 and -1. |
-| 3.3 | both pulses were moved by 10 to the right | **wrong** | The first one was. In rectpuls(t, 10) the 10 is the width: the second pulse got wider and stayed in the middle, from -5 to 5. |
+| 3.3 | both pulses were moved by 10 to the right | **partly** | The first one was. In rectpuls(t, 10) the 10 is the width: the second pulse got wider and stayed in the middle, from -5 to 5. |
 | 3.4 | the derivative contains impulses where the signal k jumps | **wrong** | This signal has no jumps, between two samples 1 ms apart it changes by 0.001 at most. Its derivative is 1 from 10 to 11 s and -1 from 21 to 22 s. |
 | 3.5 | Energy of the signal k: 10.67 | **right** | The sum over all samples gives 10.67. |
 | 3.6 | Power of the signal k: 0.14 | **wrong** | The mean was taken from -15 to 15 s, the signal lasts from 10 to 22 s: 59% of the energy was left out. In 30 s that hold the whole signal the mean power is 0.36. |
@@ -30,7 +30,7 @@ Report sent on 07.04.2024.
 | 4.5 | The fast fall of the autocorrelation shows that the samples of the Gaussian signal are independent | **wrong** | This signal is a pulse from a formula, nothing in it is random. Neighbours are almost equal (0.999 of the peak at a shift of 1), half of the peak is reached only at a shift of 26.6 samples. |
 | 4.6 | The histogram of the Gaussian pulse is symmetric about the middle value | **wrong** | The pulse is close to 0 most of the time: 222 of 301 samples lie in the lowest of 20 bins, 11 in the highest. |
 | 4.7 | this noise is described well by a stationary process with independent samples | **right** | Of the first 100 shifts 98 stay within 0.063 of the peak, for independent samples about 95 are expected. |
-| 4.8 | a constant component brings no correlation in time between the samples | **wrong** | It does: uniform noise from 0 to 10 has 0.74 of the peak at a shift of 1, after the mean is removed -0.03. The program of the lab removed the mean first, so its figure could not show it. |
+| 4.8 | a constant component brings no correlation in time between the samples | **partly** | Half right. The samples stay independent: with the mean removed the value at a shift of 1 is -0.03. In an autocorrelation with the mean left in the constant does show: 0.74 of the peak. The program of the report removed the mean first, so its figure could not show it. |
 | 4.9 | The convolution of two rectangles has the length of both together minus one. Its shape is a trapezoid | **right** | 21 and 369 samples give 389, 349 of them on the flat top at 21. |
 | 4.10 | The convolution of two exponentials is an exponential too | **partly** | It looks like it with 10^n, which outgrows everything: the ratio of neighbours is 10.000. Two falling ones, 0.9^n and 0.76^n, first rise from 1 to 2.42 at n = 5. |
 | 4.11 | a change of the relative position of the inputs changes the form of the result | **wrong** | Only its place. One input moved by 7 samples moves the result by 7, the values differ by 0. |
@@ -54,7 +54,7 @@ Report sent on 12.05.2024.
 | | The report of 2024 | Verdict | The experiment |
 |---|---|---|---|
 | 6.1 | as the frequencies grow, the spectrum after sampling begins to overlap itself | **partly** | Each run had one tone: its line and the mirror image only come closer, meet at 5 Hz and pass each other. Above 5 Hz the samples show a slower tone. At 10 samples per second 9 Hz looks like 1 Hz turning backwards (-1), 10 Hz stands still (0), 11 Hz looks like 1 Hz. |
-| 6.2 | Task 2 showed that a higher sampling frequency removes aliasing | **right** | True, but all five runs of task 2 used 10 samples per second. A tone of 9 Hz is seen at 1 Hz with 10, at 6 Hz with 15 and at 9 Hz with 20, and only then sinc interpolation gives it back (error 0.00, with 15 samples 1.91). |
+| 6.2 | Task 2 showed that a higher sampling frequency removes aliasing | **partly** | The rule is true, but task 2 did not show it: all five runs used 10 samples per second. A tone of 9 Hz is seen at 1 Hz with 10, at 6 Hz with 15 and at 9 Hz with 20, and only then sinc interpolation gives it back (error 0.00, with 15 samples 1.91). |
 | 6.3 | a phase shift does not move the replicas of the spectrum, but it changes their amplitude | **partly** | For 1 Hz the line is 0.50 high at every phase. The amplitude changes only at whole multiples of half the sampling frequency, as in task 3 with 10 Hz: 0.87, 0.81, 0.71, 0.50 and 0.00 for 30, 36, 45, 60 and 90 degrees. Four of the five figures of the lab show 1.00, the phase was added only to the drawn curve. |
 | 6.4 | Task 4 showed that modulation of the signal influences the spectrum after sampling | **wrong** | Nothing was modulated: a tone of 1 Hz and its alias of 9 Hz were added. In the samples both are the same tone, so their phase decides about the sum: lines of 0.71 and 0.97 for 90 and 30 degrees, as in the figures of the lab. At 180 degrees two full tones leave samples of 0. |
 | 6.5 | Sampling below twice the highest frequency leads to aliasing, and the signal cannot be restored | **right** | At 10 samples per second the samples of 1 Hz and 9 Hz differ by 0, nothing can tell them apart. Exactly twice is not enough either: a sine of 5 Hz gives samples of 0, a cosine of 1. |

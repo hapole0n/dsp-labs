@@ -19,7 +19,7 @@
  },
  {
   "id": "3.3",
-  "verdict": "wrong",
+  "verdict": "partly",
   "experiment": "pulse_position",
   "said": "wykresy funkcji [puls i puls2] zostały przesunięte o 10 punktów w prawo",
   "said_en": "both pulses were moved by 10 to the right",
@@ -118,12 +118,12 @@
  },
  {
   "id": "4.8",
-  "verdict": "wrong",
+  "verdict": "partly",
   "experiment": "noise_with_mean",
   "said": "składowa stała nie wprowadza korelacji czasowej między próbkami sygnału",
   "said_en": "a constant component brings no correlation in time between the samples",
-  "found_en": "It does: uniform noise from 0 to 10 has {with_mean_at_shift_1:.2f} of the peak at a shift of 1, after the mean is removed {without_mean_at_shift_1:.2f}. The program of the lab removed the mean first, so its figure could not show it.",
-  "found_pl": "Wprowadza: szum jednorodny od 0 do 10 osiąga przy przesunięciu o jedną próbkę {with_mean_at_shift_1:.2f} maksimum, a po odjęciu średniej {without_mean_at_shift_1:.2f}. Program z laboratorium najpierw odjął średnią, więc jego wykres nie mógł tego pokazać."
+  "found_en": "Half right. The samples stay independent: with the mean removed the value at a shift of 1 is {without_mean_at_shift_1:.2f}. In an autocorrelation with the mean left in the constant does show: {with_mean_at_shift_1:.2f} of the peak. The program of the report removed the mean first, so its figure could not show it.",
+  "found_pl": "Połowa się zgadza. Próbki pozostają niezależne: po odjęciu średniej wartość dla przesunięcia 1 wynosi {without_mean_at_shift_1:.2f}. W autokorelacji liczonej bez odejmowania średniej stałą jednak widać: {with_mean_at_shift_1:.2f} maksimum. Program ze sprawozdania najpierw odjął średnią, więc jego wykres nie mógł tego pokazać."
  },
  {
   "id": "4.9",
@@ -208,12 +208,12 @@
  },
  {
   "id": "6.2",
-  "verdict": "right",
+  "verdict": "partly",
   "experiment": "faster_sampling",
   "said": "Zadanie 2 pokazało, że aliasing można zniwelować poprzez zwiększenie częstotliwości próbkowania",
   "said_en": "Task 2 showed that a higher sampling frequency removes aliasing",
-  "found_en": "True, but all five runs of task 2 used 10 samples per second. A tone of 9 Hz is seen at {fs_10_seen_hz:g} Hz with 10, at {fs_15_seen_hz:g} Hz with 15 and at {fs_20_seen_hz:g} Hz with 20, and only then sinc interpolation gives it back (error {fs_20_error:.2f}, with 15 samples {fs_15_error:.2f}).",
-  "found_pl": "Prawda, ale wszystkie pięć prób w zadaniu 2 miało 10 próbek na sekundę. Ton 9 Hz widać na {fs_10_seen_hz:g} Hz przy 10, na {fs_15_seen_hz:g} Hz przy 15 i na {fs_20_seen_hz:g} Hz przy 20, i dopiero wtedy interpolacja sinc go odtwarza (błąd {fs_20_error:.2f}, przy 15 próbkach {fs_15_error:.2f})."
+  "found_en": "The rule is true, but task 2 did not show it: all five runs used 10 samples per second. A tone of 9 Hz is seen at {fs_10_seen_hz:g} Hz with 10, at {fs_15_seen_hz:g} Hz with 15 and at {fs_20_seen_hz:g} Hz with 20, and only then sinc interpolation gives it back (error {fs_20_error:.2f}, with 15 samples {fs_15_error:.2f}).",
+  "found_pl": "Zasada jest prawdziwa, ale zadanie 2 jej nie pokazało: wszystkie pięć prób miało 10 próbek na sekundę. Ton 9 Hz widać na {fs_10_seen_hz:g} Hz przy 10, na {fs_15_seen_hz:g} Hz przy 15 i na {fs_20_seen_hz:g} Hz przy 20, i dopiero wtedy interpolacja sinc go odtwarza (błąd {fs_20_error:.2f}, przy 15 próbkach {fs_15_error:.2f})."
  },
  {
   "id": "6.3",

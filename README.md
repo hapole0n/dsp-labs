@@ -8,7 +8,7 @@ English | [Polski](README.pl.md)
 [![License: MIT](https://img.shields.io/badge/license-MIT-000080)](LICENSE)
 ![Python 3.11+](https://img.shields.io/badge/Python-3.11%2B-008080)
 
-In spring 2024 I handed in seven lab reports on digital signal processing. Now each of their statements that a number can decide has an experiment: 39 statements, 13 right, 8 partly right, 18 wrong. Everything here is a simulation, nothing was measured on hardware.
+In spring 2024 I handed in seven lab reports on digital signal processing. Now each of their statements that a number can decide has an experiment: 39 statements, 12 right, 11 partly right, 16 wrong. Everything here is a simulation, nothing was measured on hardware.
 
 | What my reports of 2024 said, translated | What the experiment shows |
 |---|---|
