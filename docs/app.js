@@ -32,7 +32,7 @@ if (typeof document !== "undefined") {
       real: "real", seen: "seen", pause: "Pause", play: "Go on", edge: "half of the pictures a second",
       forwards: "forwards", backwards: "backwards", still: "stands still", jumps: "jumps between two places, no direction",
       looks: (n, w) => `looks like ${n} ${n === "1" ? "turn" : "turns"} a second, ${w}`, back: "Back to the repository",
-      note: "Your screen takes samples too: it shows about 60 pictures a second, so with more than 30 turns a second the left wheel would be wrong as well.",
+      note: "Your screen takes samples too. It shows about 60 pictures a second, so with more than 30 turns a second, or 6 with five equal spokes, the left wheel is wrong as well.",
       try: "Try turns / pictures:", car: "a car in a film", other: "Polski",
     },
     pl: {
@@ -43,7 +43,7 @@ if (typeof document !== "undefined") {
       real: "naprawdę", seen: "widać", pause: "Pauza", play: "Dalej", edge: "połowa liczby zdjęć na sekundę",
       forwards: "do przodu", backwards: "wstecz", still: "stoi", jumps: "przeskakuje między dwoma miejscami, bez kierunku",
       looks: (n, w) => `wygląda jak ${n.replace(".", ",")} ${polishTurns(n)} na sekundę, ${w}`, back: "Powrót do repozytorium",
-      note: "Ekran też pobiera próbki: pokazuje około 60 obrazów na sekundę, więc powyżej 30 obrotów na sekundę lewe koło też byłoby pokazane źle.",
+      note: "Ekran też pobiera próbki. Pokazuje około 60 obrazów na sekundę, więc powyżej 30 obrotów na sekundę, a przy pięciu równych szprychach już powyżej 6, lewe koło też jest pokazane źle.",
       try: "Spróbuj obroty / zdjęcia:", car: "auto na filmie", other: "English",
     },
   };
