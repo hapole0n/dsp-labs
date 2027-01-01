@@ -50,4 +50,4 @@ def test_filter_refuses(words):
 def test_results(tmp_path):
     main(["results", "--folder", str(tmp_path)])
     assert (tmp_path / "results.json").exists()
-    assert (tmp_path / "docs" / "claims.pl.md").read_text(encoding="utf-8").startswith("# Wszystkie")
+    assert (tmp_path / "docs" / "claims.pl.md").read_text(encoding="utf-8").startswith("# 39 stwierdzeń")

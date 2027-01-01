@@ -8,7 +8,7 @@ English | [Polski](README.pl.md)
 [![License: MIT](https://img.shields.io/badge/license-MIT-000080)](LICENSE)
 ![Python 3.11+](https://img.shields.io/badge/Python-3.11%2B-008080)
 
-In spring 2024 I handed in seven lab reports on digital signal processing. Now each of their statements that a number can decide has an experiment: 39 statements, 12 right, 11 partly right, 16 wrong. Everything here is a simulation, nothing was measured on hardware.
+In spring 2024 I handed in seven lab reports on digital signal processing. Now 39 of their statements have an experiment each: 12 were right, 11 partly right, 16 wrong. Everything here is a simulation, nothing was measured on hardware.
 
 | What my reports of 2024 said, translated | What the experiment shows |
 |---|---|
@@ -136,13 +136,13 @@ src/dsplab/   signals, fourier, convolution, smoothing, sampling, windows, fir
 tests/        closed formulas, scipy, the readings from 2024, the commands
 notebooks/    the main experiments with plots
 coursework/   99 MATLAB figures from the reports
-docs/         all statements in English and Polish, pictures, the page with the sliders
+docs/         the 39 statements in English and Polish, pictures, the page with the sliders
 tools/        films and charts, drawn with the kit in tools/style
 ```
 
 ## Limits
 
-- The verdict of a statement is a judgement. Its numbers are in the table, so you can disagree. General sentences ("the method is useful") are left out.
+- The verdict of a statement is a judgement. Its numbers are in the table, so you can disagree. General sentences ("the method is useful") and some remarks on single figures are left out.
 - Lab 5 used a signal from the files of the course. Here a computed pulse train takes its place, so the figures of that lab are not repeated.
 - The reports themselves are not here, and neither are the MATLAB scripts: most of them were examples of the course with changed numbers.
 - Random signals have a fixed seed. Another seed changes the last digits of the noise experiments.

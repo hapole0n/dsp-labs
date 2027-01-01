@@ -8,7 +8,7 @@
 [![Licencja: MIT](https://img.shields.io/badge/licencja-MIT-000080)](LICENSE)
 ![Python 3.11+](https://img.shields.io/badge/Python-3.11%2B-008080)
 
-Wiosną 2024 roku oddałem siedem sprawozdań z laboratorium cyfrowego przetwarzania sygnałów. Teraz każde ich stwierdzenie, o którym może rozstrzygnąć liczba, ma swoje doświadczenie: stwierdzeń jest 39, z tego 12 dobrych, 11 częściowo dobrych i 16 złych. Wszystko tutaj to symulacja, niczego nie mierzono na sprzęcie.
+Wiosną 2024 roku oddałem siedem sprawozdań z laboratorium cyfrowego przetwarzania sygnałów. Teraz 39 ich stwierdzeń ma po jednym doświadczeniu: 12 było dobrych, 11 częściowo dobrych, a 16 złych. Wszystko tutaj to symulacja, niczego nie mierzono na sprzęcie.
 
 | Co napisałem w sprawozdaniach w 2024 roku | Co pokazuje doświadczenie |
 |---|---|
@@ -136,13 +136,13 @@ src/dsplab/   signals, fourier, convolution, smoothing, sampling, windows, fir
 tests/        wzory, scipy, odczyty z 2024 roku, polecenia
 notebooks/    najważniejsze doświadczenia z wykresami
 coursework/   99 wykresów z MATLAB-a ze sprawozdań
-docs/         wszystkie stwierdzenia po polsku i po angielsku, obrazy, strona z suwakami
+docs/         39 stwierdzeń po polsku i po angielsku, obrazy, strona z suwakami
 tools/        filmy i wykresy, rysowane zestawem z tools/style
 ```
 
 ## Ograniczenia
 
-- Ocena stwierdzenia zależy od oceniającego. Obok niej w tabeli są liczby, więc można się z nią nie zgodzić. Zdania ogólne ("metoda jest użyteczna") są pominięte.
+- Ocena stwierdzenia zależy od oceniającego. Obok niej w tabeli są liczby, więc można się z nią nie zgodzić. Zdania ogólne ("metoda jest użyteczna") i część uwag do pojedynczych wykresów są pominięte.
 - W laboratorium 5 był sygnał z plików kursu. Tutaj zastępuje go obliczony ciąg impulsów, dlatego wykresy z tego laboratorium nie są powtórzone.
 - Samych sprawozdań tu nie ma, skryptów z MATLAB-a też nie: większość z nich to przykłady z kursu ze zmienionymi liczbami.
 - Sygnały losowe mają stałe ziarno. Przy innym ziarnie zmienią się ostatnie cyfry w doświadczeniach z szumem.

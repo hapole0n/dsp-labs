@@ -1,8 +1,8 @@
-# All statements of the reports, one by one
+# 39 statements of the reports, one by one
 
 [Polski](claims.pl.md), back to the [README](../README.md)
 
-39 statements that a number can decide: 12 right, 11 partly right, 16 wrong. The words of the reports are translated, the original is in the Polish version. General sentences without anything to check are left out. A difference of 0 means below 1e-12. This file is written by `dsplab results`.
+Each of them has an experiment: 12 were right, 11 partly right, 16 wrong. The words of the reports are translated, the original is in the Polish version. General sentences and some remarks on single figures are left out. A difference of 0 means below 1e-12. This file is written by `dsplab results`.
 
 ## Lab 3: Basic signals
 

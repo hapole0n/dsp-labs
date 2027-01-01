@@ -5,7 +5,7 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "dsplab"
 version = "1.0.0"
-description = "Digital signal processing from the definitions, and an experiment for every conclusion of seven lab reports from 2024"
+description = "Digital signal processing from the definitions, and an experiment for each of 39 statements from seven lab reports of 2024"
 readme = "README.md"
 requires-python = ">=3.11"
 license = "MIT"

@@ -1,8 +1,8 @@
-# Wszystkie stwierdzenia ze sprawozdań, po kolei
+# 39 stwierdzeń ze sprawozdań, po kolei
 
 [English](claims.md), powrót do [README](../README.pl.md)
 
-Stwierdzeń, o których może rozstrzygnąć liczba, jest 39: 12 dobrych, 11 częściowo dobrych, 16 złych. Słowa ze sprawozdań są cytowane. Zdania ogólne, w których nie ma czego sprawdzić, pominięto. Różnica 0 oznacza wartość poniżej 1e-12. Ten plik zapisuje polecenie `dsplab results`.
+Każde ma swoje doświadczenie: 12 było dobrych, 11 częściowo dobrych, a 16 złych. Słowa ze sprawozdań są cytowane. Pominięto zdania ogólne i część uwag do pojedynczych wykresów. Różnica 0 oznacza wartość poniżej 1e-12. Ten plik zapisuje polecenie `dsplab results`.
 
 ## Lab 3: Podstawowe sygnały
 

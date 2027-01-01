@@ -1,4 +1,4 @@
-"""One experiment for every statement of the reports, with the numbers that the reports used.
+"""The experiments for the 39 statements in claims.json, with the numbers that the reports used.
 
 Each function returns plain numbers, the texts are in claims.py. Everything is computed, nothing was
 measured on hardware.

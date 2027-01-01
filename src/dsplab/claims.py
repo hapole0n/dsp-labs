@@ -1,7 +1,7 @@
-"""The statements of the seven reports of 2024, each with a verdict and the numbers of its experiment.
+"""39 statements of the seven reports of 2024, each with a verdict and the numbers of its experiment.
 
-A statement is here when a number can decide whether it is true. General sentences ("the method is useful") are left
-out. The words, the verdicts and the texts are in claims.json, the experiments in experiments.py.
+A number can decide whether they are true. General sentences ("the method is useful") and some remarks on single
+figures are left out. The words, the verdicts and the texts are in claims.json, the experiments in experiments.py.
 """
 
 from __future__ import annotations
@@ -87,26 +87,25 @@ def table(results: dict[str, dict], language: str = "en") -> str:
     n = count()
     if language == "en":
         head = [
-            "# All statements of the reports, one by one",
+            f"# {len(CLAIMS)} statements of the reports, one by one",
             "",
             "[Polski](claims.pl.md), back to the [README](../README.md)",
             "",
-            f"{len(CLAIMS)} statements that a number can decide: {n['right']} right, {n['partly']} partly right, "
-            f"{n['wrong']} wrong. The words of the reports are translated, the original is in the Polish version. "
-            "General sentences without anything to check are left out. A difference of 0 means below 1e-12. "
+            f"Each of them has an experiment: {n['right']} were right, {n['partly']} partly right, {n['wrong']} wrong. "
+            "The words of the reports are translated, the original is in the Polish version. General sentences and "
+            "some remarks on single figures are left out. A difference of 0 means below 1e-12. "
             "This file is written by `dsplab results`.",
         ]
         columns = "| | The report of 2024 | Verdict | The experiment |"
     else:
         head = [
-            "# Wszystkie stwierdzenia ze sprawozdań, po kolei",
+            f"# {len(CLAIMS)} stwierdzeń ze sprawozdań, po kolei",
             "",
             "[English](claims.md), powrót do [README](../README.pl.md)",
             "",
-            f"Stwierdzeń, o których może rozstrzygnąć liczba, jest {len(CLAIMS)}: {n['right']} dobrych, "
-            f"{n['partly']} częściowo dobrych, {n['wrong']} złych. Słowa ze sprawozdań są cytowane. "
-            "Zdania ogólne, w których nie ma czego sprawdzić, pominięto. Różnica 0 oznacza wartość poniżej 1e-12. "
-            "Ten plik zapisuje polecenie `dsplab results`.",
+            f"Każde ma swoje doświadczenie: {n['right']} było dobrych, {n['partly']} częściowo dobrych, a {n['wrong']} "
+            "złych. Słowa ze sprawozdań są cytowane. Pominięto zdania ogólne i część uwag do pojedynczych wykresów. "
+            "Różnica 0 oznacza wartość poniżej 1e-12. Ten plik zapisuje polecenie `dsplab results`.",
         ]
         columns = "| | Sprawozdanie z 2024 roku | Ocena | Doświadczenie |"
     lines = head
