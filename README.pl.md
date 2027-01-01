@@ -28,7 +28,7 @@ Dwa tony leżą blisko siebie. Z 50 próbek powstaje w widmie jeden pik, z 200 p
 
 ## Filtr, który wzmacnia 95 milionów razy
 
-![Ton 1 V przechodzi przez kolejne częstotliwości. Trzy mierniki pokazują, co wychodzi z trzech filtrów: 317 V, 290 V i 94,7 miliona woltów](docs/assets/filter.webp)
+![Ton 1 V przechodzi przez kolejne częstotliwości. Trzy mierniki pokazują, co wychodzi z trzech filtrów: 317 V, 290 V i 94,75 miliona woltów](docs/assets/filter.webp)
 
 W ostatnim zadaniu laboratorium 8 filtr pasmowoprzepustowy powstawał metodą Parksa-McClellana, w MATLAB-ie `firpm(200, [0 0.36 0.44 1], [0 1 1 0])`. Na pierwszej liście są częstotliwości, gdzie 1 to połowa częstotliwości próbkowania, a na drugiej wzmocnienia. Metoda czyta je parami. To wywołanie zamawia więc wzmocnienie, które od 0 do 900 Hz rośnie od 0 do 1, a od 1100 do 2500 Hz spada od 1 do 0. O odcinku od 900 do 1100 Hz, jedynym, który filtr miał przepuścić, nie mówi nic.
 
@@ -42,7 +42,7 @@ Tak wygląda wykres ze sprawozdania z 2024 roku. Po prawej jest wzmocnienie, a o
 |---|---:|---:|
 | od 900 do 1100 Hz | 317 | 317,4 |
 | od 1100 do 1300 Hz | 290 | 290,4 |
-| od 900 do 1300 Hz | 94,5 miliona | 94,7 miliona |
+| od 900 do 1300 Hz | 94,5 miliona | 94,75 miliona |
 
 Środkowa kolumna jest odczytana z wykresów. Wystarczy opisać wszystkie pasma i zostawić między nimi tylko wąskie przerwy:
 
@@ -110,7 +110,7 @@ Szybka transformata potrzebuje dla 8 próbek 12 mnożeń zespolonych, a definicj
 |---|---|---|
 | sprawozdanie, lab 8 | granice filtrów dokładnie na składowych: ton 900 Hz wychodzi o połowę mniejszy | granica pomiędzy nimi, 1000 Hz: wzmocnienie 1,00 dla 900 Hz i 0,001 dla 1100 Hz |
 | sprawozdanie, lab 8 | "ilość próbek 5000" pod każdym wykresem | 5000 Hz to częstotliwość próbkowania, filtry mają od 37 do 201 współczynników |
-| to repozytorium | projekt najbardziej skrajnego filtru mylił się w pasmach o ponad 2700. MATLAB w 2024 roku miał ten sam kłopot, do około 68 dB obok przerwy | trzy dodatkowe rundy usuwają błędy zaokrągleń, obok przerwy wzmocnienie wynosi najwyżej 1,12 |
+| to repozytorium | projekt najbardziej skrajnego filtru mylił się w pasmach o ponad 2700. Trzy dodatkowe rundy zmniejszają błąd w pasmach do mniej niż 0,5, ale największe wzmocnienie nadal zależało od procesora. MATLAB w 2024 roku miał ten sam kłopot, do około 68 dB obok przerwy | inna postać wzoru interpolacyjnego, która nie gubi cyfr w przerwie: błąd w pasmach jest najwyżej o 5% większy od projektowanego 0,0024, a wzmocnienie jest takie samo z procedurami OpenBLAS dla pięciu rodzajów procesorów |
 | to repozytorium | wymiana punktów skrajnych kończyła się błędem, bo pomijała maksimum na brzegu pasma | po jednym punkcie z każdego odcinka o tym samym znaku |
 | to repozytorium | okno prostokątne miało rzekomo najszersze pasmo przejścia, bo liczyły się też jego zafalowania | szerokość mierzona od wzmocnienia 0,9 do 0,1 |
 

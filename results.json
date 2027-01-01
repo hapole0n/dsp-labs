@@ -285,18 +285,15 @@
    "cut_1000_at_1100": 0.0009313,
    "band_900_1100_at_hz": 1000.0,
    "band_900_1100_error_in_the_bands": 0.002448,
-   "band_900_1100_highest_beside_the_gap": 1.002,
    "band_900_1100_gain": 317.4,
    "band_1100_1300_at_hz": 1200.0,
    "band_1100_1300_error_in_the_bands": 0.002009,
-   "band_1100_1300_highest_beside_the_gap": 0.9993,
    "band_1100_1300_gain": 290.4,
    "band_900_1300_at_hz": 1100.0,
    "band_900_1300_error_in_the_bands": 0.002382,
-   "band_900_1300_highest_beside_the_gap": 1.12,
    "all_bands_gain": 1.0,
    "all_bands_stop_db": -101,
-   "band_900_1300_gain_million": 94.746
+   "band_900_1300_gain_million": 94.75
   },
   "8.4": {
    "sampling_frequency_hz": 5000,

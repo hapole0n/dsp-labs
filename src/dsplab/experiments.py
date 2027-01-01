@@ -17,10 +17,13 @@ Array = np.ndarray
 Numbers = dict[str, float]
 
 
-def tidy(value: float, digits: int = 4) -> float:
-    """Four significant digits, and 0 for what is only rounding error: the same results on every machine."""
+def tidy(value: float) -> float:
+    """Four significant digits, and 0 for what is only rounding error.
+
+    The digits behind them depend on the processor and stay out of results.json.
+    """
     value = float(value)
-    return 0.0 if abs(value) < 1e-12 else float(f"{value:.{digits}g}")
+    return 0.0 if abs(value) < 1e-12 else float(f"{value:.4g}")
 
 
 def _tidied(numbers: dict) -> Numbers:
@@ -469,15 +472,14 @@ def amplifying_filters() -> Numbers:
         name = f"band_{round(band[0] * HALF_RATE)}_{round(band[1] * HALF_RATE)}"
         out[f"{name}_at_hz"] = f[gain.argmax()] * HALF_RATE
         out[f"{name}_error_in_the_bands"] = error
-        out[f"{name}_highest_beside_the_gap"] = gain[(f <= band[0]) | (f >= band[1])].max()
         out[f"{name}_gain"] = gain.max()
     h, _ = equiripple_with_all_bands()
     fine = np.linspace(0, 1, 5001)
     gain = np.abs(windows.response(h, fine))
     out["all_bands_gain"] = gain.max()
     out["all_bands_stop_db"] = round(20 * float(np.log10(gain[(fine < 0.3) | (fine > 0.5)].max())))
-    million = tidy(out.pop("band_900_1300_gain") / 1e6, 5)
-    return _tidied(out) | {"band_900_1300_gain_million": million}
+    out["band_900_1300_gain_million"] = out.pop("band_900_1300_gain") / 1e6
+    return _tidied(out)
 
 
 def picking_out() -> Numbers:

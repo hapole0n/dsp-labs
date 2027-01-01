@@ -90,13 +90,23 @@ def test_equiripple_filter_is_the_best_one(order, edges, gains):
     assert changes + 1 >= order // 2 + 2
 
 
-def test_extreme_filter_is_still_exact_inside_its_bands():
-    """The gain between the bands is 95 million here. Without the refinement the bands are wrong by more than 1000."""
+@pytest.mark.parametrize(("density", "limit"), [(16, 1.05), (64, 1.01)])  # 16 is the default
+def test_extreme_filter_is_still_exact_inside_its_bands(density, limit):
+    """The gain between the bands is 95 million here. With a barycentric quotient the bands were wrong by 2700."""
     edges, gains = [0, 0.36, 0.52, 1], [0, 1, 1, 0]
-    h, largest = fir.remez(200, edges, gains, density=64)
+    h, largest = fir.remez(200, edges, gains, density=density)
     assert abs(largest - 0.00238) < 0.00001
-    assert max(np.abs(e).max() for e in ripples(h, edges, gains)) < 0.02
+    assert max(np.abs(e).max() for e in ripples(h, edges, gains)) < limit * largest
     assert abs(response(h, 0.44))[0] > 9e7
+
+
+def test_largest_gain_has_all_its_digits():
+    """The same extreme points give 94750570.9688 at 1100 Hz when everything is computed with 70 digits.
+
+    With the quotient it was 94746293 or 94752099, which of them depended on the processor.
+    """
+    h, _ = fir.remez(200, [0, 0.36, 0.52, 1], [0, 1, 1, 0])
+    assert abs(abs(response(h, 0.44))[0] / 94750570.9688 - 1) < 1e-9
 
 
 def test_equiripple_agrees_with_scipy():

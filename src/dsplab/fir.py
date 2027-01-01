@@ -49,13 +49,23 @@ def transition(h: Array, points: int = 20_001) -> float:
     return float(f[np.argmax(mag < 0.1)] - f[np.argmax(mag < 0.9)])
 
 
-def _interpolate(x: Array, nodes: Array, values: Array, weights: Array) -> Array:
-    """Barycentric form of the polynomial through (nodes, values)."""
-    d = x[:, None] - nodes
-    row, col = np.nonzero(np.abs(d) < 1e-15)
+def _product(factors: Array) -> tuple[Array, Array]:
+    """Sign and logarithm of the product of each row, because a hundred factors leave the range of a float."""
+    return np.prod(np.sign(factors), axis=1), np.sum(np.log(np.abs(factors)), axis=1)
+
+
+def _interpolate(x: Array, nodes: Array, values: Array, products: tuple[Array, Array]) -> Array:
+    """The polynomial through (nodes, values), a sum of Lagrange polynomials (modified form, Higham 2004).
+
+    The usual barycentric quotient is shorter, but far from the nodes it loses digits. In the gap of the most extreme
+    filter the gain was then wrong by 1%, and through the common coefficients the bands were wrong by 2700.
+    products: for each node the product of 2 * (node - other node), as _product gives it.
+    """
+    d = 2 * (x[:, None] - nodes)
+    row, col = np.nonzero(np.abs(d) < 2e-15)
     d[row, col] = 1.0
-    c = weights / d
-    out = (c @ values) / c.sum(axis=1)
+    (sign, size), (sign_of_node, size_of_node) = _product(d), products
+    out = (sign[:, None] * sign_of_node / d * np.exp(size[:, None] - size_of_node)) @ values
     out[row] = values[col]
     return out
 
@@ -83,28 +93,23 @@ def remez(order: int, edges: Array, gains: Array, density: int = 16, rounds: int
     pick = np.round(np.linspace(0, len(f) - 1, half + 2)).astype(int)
     for _ in range(rounds):
         nodes = x[pick]
-        diff = 2 * (nodes[:, None] - nodes)
-        np.fill_diagonal(diff, 1)
-        # logarithms, because a product of a hundred factors leaves the range of a float
-        w = np.prod(np.sign(diff), axis=1) * np.exp(-np.sum(np.log(np.abs(diff)), axis=1))
-        w /= np.abs(w).max()
+        between = 2 * (nodes[:, None] - nodes)
+        np.fill_diagonal(between, 1)
+        products = _product(between)
+        w = products[0] * np.exp(products[1].min() - products[1])
         sign = (-1.0) ** np.arange(half + 2)
         delta = (w @ d[pick]) / (w @ sign)
         level = d[pick] - sign * delta
-        error = d - _interpolate(x, nodes, level, w)
+        error = d - _interpolate(x, nodes, level, products)
         chosen = _alternation(error, first, half + 2)
         largest = np.abs(error).max()
         if largest - abs(delta) < 1e-6 * abs(delta) or np.array_equal(chosen, pick):
             break
         pick = chosen
     angles = np.arange(order + 1) * 2 / (order + 1)
+    gain = _interpolate(np.cos(np.pi * angles), nodes, level, products)
     k = np.arange(order + 1) - half
-    to_time = np.cos(np.pi * np.outer(k, angles)) / (order + 1)
-    at_nodes = np.cos(np.outer(np.arccos(nodes), k))
-    h = np.zeros(order + 1)
-    for _ in range(4):  # the first round gives the filter, the others remove its rounding errors
-        h += to_time @ _interpolate(np.cos(np.pi * angles), nodes, level - at_nodes @ h, w)
-    return h, float(largest)
+    return np.cos(np.pi * np.outer(k, angles)) @ gain / (order + 1), float(largest)
 
 
 def _alternation(error: Array, first: list[int], count: int) -> Array:
