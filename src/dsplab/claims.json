@@ -185,8 +185,8 @@
   "experiment": "delay_of_the_average",
   "said": "Filtr prostokątny ... może wprowadzać opóźnienia",
   "said_en": "The rectangular filter ... may bring a delay",
-  "found_en": "Used once, a mean of 40 samples is late by {once:g}. The program of the lab filtered there and back (filtfilt), and then the delay is {there_and_back:g}.",
-  "found_pl": "Użyta raz, średnia z 40 próbek spóźnia się o {once:g}. Program z laboratorium filtrował tam i z powrotem (filtfilt), a wtedy opóźnienie wynosi {there_and_back:g}."
+  "found_en": "Used once, a mean of 40 samples is late by {once:g}. The program of the report filtered there and back (filtfilt), and then the delay is {there_and_back:g}.",
+  "found_pl": "Użyta raz, średnia z 40 próbek spóźnia się o {once:g}. Program ze sprawozdania filtrował tam i z powrotem (filtfilt), a wtedy opóźnienie wynosi {there_and_back:g}."
  },
  {
   "id": "5.5",
@@ -221,8 +221,8 @@
   "experiment": "phase",
   "said": "przesunięcie fazowe nie wpływa na częstotliwości, na których pojawiają się repliki widma, ale zmienia ich amplitudę",
   "said_en": "a phase shift does not move the replicas of the spectrum, but it changes their amplitude",
-  "found_en": "For 1 Hz the line is {at_1_hz_lowest:.2f} high at every phase. The amplitude changes only at whole multiples of half the sampling frequency, as in task 3 with 10 Hz: {at_10_hz_phase_30:.2f}, {at_10_hz_phase_36:.2f}, {at_10_hz_phase_45:.2f}, {at_10_hz_phase_60:.2f} and {at_10_hz_phase_90:.2f} for 30, 36, 45, 60 and 90 degrees. Four of the five figures of the lab show 1.00, the phase was added only to the drawn curve.",
-  "found_pl": "Dla 1 Hz linia ma wysokość {at_1_hz_lowest:.2f} przy każdej fazie. Amplituda zmienia się tylko dla wielokrotności połowy częstotliwości próbkowania, jak w zadaniu 3 dla 10 Hz: {at_10_hz_phase_30:.2f}; {at_10_hz_phase_36:.2f}; {at_10_hz_phase_45:.2f}; {at_10_hz_phase_60:.2f} i {at_10_hz_phase_90:.2f} dla 30, 36, 45, 60 i 90 stopni. Cztery z pięciu wykresów z laboratorium pokazują 1.00, bo fazę dodano tylko do rysowanej krzywej."
+  "found_en": "For 1 Hz the line is {at_1_hz_lowest:.2f} high at every phase. The amplitude changes only at whole multiples of half the sampling frequency, as in task 3 with 10 Hz: {at_10_hz_phase_30:.2f}, {at_10_hz_phase_36:.2f}, {at_10_hz_phase_45:.2f}, {at_10_hz_phase_60:.2f} and {at_10_hz_phase_90:.2f} for 30, 36, 45, 60 and 90 degrees. Four of the five figures of the report show 1.00, the phase was added only to the drawn curve.",
+  "found_pl": "Dla 1 Hz linia ma wysokość {at_1_hz_lowest:.2f} przy każdej fazie. Amplituda zmienia się tylko dla wielokrotności połowy częstotliwości próbkowania, jak w zadaniu 3 dla 10 Hz: {at_10_hz_phase_30:.2f}; {at_10_hz_phase_36:.2f}; {at_10_hz_phase_45:.2f}; {at_10_hz_phase_60:.2f} i {at_10_hz_phase_90:.2f} dla 30, 36, 45, 60 i 90 stopni. Cztery z pięciu wykresów ze sprawozdania pokazują 1.00, bo fazę dodano tylko do rysowanej krzywej."
  },
  {
   "id": "6.4",
@@ -230,8 +230,8 @@
   "experiment": "tone_and_its_alias",
   "said": "Zadanie 4 pokazało, że modulacja sygnału wpływa na widmo po próbkowaniu",
   "said_en": "Task 4 showed that modulation of the signal influences the spectrum after sampling",
-  "found_en": "Nothing was modulated: a tone of 1 Hz and its alias of 9 Hz were added. In the samples both are the same tone, so their phase decides about the sum: lines of {phase_90:.2f} and {phase_30:.2f} for 90 and 30 degrees, as in the figures of the lab. At 180 degrees two full tones leave samples of {phase_180_samples:g}.",
-  "found_pl": "Niczego nie modulowano: dodano ton 1 Hz i jego alias 9 Hz. W próbkach to ten sam ton, więc o sumie decyduje faza: linie {phase_90:.2f} i {phase_30:.2f} dla 90 i 30 stopni, jak na wykresach z laboratorium. Przy 180 stopniach z dwóch pełnych tonów zostają próbki równe {phase_180_samples:g}."
+  "found_en": "Nothing was modulated: a tone of 1 Hz and its alias of 9 Hz were added. In the samples both are the same tone, so their phase decides about the sum: lines of {phase_90:.2f} and {phase_30:.2f} for 90 and 30 degrees, as in the figures of the report. At 180 degrees two full tones leave samples of {phase_180_samples:g}.",
+  "found_pl": "Niczego nie modulowano: dodano ton 1 Hz i jego alias 9 Hz. W próbkach to ten sam ton, więc o sumie decyduje faza: linie {phase_90:.2f} i {phase_30:.2f} dla 90 i 30 stopni, jak na wykresach ze sprawozdania. Przy 180 stopniach z dwóch pełnych tonów zostają próbki równe {phase_180_samples:g}."
  },
  {
   "id": "6.5",
@@ -302,8 +302,8 @@
   "experiment": "weak_tone_beside_a_strong_one",
   "said": "Sygnał składający się z dwóch sinusoid o zbliżonych częstotliwościach może wykazywać przeciek ... utrudniając ich rozróżnienie",
   "said_en": "With two sines of similar frequency leakage makes it hard to tell them apart",
-  "found_en": "True, but 0.8 and 0.403 Hz of the lab are {tones_of_2024_lines_apart:.0f} lines apart. A harder case: a tone 100 times weaker and 8.5 lines away is lost in the leakage ({rectangular_around:.3f} around it, {rectangular_line:.3f} on its line), with a Hann window it stands out ({hann_around:.3f} and {hann_line:.3f}).",
-  "found_pl": "Prawda, ale 0.8 i 0.403 Hz z laboratorium dzieli {tones_of_2024_lines_apart:.0f} linii. Trudniejszy przypadek: ton 100 razy słabszy i odległy o 8.5 linii ginie w przecieku ({rectangular_around:.3f} obok, {rectangular_line:.3f} na jego linii), a z oknem Hanna go widać ({hann_around:.3f} i {hann_line:.3f})."
+  "found_en": "True, but 0.8 and 0.403 Hz of the report are {tones_of_2024_lines_apart:.0f} lines apart. A harder case: a tone 100 times weaker and 8.5 lines away is lost in the leakage ({rectangular_around:.3f} around it, {rectangular_line:.3f} on its line), with a Hann window it stands out ({hann_around:.3f} and {hann_line:.3f}).",
+  "found_pl": "Prawda, ale 0.8 i 0.403 Hz ze sprawozdania dzieli {tones_of_2024_lines_apart:.0f} linii. Trudniejszy przypadek: ton 100 razy słabszy i odległy o 8.5 linii ginie w przecieku ({rectangular_around:.3f} obok, {rectangular_line:.3f} na jego linii), a z oknem Hanna go widać ({hann_around:.3f} i {hann_line:.3f})."
  },
  {
   "id": "7b.4",
@@ -329,8 +329,8 @@
   "experiment": "window_type",
   "said": "Okna o większym tłumieniu (np. Czebyszewa) dają lepszą selektywność, ale szersze pasmo przejścia",
   "said_en": "Windows with more attenuation separate better, but have a wider transition band",
-  "found_en": "True with one exception, and no program of the lab changes the window. Rectangular, Hann, Hamming, Blackman: {rectangular_stop_db:.0f}, {hann_stop_db:.0f}, {hamming_stop_db:.0f} and {blackman_stop_db:.0f} dB in the stop band, {rectangular_transition_hz:.0f}, {hann_transition_hz:.0f}, {hamming_transition_hz:.0f} and {blackman_transition_hz:.0f} Hz of transition. Hamming attenuates more than Hann and is still narrower.",
-  "found_pl": "Prawda z jednym wyjątkiem, a żaden program z laboratorium nie zmienia okna. Prostokątne, Hanna, Hamminga, Blackmana: {rectangular_stop_db:.0f}, {hann_stop_db:.0f}, {hamming_stop_db:.0f} i {blackman_stop_db:.0f} dB w paśmie zaporowym, {rectangular_transition_hz:.0f}, {hann_transition_hz:.0f}, {hamming_transition_hz:.0f} i {blackman_transition_hz:.0f} Hz przejścia. Okno Hamminga tłumi mocniej niż Hanna, a przejście ma węższe."
+  "found_en": "True with one exception, and no program of the report changes the window. Rectangular, Hann, Hamming, Blackman: {rectangular_stop_db:.0f}, {hann_stop_db:.0f}, {hamming_stop_db:.0f} and {blackman_stop_db:.0f} dB in the stop band, {rectangular_transition_hz:.0f}, {hann_transition_hz:.0f}, {hamming_transition_hz:.0f} and {blackman_transition_hz:.0f} Hz of transition. Hamming attenuates more than Hann and is still narrower.",
+  "found_pl": "Prawda z jednym wyjątkiem, a żaden program ze sprawozdania nie zmienia okna. Prostokątne, Hanna, Hamminga, Blackmana: {rectangular_stop_db:.0f}, {hann_stop_db:.0f}, {hamming_stop_db:.0f} i {blackman_stop_db:.0f} dB w paśmie zaporowym, {rectangular_transition_hz:.0f}, {hann_transition_hz:.0f}, {hamming_transition_hz:.0f} i {blackman_transition_hz:.0f} Hz przejścia. Okno Hamminga tłumi mocniej niż Hanna, a przejście ma węższe."
  },
  {
   "id": "8.3",
@@ -338,8 +338,8 @@
   "experiment": "picking_out",
   "said": "Odpowiedni filtr pozwala wyodrębnić składowe o pożądanych częstotliwościach",
   "said_en": "The right filter picks out the components with the wanted frequencies",
-  "found_en": "The cuts lay on the components themselves: with a cut at 900 Hz the gain at 900 Hz is {cut_900_at_900:.2f}. With the cut between them, at 1000 Hz, it is {cut_1000_at_900:.2f} at 900 Hz and {cut_1000_at_1100:.3f} at 1100 Hz. The three filters of the last task amplify instead: {band_900_1100_gain:.0f} times at {band_900_1100_at_hz:.0f} Hz, {band_1100_1300_gain:.0f} times at {band_1100_1300_at_hz:.0f} Hz and about {band_900_1300_gain_million:.0f} million times at {band_900_1300_at_hz:.0f} Hz. The figures of the lab show it, the text does not mention it.",
-  "found_pl": "Granice filtrów leżały na samych składowych: przy granicy 900 Hz wzmocnienie dla 900 Hz wynosi {cut_900_at_900:.2f}. Przy granicy pomiędzy nimi, 1000 Hz, jest to {cut_1000_at_900:.2f} dla 900 Hz i {cut_1000_at_1100:.3f} dla 1100 Hz. Trzy filtry z ostatniego zadania zamiast tego wzmacniają: {band_900_1100_gain:.0f} razy przy {band_900_1100_at_hz:.0f} Hz, {band_1100_1300_gain:.0f} razy przy {band_1100_1300_at_hz:.0f} Hz i około {band_900_1300_gain_million:.0f} milionów razy przy {band_900_1300_at_hz:.0f} Hz. Wykresy z laboratorium to pokazują, tekst o tym nie wspomina."
+  "found_en": "The cuts lay on the components themselves: with a cut at 900 Hz the gain at 900 Hz is {cut_900_at_900:.2f}. With the cut between them, at 1000 Hz, it is {cut_1000_at_900:.2f} at 900 Hz and {cut_1000_at_1100:.3f} at 1100 Hz. The last three filters of the report amplify instead: {band_900_1100_gain:.0f} times at {band_900_1100_at_hz:.0f} Hz, {band_1100_1300_gain:.0f} times at {band_1100_1300_at_hz:.0f} Hz and about {band_900_1300_gain_million:.0f} million times at {band_900_1300_at_hz:.0f} Hz. The figures of the report show it, the text does not mention it.",
+  "found_pl": "Granice filtrów leżały na samych składowych: przy granicy 900 Hz wzmocnienie dla 900 Hz wynosi {cut_900_at_900:.2f}. Przy granicy pomiędzy nimi, 1000 Hz, jest to {cut_1000_at_900:.2f} dla 900 Hz i {cut_1000_at_1100:.3f} dla 1100 Hz. Trzy ostatnie filtry ze sprawozdania zamiast tego wzmacniają: {band_900_1100_gain:.0f} razy przy {band_900_1100_at_hz:.0f} Hz, {band_1100_1300_gain:.0f} razy przy {band_1100_1300_at_hz:.0f} Hz i około {band_900_1300_gain_million:.0f} milionów razy przy {band_900_1300_at_hz:.0f} Hz. Wykresy ze sprawozdania to pokazują, tekst o tym nie wspomina."
  },
  {
   "id": "8.4",

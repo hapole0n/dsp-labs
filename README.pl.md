@@ -14,7 +14,7 @@ Wiosną 2024 roku oddałem siedem sprawozdań z laboratorium cyfrowego przetwarz
 |---|---|
 | "wraz ze wzrostem częstotliwości składowych sygnału ... widmo po próbkowaniu zaczyna nakładać się na siebie" | W każdej próbie był tylko jeden ton. Powyżej połowy częstotliwości próbkowania wraca jako wolniejszy. Na filmie u góry 9 obrotów na sekundę wygląda jak 1 obrót wstecz, przy 10 koło stoi, a 11 wygląda jak 1. |
 | "Zwiększenie długości okna ... poszerza główny listek widma" | Listek się zwęża: 0,0354 dla 50 próbek, 0,0177 dla 100, 0,0089 dla 200. Widać to też na wykresach w sprawozdaniu: 0,0352; 0,0176; 0,0088. |
-| "Odpowiedni filtr pozwala wyodrębnić składowe o pożądanych częstotliwościach" | Trzy filtry z ostatniego zadania wzmacniają, jeden z nich 95 milionów razy. W sprawozdaniu jest ten wykres i ani słowa o nim. |
+| "Odpowiedni filtr pozwala wyodrębnić składowe o pożądanych częstotliwościach" | Trzy ostatnie filtry z tego samego sprawozdania wzmacniają, jeden z nich 95 milionów razy. W sprawozdaniu jest ten wykres i ani słowa o nim. |
 
 Film z kołem ma 10 klatek na sekundę, więc sam pobiera próbki. Na każdej klatce koło jest tam, gdzie jest naprawdę. Kołpak to cebularz, placek z cebulą z Lublina. Nic się na nim nie powtarza. Koło z pięcioma równymi szprychami wyglądałoby tak samo już po jednej piątej obrotu i kierunek zgubiłby się dużo wcześniej.
 
@@ -30,7 +30,7 @@ Dwa tony leżą blisko siebie. Z 50 próbek powstaje w widmie jeden pik, z 200 p
 
 ![Ton 1 V przechodzi przez kolejne częstotliwości. Trzy mierniki pokazują, co wychodzi z trzech filtrów: 317 V, 290 V i 94,75 miliona woltów](docs/assets/filter.webp)
 
-W ostatnim zadaniu laboratorium 8 filtr pasmowoprzepustowy powstawał metodą Parksa-McClellana, w MATLAB-ie `firpm(200, [0 0.36 0.44 1], [0 1 1 0])`. Na pierwszej liście są częstotliwości, gdzie 1 to połowa częstotliwości próbkowania, a na drugiej wzmocnienia. Metoda czyta je parami. To wywołanie zamawia więc wzmocnienie, które od 0 do 900 Hz rośnie od 0 do 1, a od 1100 do 2500 Hz spada od 1 do 0. O odcinku od 900 do 1100 Hz, jedynym, który filtr miał przepuścić, nie mówi nic.
+Ostatnie filtry w moim sprawozdaniu z laboratorium 8 pochodzą z metody Parksa-McClellana. Pierwszy z nich, w MATLAB-ie `firpm(200, [0 0.36 0.44 1], [0 1 1 0])`, miał być filtrem pasmowoprzepustowym. Na pierwszej liście są częstotliwości, gdzie 1 to połowa częstotliwości próbkowania, a na drugiej wzmocnienia. Metoda czyta je parami. To wywołanie zamawia więc wzmocnienie, które od 0 do 900 Hz rośnie od 0 do 1, a od 1100 do 2500 Hz spada od 1 do 0. O odcinku od 900 do 1100 Hz, jedynym, który filtr miał przepuścić, nie mówi nic.
 
 Metoda zmniejsza największy błąd w obu pasmach tak bardzo, jak się da. Dochodzi do 0,0024. W przerwie między pasmami wzmocnienie rośnie do 317, bo nic w wywołaniu tego nie zabrania. Gdy przerwa jest od 900 do 1300 Hz, wzmocnienie rośnie do 95 milionów.
 
@@ -144,7 +144,7 @@ tools/        filmy i wykresy, rysowane zestawem z tools/style
 
 - Ocena stwierdzenia zależy od oceniającego. Obok niej w tabeli są liczby, więc można się z nią nie zgodzić. Zdania ogólne ("metoda jest użyteczna") i część uwag do pojedynczych wykresów są pominięte.
 - W laboratorium 5 był sygnał z plików kursu. Tutaj zastępuje go obliczony ciąg impulsów, dlatego wykresy z tego laboratorium nie są powtórzone.
-- Samych sprawozdań tu nie ma, skryptów z MATLAB-a też nie: większość z nich to przykłady z kursu ze zmienionymi liczbami.
+- Samych sprawozdań tu nie ma, skryptów z MATLAB-a też nie: zawierają materiały z kursu.
 - Sygnały losowe mają stałe ziarno. Przy innym ziarnie zmienią się ostatnie cyfry w doświadczeniach z szumem.
 
 ## O projekcie

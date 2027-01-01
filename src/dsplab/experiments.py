@@ -430,7 +430,7 @@ def window_length() -> Numbers:
 
 # lab 8 --------------------------------------------------------------------------------------------------------------
 
-HALF_RATE = 2500  # Hz, half of the 5000 Hz of the lab
+HALF_RATE = 2500  # Hz, half of the 5000 Hz in the report
 
 
 def filter_length() -> Numbers:
@@ -455,7 +455,7 @@ def window_type() -> Numbers:
 
 
 def equiripple(passband: tuple[float, float]) -> tuple[Array, float]:
-    """The call of the lab: firpm(200, [0 low high 1], [0 1 1 0])."""
+    """The call in the report: firpm(200, [0 low high 1], [0 1 1 0])."""
     return fir.remez(200, [0, *passband, 1], [0, 1, 1, 0])
 
 
@@ -484,7 +484,7 @@ def amplifying_filters() -> Numbers:
 
 
 def picking_out() -> Numbers:
-    """The components of the lab: 900, 1100 and 1300 Hz."""
+    """The components in the report: 900, 1100 and 1300 Hz."""
     out = {}
     for cut in (900, 1000):
         gain = np.abs(windows.response(fir.lowpass(120, cut / HALF_RATE), np.array([900, 1100]) / HALF_RATE))

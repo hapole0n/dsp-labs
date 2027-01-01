@@ -14,7 +14,7 @@ In spring 2024 I handed in seven lab reports on digital signal processing. Now 3
 |---|---|
 | "As the frequencies grow, the spectrum begins to overlap itself" | Each run had only one tone. Above half of the sampling frequency it comes back as a slower one. In the film above 9 turns a second look like 1 turn backwards, 10 stand still, 11 look like 1. |
 | "A longer window ... widens the main lobe" | It gets narrower: 0.0354 with 50 samples, 0.0177 with 100, 0.0089 with 200. The figures of the report show it too: 0.0352, 0.0176, 0.0088. |
-| "The right filter picks out the components with the wanted frequencies" | The three filters of the last task amplify, one of them 95 million times. The report has the figure and does not mention it. |
+| "The right filter picks out the components with the wanted frequencies" | The last three filters of the same report amplify, one of them 95 million times. The report has the figure and does not mention it. |
 
 The film of the wheel has 10 pictures a second, so the film itself takes the samples. In each picture the wheel is where it really is. The hub cap is a cebularz, an onion flatbread from Lublin. Nothing on it repeats. With five equal spokes the wheel would look the same after a fifth of a turn, and the direction would be lost much earlier.
 
@@ -30,7 +30,7 @@ Two tones lie close together. With 50 samples they make one peak in the spectrum
 
 ![A tone of 1 V runs through the frequencies. Three meters show what comes out of the three filters: 317 V, 290 V and 94.75 million volts](docs/assets/filter.webp)
 
-The last task of lab 8 was a bandpass from the Parks-McClellan method, `firpm(200, [0 0.36 0.44 1], [0 1 1 0])` in MATLAB. The first list has frequencies, where 1 is half of the sampling frequency, the second one the gains. The method reads them in pairs. So the call asks for a gain that rises from 0 to 1 between 0 and 900 Hz, and for one that falls from 1 to 0 between 1100 and 2500 Hz. About the part from 900 to 1100 Hz, the only part that the filter was meant to let through, it says nothing.
+The last filters in my report of lab 8 come from the Parks-McClellan method, the first one is `firpm(200, [0 0.36 0.44 1], [0 1 1 0])` in MATLAB, meant as a bandpass. The first list has frequencies, where 1 is half of the sampling frequency, the second one the gains. The method reads them in pairs. So the call asks for a gain that rises from 0 to 1 between 0 and 900 Hz, and for one that falls from 1 to 0 between 1100 and 2500 Hz. About the part from 900 to 1100 Hz, the only part that the filter was meant to let through, it says nothing.
 
 The method makes the largest error inside the two bands as small as possible. It reaches 0.0024. In the gap the gain goes up to 317, because nothing in the call forbids it. When the gap is from 900 to 1300 Hz, the gain goes up to 95 million.
 
@@ -144,7 +144,7 @@ tools/        films and charts, drawn with the kit in tools/style
 
 - The verdict of a statement is a judgement. Its numbers are in the table, so you can disagree. General sentences ("the method is useful") and some remarks on single figures are left out.
 - Lab 5 used a signal from the files of the course. Here a computed pulse train takes its place, so the figures of that lab are not repeated.
-- The reports themselves are not here, and neither are the MATLAB scripts: most of them were examples of the course with changed numbers.
+- The reports themselves are not here, and neither are the MATLAB scripts: they contain material of the course.
 - Random signals have a fixed seed. Another seed changes the last digits of the noise experiments.
 
 ## About

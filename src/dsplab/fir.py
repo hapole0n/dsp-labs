@@ -74,7 +74,7 @@ def remez(order: int, edges: Array, gains: Array, density: int = 16, rounds: int
     """Smallest possible largest error inside the bands, for an even order.
 
     edges: pairs of frequencies, one pair for a band. gains: the wanted gain at each edge, a straight line in between.
-    Between two bands the method knows nothing: there the filter may do anything. In the lab of 2024 it did.
+    Between two bands the method knows nothing: there the filter may do anything. In the report of 2024 it did.
     Returns the coefficients and the largest error inside the bands.
     """
     if order % 2:
