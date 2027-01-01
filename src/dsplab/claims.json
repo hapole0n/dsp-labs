@@ -1,0 +1,353 @@
+[
+ {
+  "id": "3.1",
+  "verdict": "right",
+  "experiment": "shift_keeps_shape",
+  "said": "Przesunięcie sygnałów w czasie nie zmienia ich kształtu",
+  "said_en": "A shift in time does not change the shape of a signal",
+  "found_en": "The formula with t - 10 and the same samples moved by 10 s agree, the difference is {difference:g}.",
+  "found_pl": "Wzór z t - 10 i te same próbki przesunięte o 10 s są zgodne, różnica wynosi {difference:g}."
+ },
+ {
+  "id": "3.2",
+  "verdict": "wrong",
+  "experiment": "slopes",
+  "said": "k2(t) = -(t-2) * heaviside(t-2) ... również rośnie",
+  "said_en": "k2(t) = -(t-2) * heaviside(t-2) ... also rises",
+  "found_en": "The minus sign makes it fall: at t = 5 the second part is {k2_at_5:g} and the third {k3_at_5:g}. The slopes of the sum are {slope_1:g}, {slope_2:g} and {slope_3:g}.",
+  "found_pl": "Przez znak minus maleje: dla t = 5 drugi składnik ma wartość {k2_at_5:g}, a trzeci {k3_at_5:g}. Suma ma nachylenia {slope_1:g}, {slope_2:g} i {slope_3:g}."
+ },
+ {
+  "id": "3.3",
+  "verdict": "partly",
+  "experiment": "pulse_position",
+  "said": "wykresy funkcji [puls i puls2] zostały przesunięte o 10 punktów w prawo",
+  "said_en": "both pulses were moved by 10 to the right",
+  "found_en": "The first one was. In rectpuls(t, 10) the 10 is the width: the second pulse got wider and stayed in the middle, from {from:g} to {to:g}.",
+  "found_pl": "Pierwszy tak. W rectpuls(t, 10) liczba 10 to szerokość: drugi impuls się poszerzył i został na środku, od {from:g} do {to:g}."
+ },
+ {
+  "id": "3.4",
+  "verdict": "wrong",
+  "experiment": "derivative",
+  "said": "pochodna zawiera impulsy w punktach, gdzie sygnał k ma skoki",
+  "said_en": "the derivative contains impulses where the signal k jumps",
+  "found_en": "This signal has no jumps, between two samples 1 ms apart it changes by {largest_step:g} at most. Its derivative is {derivative_max:g} from {rises_from:g} to {rises_to:g} s and {derivative_min:g} from {falls_from:g} to {falls_to:g} s.",
+  "found_pl": "Ten sygnał nie ma skoków, między próbkami co 1 ms zmienia się najwyżej o {largest_step:g}. Jego pochodna wynosi {derivative_max:g} od {rises_from:g} do {rises_to:g} s i {derivative_min:g} od {falls_from:g} do {falls_to:g} s."
+ },
+ {
+  "id": "3.5",
+  "verdict": "right",
+  "experiment": "energy_and_power",
+  "said": "Energia sygnału k: 10.67",
+  "said_en": "Energy of the signal k: 10.67",
+  "found_en": "The sum over all samples gives {energy:g}.",
+  "found_pl": "Suma po wszystkich próbkach daje {energy:g}."
+ },
+ {
+  "id": "3.6",
+  "verdict": "wrong",
+  "experiment": "energy_and_power",
+  "said": "Moc sygnału k: 0.14",
+  "said_en": "Power of the signal k: 0.14",
+  "found_en": "The mean was taken from -15 to 15 s, the signal lasts from 10 to 22 s: {energy_left_out_percent:.0f}% of the energy was left out. In 30 s that hold the whole signal the mean power is {power_whole_signal:.2f}.",
+  "found_pl": "Średnią policzono od -15 do 15 s, a sygnał trwa od 10 do 22 s: pominięto {energy_left_out_percent:.0f}% energii. W 30 s, w których mieści się cały sygnał, średnia moc wynosi {power_whole_signal:.2f}."
+ },
+ {
+  "id": "4.1",
+  "verdict": "wrong",
+  "experiment": "constant_or_noise",
+  "said": "typowy trójkątny kształt funkcji autokorelacji dla szumu białego ... wartości sygnału są niezależne w czasie",
+  "said_en": "the typical triangular shape of the autocorrelation of white noise ... the values are independent in time",
+  "found_en": "The triangle comes from the constant 10: without any noise the curve is the same within {difference_to_constant_percent:.2f}%. White noise gives one spike, everything beside it stays below {noise_beside_peak_percent:.0f}% of the peak.",
+  "found_pl": "Trójkąt bierze się ze stałej 10: bez żadnego szumu krzywa jest taka sama z dokładnością do {difference_to_constant_percent:.2f}%. Szum biały daje jeden prążek, wszystko obok niego nie przekracza {noise_beside_peak_percent:.0f}% maksimum."
+ },
+ {
+  "id": "4.2",
+  "verdict": "right",
+  "experiment": "histogram_of_constant",
+  "said": "Skupienie się wokół wartości 10 z rozkładem bliskim normalnemu",
+  "said_en": "The values gather around 10, the distribution is close to normal",
+  "found_en": "Mean {mean:.2f}, deviation {deviation:.3f}, {within_one_deviation_percent:.0f}% of the samples within one deviation (a normal distribution has 68%).",
+  "found_pl": "Średnia {mean:.2f}, odchylenie {deviation:.3f}, w granicach jednego odchylenia leży {within_one_deviation_percent:.0f}% próbek (rozkład normalny ma 68%)."
+ },
+ {
+  "id": "4.3",
+  "verdict": "right",
+  "experiment": "triangle_autocorrelation",
+  "said": "wysoką korelację sygnału [trójkątnego] z samym sobą w niewielkich przesunięciach",
+  "said_en": "high correlation of the triangular signal with itself at small shifts",
+  "found_en": "{at_shift_1:.3f} of the peak at a shift of 1, {at_shift_5:.3f} at 5, {at_shift_25:.3f} at 25.",
+  "found_pl": "{at_shift_1:.3f} maksimum dla przesunięcia 1; {at_shift_5:.3f} dla 5; {at_shift_25:.3f} dla 25."
+ },
+ {
+  "id": "4.4",
+  "verdict": "wrong",
+  "experiment": "histogram_of_triangle",
+  "said": "sygnał ma kształt trójkątny, najczęściej pojawiają się wartości w środku zakresu, a mniej na końcach",
+  "said_en": "the signal is a triangle, so the values in the middle of the range are the most frequent",
+  "found_en": "The signal rises and falls evenly, so each value occurs exactly {most} times, and the middle half of the range holds {in_the_middle_half} of {samples} samples.",
+  "found_pl": "Sygnał rośnie i maleje równomiernie, więc każda wartość występuje dokładnie {most} razy, a w środkowej połowie zakresu leży {in_the_middle_half} z {samples} próbek."
+ },
+ {
+  "id": "4.5",
+  "verdict": "wrong",
+  "experiment": "gaussian_pulse",
+  "said": "Wnioskowanie o niezależności próbek w sygnale gaussowskim jest możliwe dzięki obserwacji szybkiego spadku ...",
+  "said_en": "The fast fall of the autocorrelation shows that the samples of the Gaussian signal are independent",
+  "found_en": "This signal is a pulse from a formula, nothing in it is random. Neighbours are almost equal ({at_shift_1:.3f} of the peak at a shift of 1), half of the peak is reached only at a shift of {half_at_shift:.1f} samples.",
+  "found_pl": "Ten sygnał to impuls ze wzoru, nic w nim nie jest losowe. Sąsiednie próbki są prawie równe ({at_shift_1:.3f} maksimum dla przesunięcia 1), a połowa maksimum wypada dopiero przy przesunięciu {half_at_shift:.1f} próbki."
+ },
+ {
+  "id": "4.6",
+  "verdict": "wrong",
+  "experiment": "histogram_of_gaussian_pulse",
+  "said": "Histogram [impulsu Gaussa] jest symetryczny wokół wartości środkowej",
+  "said_en": "The histogram of the Gaussian pulse is symmetric about the middle value",
+  "found_en": "The pulse is close to 0 most of the time: {lowest_bin} of {samples} samples lie in the lowest of 20 bins, {highest_bin} in the highest.",
+  "found_pl": "Impuls przez większość czasu jest bliski zera: {lowest_bin} z {samples} próbek leży w najniższym z 20 przedziałów, a {highest_bin} w najwyższym."
+ },
+ {
+  "id": "4.7",
+  "verdict": "right",
+  "experiment": "white_noise",
+  "said": "szum ten jest dobrze modelowany jako proces stacjonarny z niezależnymi próbkami",
+  "said_en": "this noise is described well by a stationary process with independent samples",
+  "found_en": "Of the first {shifts} shifts {inside} stay within {limit:.3f} of the peak, for independent samples about 95 are expected.",
+  "found_pl": "Z pierwszych {shifts} przesunięć {inside} mieści się w granicy {limit:.3f} maksimum, dla próbek niezależnych oczekuje się około 95."
+ },
+ {
+  "id": "4.8",
+  "verdict": "partly",
+  "experiment": "noise_with_mean",
+  "said": "składowa stała nie wprowadza korelacji czasowej między próbkami sygnału",
+  "said_en": "a constant component brings no correlation in time between the samples",
+  "found_en": "Half right. The samples stay independent: with the mean removed the value at a shift of 1 is {without_mean_at_shift_1:.2f}. In an autocorrelation with the mean left in the constant does show: {with_mean_at_shift_1:.2f} of the peak. The program of the report removed the mean first, so its figure could not show it.",
+  "found_pl": "Połowa się zgadza. Próbki pozostają niezależne: po odjęciu średniej wartość dla przesunięcia 1 wynosi {without_mean_at_shift_1:.2f}. W autokorelacji liczonej bez odejmowania średniej stałą jednak widać: {with_mean_at_shift_1:.2f} maksimum. Program ze sprawozdania najpierw odjął średnią, więc jego wykres nie mógł tego pokazać."
+ },
+ {
+  "id": "4.9",
+  "verdict": "right",
+  "experiment": "two_rectangles",
+  "said": "Splot dwóch sygnałów prostokątnych różnej długości generuje sygnał o długości będącej sumą długości obu sygnałów minus jeden. Wynik splotu ma kształt trapezowy",
+  "said_en": "The convolution of two rectangles has the length of both together minus one. Its shape is a trapezoid",
+  "found_en": "21 and 369 samples give {length}, {flat_samples} of them on the flat top at {height}.",
+  "found_pl": "21 i 369 próbek daje {length}, z tego {flat_samples} na płaskim szczycie o wysokości {height}."
+ },
+ {
+  "id": "4.10",
+  "verdict": "partly",
+  "experiment": "two_exponentials",
+  "said": "Splot dwóch sygnałów wykładniczych ... kształt sygnału wynikowego jest również wykładniczy",
+  "said_en": "The convolution of two exponentials is an exponential too",
+  "found_en": "It looks like it with 10^n, which outgrows everything: the ratio of neighbours is {ratio_after_10_steps:.3f}. Two falling ones, 0.9^n and 0.76^n, first rise from {falling_starts_at:g} to {falling_peak:.2f} at n = {falling_peak_at:g}.",
+  "found_pl": "Tak to wygląda dla 10^n, które przerasta wszystko: iloraz sąsiednich wartości to {ratio_after_10_steps:.3f}. Dla dwóch malejących, 0.9^n i 0.76^n, wynik najpierw rośnie od {falling_starts_at:g} do {falling_peak:.2f} przy n = {falling_peak_at:g}."
+ },
+ {
+  "id": "4.11",
+  "verdict": "wrong",
+  "experiment": "shifted_inputs",
+  "said": "zmiana relatywnego położenia sygnałów wejściowych wpływa na formę sygnału wynikowego",
+  "said_en": "a change of the relative position of the inputs changes the form of the result",
+  "found_en": "Only its place. One input moved by {shift:g} samples moves the result by {shift:g}, the values differ by {difference:g}.",
+  "found_pl": "Tylko na jego położenie. Jedno wejście przesunięte o {shift:g} próbek przesuwa wynik o {shift:g}, wartości różnią się o {difference:g}."
+ },
+ {
+  "id": "5.1",
+  "verdict": "right",
+  "experiment": "longer_kernels",
+  "said": "Zwiększenie wartości wskaźnika n ... prowadzi do lepszego wygładzenia sygnału, ale może powodować jego zniekształcenia",
+  "said_en": "A larger n ... smooths the signal better, but may distort it",
+  "found_en": "Gaussian kernel, n = 5, 20, 40, filtered there and back: {gaussian_5_noise_percent:.0f}, {gaussian_20_noise_percent:.0f} and {gaussian_40_noise_percent:.0f}% of the noise stay, and {gaussian_5_peak_percent:.0f}, {gaussian_20_peak_percent:.0f} and {gaussian_40_peak_percent:.0f}% of the height of a narrow peak.",
+  "found_pl": "Filtr Gaussa, n = 5, 20, 40, filtrowanie tam i z powrotem: zostaje {gaussian_5_noise_percent:.0f}, {gaussian_20_noise_percent:.0f} i {gaussian_40_noise_percent:.0f}% szumu oraz {gaussian_5_peak_percent:.0f}, {gaussian_20_peak_percent:.0f} i {gaussian_40_peak_percent:.0f}% wysokości wąskiego piku."
+ },
+ {
+  "id": "5.2",
+  "verdict": "wrong",
+  "experiment": "polynomial_degree",
+  "said": "Zwiększenie ... stopnia wielomianu prowadzi do lepszego wygładzenia",
+  "said_en": "A higher degree of the polynomial smooths better",
+  "found_en": "It smooths less. With 67 points degree 2 leaves {degree_2_noise_percent:.0f}% of the noise and degree 5 {degree_5_noise_percent:.0f}%. Degrees 2 and 3 are the same filter, the difference is {difference_between_2_and_3:g}.",
+  "found_pl": "Wygładza słabiej. Przy 67 punktach stopień 2 zostawia {degree_2_noise_percent:.0f}% szumu, a stopień 5 już {degree_5_noise_percent:.0f}%. Stopnie 2 i 3 to ten sam filtr, różnica wynosi {difference_between_2_and_3:g}."
+ },
+ {
+  "id": "5.3",
+  "verdict": "wrong",
+  "experiment": "smoothing_factor",
+  "said": "Zwiększenie ... współczynnika wygładzania skutkuje lepszym wygładzeniem",
+  "said_en": "A larger smoothing factor smooths better",
+  "found_en": "It smooths less. In y[n] = a x[n] + (1 - a) y[n-1] the factor 0.01 leaves {a_0.01_noise_percent:.0f}% of the noise, 0.1 leaves {a_0.1_noise_percent:.0f}% and 0.3 leaves {a_0.3_noise_percent:.0f}%.",
+  "found_pl": "Wygładza słabiej. We wzorze y[n] = a x[n] + (1 - a) y[n-1] współczynnik 0.01 zostawia {a_0.01_noise_percent:.0f}% szumu, 0.1 zostawia {a_0.1_noise_percent:.0f}%, a 0.3 aż {a_0.3_noise_percent:.0f}%."
+ },
+ {
+  "id": "5.4",
+  "verdict": "partly",
+  "experiment": "delay_of_the_average",
+  "said": "Filtr prostokątny ... może wprowadzać opóźnienia",
+  "said_en": "The rectangular filter ... may bring a delay",
+  "found_en": "Used once, a mean of 40 samples is late by {once:g}. The program of the report filtered there and back (filtfilt), and then the delay is {there_and_back:g}.",
+  "found_pl": "Użyta raz, średnia z 40 próbek spóźnia się o {once:g}. Program ze sprawozdania filtrował tam i z powrotem (filtfilt), a wtedy opóźnienie wynosi {there_and_back:g}."
+ },
+ {
+  "id": "5.5",
+  "verdict": "wrong",
+  "experiment": "median_and_impulse",
+  "said": "[filtr medianowy] Dlugosc odpowiedzi impulsowej filtru = 50",
+  "said_en": "[median filter] Length of the impulse response of the filter = 50",
+  "found_en": "A median has no impulse response: a pulse of height 1000 comes out as {impulse_comes_out_as:g}. The filter is not linear, the median of a sum differs from the sum of the medians by up to {sum_differs_by:.0f}.",
+  "found_pl": "Mediana nie ma odpowiedzi impulsowej: z impulsu o wysokości 1000 zostaje {impulse_comes_out_as:g}. Filtr nie jest liniowy, mediana sumy różni się od sumy median nawet o {sum_differs_by:.0f}."
+ },
+ {
+  "id": "6.1",
+  "verdict": "partly",
+  "experiment": "folding",
+  "said": "wraz ze wzrostem częstotliwości składowych sygnału (f1 i f2), widmo po próbkowaniu zaczyna nakładać się na siebie",
+  "said_en": "as the frequencies grow, the spectrum after sampling begins to overlap itself",
+  "found_en": "Each run had one tone: its line and the mirror image only come closer, meet at 5 Hz and pass each other. Above 5 Hz the samples show a slower tone. At 10 samples per second 9 Hz looks like 1 Hz turning backwards ({seen_9:g}), 10 Hz stands still ({seen_10:g}), 11 Hz looks like {seen_11:g} Hz.",
+  "found_pl": "W każdej próbie był jeden ton: jego linia i lustrzane odbicie tylko zbliżają się do siebie, spotykają się na 5 Hz i mijają. Powyżej 5 Hz próbki pokazują wolniejszy ton. Przy 10 próbkach na sekundę 9 Hz wygląda jak 1 Hz obracający się wstecz ({seen_9:g}), 10 Hz stoi ({seen_10:g}), a 11 Hz wygląda jak {seen_11:g} Hz."
+ },
+ {
+  "id": "6.2",
+  "verdict": "partly",
+  "experiment": "faster_sampling",
+  "said": "Zadanie 2 pokazało, że aliasing można zniwelować poprzez zwiększenie częstotliwości próbkowania",
+  "said_en": "Task 2 showed that a higher sampling frequency removes aliasing",
+  "found_en": "The rule is true, but task 2 did not show it: all five runs used 10 samples per second. A tone of 9 Hz is seen at {fs_10_seen_hz:g} Hz with 10, at {fs_15_seen_hz:g} Hz with 15 and at {fs_20_seen_hz:g} Hz with 20, and only then sinc interpolation gives it back (error {fs_20_error:.2f}, with 15 samples {fs_15_error:.2f}).",
+  "found_pl": "Zasada jest prawdziwa, ale zadanie 2 jej nie pokazało: wszystkie pięć prób miało 10 próbek na sekundę. Ton 9 Hz widać na {fs_10_seen_hz:g} Hz przy 10, na {fs_15_seen_hz:g} Hz przy 15 i na {fs_20_seen_hz:g} Hz przy 20, i dopiero wtedy interpolacja sinc go odtwarza (błąd {fs_20_error:.2f}, przy 15 próbkach {fs_15_error:.2f})."
+ },
+ {
+  "id": "6.3",
+  "verdict": "partly",
+  "experiment": "phase",
+  "said": "przesunięcie fazowe nie wpływa na częstotliwości, na których pojawiają się repliki widma, ale zmienia ich amplitudę",
+  "said_en": "a phase shift does not move the replicas of the spectrum, but it changes their amplitude",
+  "found_en": "For 1 Hz the line is {at_1_hz_lowest:.2f} high at every phase. The amplitude changes only at whole multiples of half the sampling frequency, as in task 3 with 10 Hz: {at_10_hz_phase_30:.2f}, {at_10_hz_phase_36:.2f}, {at_10_hz_phase_45:.2f}, {at_10_hz_phase_60:.2f} and {at_10_hz_phase_90:.2f} for 30, 36, 45, 60 and 90 degrees. Four of the five figures of the report show 1.00, the phase was added only to the drawn curve.",
+  "found_pl": "Dla 1 Hz linia ma wysokość {at_1_hz_lowest:.2f} przy każdej fazie. Amplituda zmienia się tylko dla wielokrotności połowy częstotliwości próbkowania, jak w zadaniu 3 dla 10 Hz: {at_10_hz_phase_30:.2f}; {at_10_hz_phase_36:.2f}; {at_10_hz_phase_45:.2f}; {at_10_hz_phase_60:.2f} i {at_10_hz_phase_90:.2f} dla 30, 36, 45, 60 i 90 stopni. Cztery z pięciu wykresów ze sprawozdania pokazują 1.00, bo fazę dodano tylko do rysowanej krzywej."
+ },
+ {
+  "id": "6.4",
+  "verdict": "wrong",
+  "experiment": "tone_and_its_alias",
+  "said": "Zadanie 4 pokazało, że modulacja sygnału wpływa na widmo po próbkowaniu",
+  "said_en": "Task 4 showed that modulation of the signal influences the spectrum after sampling",
+  "found_en": "Nothing was modulated: a tone of 1 Hz and its alias of 9 Hz were added. In the samples both are the same tone, so their phase decides about the sum: lines of {phase_90:.2f} and {phase_30:.2f} for 90 and 30 degrees, as in the figures of the report. At 180 degrees two full tones leave samples of {phase_180_samples:g}.",
+  "found_pl": "Niczego nie modulowano: dodano ton 1 Hz i jego alias 9 Hz. W próbkach to ten sam ton, więc o sumie decyduje faza: linie {phase_90:.2f} i {phase_30:.2f} dla 90 i 30 stopni, jak na wykresach ze sprawozdania. Przy 180 stopniach z dwóch pełnych tonów zostają próbki równe {phase_180_samples:g}."
+ },
+ {
+  "id": "6.5",
+  "verdict": "right",
+  "experiment": "too_few_samples",
+  "said": "Próbkowanie sygnałów z częstotliwością niższą niż dwukrotność najwyższej częstotliwości składowej prowadzi do aliasingu, który uniemożliwia odtworzenie oryginalnego sygnału",
+  "said_en": "Sampling below twice the highest frequency leads to aliasing, and the signal cannot be restored",
+  "found_en": "At 10 samples per second the samples of 1 Hz and 9 Hz differ by {difference_1_and_9_hz:g}, nothing can tell them apart. Exactly twice is not enough either: a sine of 5 Hz gives samples of {sine_of_5_hz:g}, a cosine of {cosine_of_5_hz:g}.",
+  "found_pl": "Przy 10 próbkach na sekundę próbki 1 Hz i 9 Hz różnią się o {difference_1_and_9_hz:g}, nie da się ich odróżnić. Dokładnie dwa razy więcej też nie wystarcza: sinus 5 Hz daje próbki równe {sine_of_5_hz:g}, a cosinus {cosine_of_5_hz:g}."
+ },
+ {
+  "id": "7a.1",
+  "verdict": "partly",
+  "experiment": "periods_of_a_square_wave",
+  "said": "Dla sygnału o jednym okresie widmo jest ciągłe, a dla sygnału o 10 okresach widoczne są wyraźne piki",
+  "said_en": "For one period the spectrum is continuous, for 10 periods there are clear peaks",
+  "found_en": "Both spectra have {lines} lines, {distance_hz:g} Hz apart. {periods_1_not_zero} of them are not zero with one period and {periods_10_not_zero} with ten, so with one period the lines only stand closer together. The first harmonic is {periods_1_first_harmonic:.3f} in both.",
+  "found_pl": "Oba widma mają {lines} linii co {distance_hz:g} Hz. Niezerowych jest {periods_1_not_zero} dla jednego okresu i {periods_10_not_zero} dla dziesięciu, więc przy jednym okresie linie po prostu stoją gęściej. Pierwsza harmoniczna ma w obu {periods_1_first_harmonic:.3f}."
+ },
+ {
+  "id": "7a.2",
+  "verdict": "wrong",
+  "experiment": "duty_cycle",
+  "said": "Dla wypełnienia 20% amplitudy harmonicznych są większe niż dla wypełnienia 70%",
+  "said_en": "The harmonics are larger with a duty cycle of 20% than with 70%",
+  "found_en": "The first harmonic is {duty_20_first_harmonic:.3f} with 20% and {duty_70_first_harmonic:.3f} with 70%, the power of all harmonics {duty_20_power_without_mean:.2f} and {duty_70_power_without_mean:.2f}. Of the first ten only {harmonics_up_to_10_larger_with_20} are larger with 20%.",
+  "found_pl": "Pierwsza harmoniczna ma {duty_20_first_harmonic:.3f} dla 20% i {duty_70_first_harmonic:.3f} dla 70%, moc wszystkich harmonicznych {duty_20_power_without_mean:.2f} i {duty_70_power_without_mean:.2f}. Z pierwszych dziesięciu tylko {harmonics_up_to_10_larger_with_20} są większe dla 20%."
+ },
+ {
+  "id": "7a.3",
+  "verdict": "partly",
+  "experiment": "triangle_and_sawtooth",
+  "said": "Dla sygnału o wypełnieniu 0,5 (symetryczny) amplitudy harmonicznych są mniejsze niż dla ... (piłokształtny)",
+  "said_en": "The harmonics of the symmetric triangle are smaller than those of the sawtooth",
+  "found_en": "From the second harmonic on: {triangle_2:g} and {sawtooth_2:.3f}, {triangle_3:.3f} and {sawtooth_3:.3f}. The first one is larger, {triangle_1:.3f} against {sawtooth_1:.3f}, and the power is the same, {triangle_power:.2f}.",
+  "found_pl": "Od drugiej harmonicznej tak: {triangle_2:g} i {sawtooth_2:.3f}; {triangle_3:.3f} i {sawtooth_3:.3f}. Pierwsza jest większa, {triangle_1:.3f} wobec {sawtooth_1:.3f}, a moc jest taka sama, {triangle_power:.2f}."
+ },
+ {
+  "id": "7a.4",
+  "verdict": "right",
+  "experiment": "harmonics_removed",
+  "said": "Im więcej harmonicznych zostanie usuniętych, tym bardziej sygnał traci swoje charakterystyczne cechy",
+  "said_en": "The more harmonics are removed, the more the signal loses its shape",
+  "found_en": "With only the first harmonic a sine of height {a_6_top:.2f} is left. On the way there the square wave of height 1 overshoots: {a_30_top:.2f} with the harmonics up to 13, {a_10_top:.2f} with the first and the third.",
+  "found_pl": "Z samą pierwszą harmoniczną zostaje sinus o wysokości {a_6_top:.2f}. Po drodze fala prostokątna o wysokości 1 ma przerosty: {a_30_top:.2f} z harmonicznymi do 13, {a_10_top:.2f} z pierwszą i trzecią."
+ },
+ {
+  "id": "7b.1",
+  "verdict": "partly",
+  "experiment": "fewer_samples",
+  "said": "Zmniejszenie liczby próbek przy stałej liczbie okresów ... widmo staje się szersze, a piki mniej wyraźne",
+  "said_en": "Fewer samples with the same number of periods ... the spectrum gets wider and the peaks less clear",
+  "found_en": "Wider on the axis, yes: the lines are {n_1000_line_distance_hz:g} and {n_500_line_distance_hz:g} Hz apart. The peaks stay as clear: {n_1000_first_harmonic:.3f} high with 1000 samples and {n_500_first_harmonic:.3f} with 500, the lines beside them are {n_500_beside_it:g}.",
+  "found_pl": "Szersze na osi tak: odstęp linii to {n_1000_line_distance_hz:g} i {n_500_line_distance_hz:g} Hz. Piki są tak samo wyraźne: mają {n_1000_first_harmonic:.3f} dla 1000 próbek i {n_500_first_harmonic:.3f} dla 500, a linie obok nich {n_500_beside_it:g}."
+ },
+ {
+  "id": "7b.2",
+  "verdict": "wrong",
+  "experiment": "leakage",
+  "said": "Przeciek widma jest bardziej zauważalny, gdy częstotliwość sygnału nie jest całkowitą wielokrotnością częstotliwości próbkowania",
+  "said_en": "Leakage is easier to see when the frequency is not a whole multiple of the sampling frequency",
+  "found_en": "None of the four tones is a multiple of 10 Hz. What counts is the distance of the lines, 10 Hz / 1000 samples = {line_distance_hz:g} Hz: 0.2 and 0.3 Hz fit and the other lines are {f_0.2_largest_other:g}, with 0.203 Hz {f_0.203_lines_above_1_percent} other lines are higher than 1% of the peak, with 0.303 Hz {f_0.303_lines_above_1_percent}.",
+  "found_pl": "Żaden z czterech tonów nie jest wielokrotnością 10 Hz. Liczy się odstęp linii, 10 Hz / 1000 próbek = {line_distance_hz:g} Hz: 0.2 i 0.3 Hz pasują i pozostałe linie mają {f_0.2_largest_other:g}, a dla 0.203 Hz ponad 1% piku ma {f_0.203_lines_above_1_percent} innych linii, dla 0.303 Hz {f_0.303_lines_above_1_percent}."
+ },
+ {
+  "id": "7b.3",
+  "verdict": "right",
+  "experiment": "weak_tone_beside_a_strong_one",
+  "said": "Sygnał składający się z dwóch sinusoid o zbliżonych częstotliwościach może wykazywać przeciek ... utrudniając ich rozróżnienie",
+  "said_en": "With two sines of similar frequency leakage makes it hard to tell them apart",
+  "found_en": "True, but 0.8 and 0.403 Hz of the report are {tones_of_2024_lines_apart:.0f} lines apart. A harder case: a tone 100 times weaker and 8.5 lines away is lost in the leakage ({rectangular_around:.3f} around it, {rectangular_line:.3f} on its line), with a Hann window it stands out ({hann_around:.3f} and {hann_line:.3f}).",
+  "found_pl": "Prawda, ale 0.8 i 0.403 Hz ze sprawozdania dzieli {tones_of_2024_lines_apart:.0f} linii. Trudniejszy przypadek: ton 100 razy słabszy i odległy o 8.5 linii ginie w przecieku ({rectangular_around:.3f} obok, {rectangular_line:.3f} na jego linii), a z oknem Hanna go widać ({hann_around:.3f} i {hann_line:.3f})."
+ },
+ {
+  "id": "7b.4",
+  "verdict": "wrong",
+  "experiment": "window_length",
+  "said": "Zwiększenie długości okna funkcji okna zmniejsza przeciek widma, ale także poszerza główny listek widma",
+  "said_en": "A longer window reduces leakage, but it widens the main lobe",
+  "found_en": "The main lobe gets narrower. With 50, 100 and 200 samples of a rectangular window it is {rectangular_50_width:.4f}, {rectangular_100_width:.4f} and {rectangular_200_width:.4f} wide (1 is half of the sampling frequency), and the highest side lobe hardly changes, {rectangular_50_side_lobe_db:.2f} dB and {rectangular_200_side_lobe_db:.2f} dB. The figures of the report show the same: widths of 0.0352, 0.0176 and 0.0088, and a leakage factor of 9.25, 9.26 and 9.26%.",
+  "found_pl": "Główny listek się zwęża. Dla 50, 100 i 200 próbek okna prostokątnego ma szerokość {rectangular_50_width:.4f}; {rectangular_100_width:.4f} i {rectangular_200_width:.4f} (1 to połowa częstotliwości próbkowania), a najwyższy listek boczny prawie się nie zmienia, {rectangular_50_side_lobe_db:.2f} dB i {rectangular_200_side_lobe_db:.2f} dB. Tak samo jest na wykresach ze sprawozdania: szerokości to 0.0352; 0.0176 i 0.0088, a współczynnik przecieku to 9.25; 9.26 i 9.26%."
+ },
+ {
+  "id": "8.1",
+  "verdict": "right",
+  "experiment": "filter_length",
+  "said": "Krótsze filtry mają szersze pasmo [przejścia]",
+  "said_en": "Shorter filters have a wider transition band",
+  "found_en": "The gain of a lowpass falls from 0.9 to 0.1 within {order_36_transition_hz:.0f} Hz with order 36, {order_120_transition_hz:.0f} Hz with 120 and {order_200_transition_hz:.0f} Hz with 200.",
+  "found_pl": "Wzmocnienie filtru dolnoprzepustowego spada z 0.9 do 0.1 na odcinku {order_36_transition_hz:.0f} Hz dla rzędu 36, {order_120_transition_hz:.0f} Hz dla 120 i {order_200_transition_hz:.0f} Hz dla 200."
+ },
+ {
+  "id": "8.2",
+  "verdict": "right",
+  "experiment": "window_type",
+  "said": "Okna o większym tłumieniu (np. Czebyszewa) dają lepszą selektywność, ale szersze pasmo przejścia",
+  "said_en": "Windows with more attenuation separate better, but have a wider transition band",
+  "found_en": "True with one exception, and no program of the report changes the window. Rectangular, Hann, Hamming, Blackman: {rectangular_stop_db:.0f}, {hann_stop_db:.0f}, {hamming_stop_db:.0f} and {blackman_stop_db:.0f} dB in the stop band, {rectangular_transition_hz:.0f}, {hann_transition_hz:.0f}, {hamming_transition_hz:.0f} and {blackman_transition_hz:.0f} Hz of transition. Hamming attenuates more than Hann and is still narrower.",
+  "found_pl": "Prawda z jednym wyjątkiem, a żaden program ze sprawozdania nie zmienia okna. Prostokątne, Hanna, Hamminga, Blackmana: {rectangular_stop_db:.0f}, {hann_stop_db:.0f}, {hamming_stop_db:.0f} i {blackman_stop_db:.0f} dB w paśmie zaporowym, {rectangular_transition_hz:.0f}, {hann_transition_hz:.0f}, {hamming_transition_hz:.0f} i {blackman_transition_hz:.0f} Hz przejścia. Okno Hamminga tłumi mocniej niż Hanna, a przejście ma węższe."
+ },
+ {
+  "id": "8.3",
+  "verdict": "partly",
+  "experiment": "picking_out",
+  "said": "Odpowiedni filtr pozwala wyodrębnić składowe o pożądanych częstotliwościach",
+  "said_en": "The right filter picks out the components with the wanted frequencies",
+  "found_en": "The cuts lay on the components themselves: with a cut at 900 Hz the gain at 900 Hz is {cut_900_at_900:.2f}. With the cut between them, at 1000 Hz, it is {cut_1000_at_900:.2f} at 900 Hz and {cut_1000_at_1100:.3f} at 1100 Hz. The last three filters of the report amplify instead: {band_900_1100_gain:.0f} times at {band_900_1100_at_hz:.0f} Hz, {band_1100_1300_gain:.0f} times at {band_1100_1300_at_hz:.0f} Hz and about {band_900_1300_gain_million:.0f} million times at {band_900_1300_at_hz:.0f} Hz. The figures of the report show it, the text does not mention it.",
+  "found_pl": "Granice filtrów leżały na samych składowych: przy granicy 900 Hz wzmocnienie dla 900 Hz wynosi {cut_900_at_900:.2f}. Przy granicy pomiędzy nimi, 1000 Hz, jest to {cut_1000_at_900:.2f} dla 900 Hz i {cut_1000_at_1100:.3f} dla 1100 Hz. Trzy ostatnie filtry ze sprawozdania zamiast tego wzmacniają: {band_900_1100_gain:.0f} razy przy {band_900_1100_at_hz:.0f} Hz, {band_1100_1300_gain:.0f} razy przy {band_1100_1300_at_hz:.0f} Hz i około {band_900_1300_gain_million:.0f} milionów razy przy {band_900_1300_at_hz:.0f} Hz. Wykresy ze sprawozdania to pokazują, tekst o tym nie wspomina."
+ },
+ {
+  "id": "8.4",
+  "verdict": "wrong",
+  "experiment": "number_of_samples",
+  "said": "Ilość próbek 5000",
+  "said_en": "Number of samples 5000",
+  "found_en": "{sampling_frequency_hz} is the sampling frequency in Hz. The filters have {shortest_filter} to {longest_filter} coefficients.",
+  "found_pl": "{sampling_frequency_hz} to częstotliwość próbkowania w Hz. Filtry mają od {shortest_filter} do {longest_filter} współczynników."
+ }
+]
