@@ -149,6 +149,6 @@ tools/        films and charts, drawn with the kit in tools/style
 
 ## About
 
-Course "Digital Signal Processing", fourth semester of my engineer's degree at Lublin University of Technology, spring 2024. The figures in `coursework/` were cut out of the reports and put into git in December 2026, each commit carries the date on which its report was sent. Everything else carries the day on which it was written.
+Course "Digital Signal Processing", fourth semester of my engineering studies at Lublin University of Technology, spring 2024. The figures in `coursework/` were cut out of the reports and put into git in December 2026, each commit carries the date on which its report was sent. Everything else carries the day on which it was written.
 
 Code and pictures: [MIT](LICENSE). Fonts in `tools/style/fonts`: SIL Open Font License. Contact: mail@kropyva.com
